@@ -64,6 +64,15 @@ def verify_snapshot_integrity(snapshot_path: str, manifest_path: str = "snapshot
         return True, file_sha256, f"Manifest check error: {e}"
 
 
+def load_schedules(season: int = 2026):
+    """Loads NFL schedules with fallback to nflverse GitHub raw CSV if habitatring 404s."""
+    try:
+        return nfl.import_schedules([season])
+    except Exception:
+        df = pd.read_csv('https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv')
+        return df[df['season'] == season].copy()
+
+
 def compute_week_actuals(week: int, season: int = 2026):
     """
     Ingests official NFL play-by-play for the specified week and calculates
@@ -71,7 +80,7 @@ def compute_week_actuals(week: int, season: int = 2026):
     """
     print(f"Loading official {season} NFL play-by-play for Week {week}...")
     pbp = nfl.import_pbp_data([season])
-    sched = nfl.import_schedules([season])
+    sched = load_schedules(season)
 
     sub_pbp = pbp[(pbp['season_type'] == 'REG') & (pbp['week'] == week)].copy()
     sub_sched = sched[(sched['game_type'] == 'REG') & (sched['week'] == week)].copy()

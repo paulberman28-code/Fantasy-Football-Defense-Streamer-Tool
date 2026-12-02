@@ -46,5 +46,17 @@
     "file_csv": "snapshots/week_12_2026_snapshot.csv",
     "records_count": 32,
     "sha256": "50a0c94224eb146ae56a0563e00c22296ea72e171575995b9efb67cde7a3ac7f"
+  },
+  {
+    "snapshot_id": "2026_week_13",
+    "season": 2026,
+    "week": 13,
+    "timestamp_utc": "2026-12-02T14:15:57.350770+00:00",
+    "timestamp_local": "December 02, 2026 at 08:15 AM",
+    "git_commit_hash": "65b3dc70460434faee4dfaffa6ef60bab5f6ff65",
+    "file_json": "snapshots/week_13_2026_snapshot.json",
+    "file_csv": "snapshots/week_13_2026_snapshot.csv",
+    "records_count": 32,
+    "sha256": "7f7b1933f1178feb01fb4198a03df83644e87f3a60412233314dcf1ce52ec044"
   }
 ]

@@ -1,0 +1,5718 @@
+{
+  "metadata": {
+    "snapshot_id": "2026_week_13",
+    "season": 2026,
+    "week": 13,
+    "generation_timestamp_utc": "2026-12-02T14:15:57.350770+00:00",
+    "generation_timestamp_local": "December 02, 2026 at 08:15 AM",
+    "git_commit_hash": "65b3dc70460434faee4dfaffa6ef60bab5f6ff65",
+    "model_version": "2.5.0",
+    "scoring_rules": {
+      "sack": 1.0,
+      "interception": 1.0,
+      "fumble_recovery": 1.0,
+      "def_st_touchdown": 6.0,
+      "safety": 2.0,
+      "blocked_kick": 0.0,
+      "points_allowed_brackets": {
+        "0_pts": 10.0,
+        "1_to_6_pts": 7.0,
+        "7_to_13_pts": 3.0,
+        "14_plus_pts": 0.0
+      }
+    },
+    "league_baselines": {
+      "lg_sack_rate": 0.0659,
+      "lg_int_rate": 0.0211,
+      "lg_fumb_rate": 0.0084,
+      "total_dropbacks": 13225,
+      "total_passes": 12577,
+      "total_rushes": 9403,
+      "total_plays": 22628
+    },
+    "dqi_model_weights": {
+      "press_weight": 0.25,
+      "epa_weight": 0.25,
+      "stop3_weight": 0.2,
+      "takeaway_weight": 0.15,
+      "rz_stop_weight": 0.15,
+      "mean_base": 75.0,
+      "std_multiplier": 10.0,
+      "min_dqi": 50.0,
+      "max_dqi": 99.0
+    },
+    "tier_thresholds": {
+      "Priority": "proj_total >= 7.0",
+      "Speculative": "(proj_total >= 5.0 and not is_avoid_qb) or (is_backup and proj_sacks >= 3.0 and proj_total >= 4.5)",
+      "Neutral": "proj_total >= 4.5 and not (is_avoid_qb and proj_total < 5.0)",
+      "Avoid": "Default below thresholds or dangerous matchup",
+      "avoid_qbs": [
+        "Patrick Mahomes",
+        "Josh Allen",
+        "Joe Burrow",
+        "Jared Goff",
+        "C.J. Stroud",
+        "Dak Prescott",
+        "Bo Nix",
+        "Matthew Stafford",
+        "Brock Purdy"
+      ]
+    }
+  },
+  "published_projections": [
+    {
+      "Offense": "Cardinals (ARI)",
+      "Team": "ARI",
+      "W1": 1,
+      "W2": 6,
+      "W3": 2,
+      "W4": 11,
+      "W5": 6,
+      "W6": 1,
+      "W7": 3,
+      "W8": 13,
+      "W9": 10,
+      "W10": 14,
+      "W11": 6,
+      "W12": 19,
+      "Last_2_Games": 25,
+      "Last_4_Games": 49,
+      "Total_pts": 92,
+      "Target_DST": "PHI (@ ARI)",
+      "Starting_QB": "Kedon Slovis (Backup: Johnson benched / Beck Q)",
+      "Opp_Implied_Pts": 17.0,
+      "Def_Spread": 4.5,
+      "Proj_Sacks": 4.7,
+      "Proj_INTs": 0.5,
+      "Proj_Fumbles": 0.2,
+      "Exp_Bracket": 0.0,
+      "Proj_Fantasy_Pts": 5.8,
+      "Predicted_Floor": 2.8,
+      "Runway_W10_W12": [
+        {
+          "week": 13,
+          "matchup": "@ ARI",
+          "opp": "ARI",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 9.2
+        },
+        {
+          "week": 14,
+          "matchup": "vs IND",
+          "opp": "IND",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 9.4
+        },
+        {
+          "week": 15,
+          "matchup": "vs SEA",
+          "opp": "SEA",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 6.4
+        }
+      ],
+      "Runway_W12_W14": [
+        {
+          "week": 13,
+          "matchup": "@ ARI",
+          "opp": "ARI",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 9.2
+        },
+        {
+          "week": 14,
+          "matchup": "vs IND",
+          "opp": "IND",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 9.4
+        },
+        {
+          "week": 15,
+          "matchup": "vs SEA",
+          "opp": "SEA",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 6.4
+        }
+      ],
+      "Runway_W13_W15": [
+        {
+          "week": 13,
+          "matchup": "@ ARI",
+          "opp": "ARI",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 9.2
+        },
+        {
+          "week": 14,
+          "matchup": "vs IND",
+          "opp": "IND",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 9.4
+        },
+        {
+          "week": 15,
+          "matchup": "vs SEA",
+          "opp": "SEA",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 6.4
+        }
+      ],
+      "Runway_Grade": "A+",
+      "Runway_Avg_Pts": 8.33,
+      "Def_DQI": 66.3,
+      "Def_Pressure_Rate%": 17.6,
+      "Def_Pass_EPA": 0.112,
+      "Def_3rd_Stop%": 64.3,
+      "Def_Takeaway_Drive%": 19.2,
+      "Def_Punt_Drive%": 38.5,
+      "Def_RZ_TD_Allowed%": 33.3,
+      "Def_Injuries": "Healthy",
+      "Sacks_Per_Press%": 37.5,
+      "QB_Fumble_Rate%": 0.0,
+      "QB_Fumbles": 0,
+      "Off_Pass_EPA_L4": -0.299,
+      "NGS_TTT": "-",
+      "NGS_Agg%": "-",
+      "Gametime_Weather": "Dome (Indoors)",
+      "Streamer_Tier": "Speculative",
+      "Current_Week_Rationale": "High-upside Speculative matchup attacking a backup QB (5.8 proj pts). Facing backup Kedon Slovis (Johnson benched / Beck Q), who converts an elevated 37.5% of pressures to sacks (S/P%). The Cardinals have surrendered an elevated 49 fantasy points to opposing defenses over their last 4 games. PHI features a 17.6% pressure rate and 0.112 Def Pass EPA (66.3 DQI). They force turnovers on 19.2% of opponent drives. The Cardinals are implied for only 17.0 points, providing 0.0 projected bracket points. Projects for 4.7 sacks, 0.5 INTs, and 0.2 fumbles. Indoors in dome conditions. Defense enters healthy with no key starters ruled out."
+    },
+    {
+      "Offense": "Falcons (ATL)",
+      "Team": "ATL",
+      "W1": 15,
+      "W2": 21,
+      "W3": 1,
+      "W4": 1,
+      "W5": 4,
+      "W6": 8,
+      "W7": 0,
+      "W8": 14,
+      "W9": 1,
+      "W10": 8,
+      "W11": "BYE",
+      "W12": 13,
+      "Last_2_Games": 21,
+      "Last_4_Games": 36,
+      "Total_pts": 86,
+      "Target_DST": "DET (@ ATL)",
+      "Starting_QB": "Michael Penix Jr. (Starter)",
+      "Opp_Implied_Pts": 24.5,
+      "Def_Spread": 5.5,
+      "Proj_Sacks": 2.3,
+      "Proj_INTs": 1.5,
+      "Proj_Fumbles": 0.2,
+      "Exp_Bracket": 0.0,
+      "Proj_Fantasy_Pts": 4.9,
+      "Predicted_Floor": 1.8,
+      "Runway_W10_W12": [
+        {
+          "week": 13,
+          "matchup": "@ ATL",
+          "opp": "ATL",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 8.6
+        },
+        {
+          "week": 14,
+          "matchup": "vs TEN",
+          "opp": "TEN",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 5.67
+        },
+        {
+          "week": 15,
+          "matchup": "@ MIN",
+          "opp": "MIN",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 7.22
+        }
+      ],
+      "Runway_W12_W14": [
+        {
+          "week": 13,
+          "matchup": "@ ATL",
+          "opp": "ATL",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 8.6
+        },
+        {
+          "week": 14,
+          "matchup": "vs TEN",
+          "opp": "TEN",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 5.67
+        },
+        {
+          "week": 15,
+          "matchup": "@ MIN",
+          "opp": "MIN",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 7.22
+        }
+      ],
+      "Runway_W13_W15": [
+        {
+          "week": 13,
+          "matchup": "@ ATL",
+          "opp": "ATL",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 8.6
+        },
+        {
+          "week": 14,
+          "matchup": "vs TEN",
+          "opp": "TEN",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 5.67
+        },
+        {
+          "week": 15,
+          "matchup": "@ MIN",
+          "opp": "MIN",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 7.22
+        }
+      ],
+      "Runway_Grade": "A+",
+      "Runway_Avg_Pts": 7.16,
+      "Def_DQI": 69.3,
+      "Def_Pressure_Rate%": 24.8,
+      "Def_Pass_EPA": 0.101,
+      "Def_3rd_Stop%": 59.4,
+      "Def_Takeaway_Drive%": 38.5,
+      "Def_Punt_Drive%": 23.1,
+      "Def_RZ_TD_Allowed%": 45.8,
+      "Def_Injuries": "Healthy",
+      "Sacks_Per_Press%": 42.9,
+      "QB_Fumble_Rate%": 0.0,
+      "QB_Fumbles": 0,
+      "Off_Pass_EPA_L4": -0.302,
+      "NGS_TTT": 2.63,
+      "NGS_Agg%": 14.4,
+      "Gametime_Weather": "Dome (Indoors)",
+      "Streamer_Tier": "Neutral",
+      "Current_Week_Rationale": "Balanced Neutral matchup (4.9 proj pts). Facing Michael Penix Jr., who converts an elevated 42.9% of pressures to sacks (S/P%). The Falcons have surrendered an elevated 36 fantasy points to opposing defenses over their last 4 games. DET features a 24.8% pressure rate and 0.101 Def Pass EPA (69.3 DQI). They force turnovers on 38.5% of opponent drives. The Falcons are implied for 24.5 points (0.0 bracket points). Projects for 2.3 sacks, 1.5 INTs, and 0.2 fumbles. Indoors in dome conditions. Defense enters healthy with no key starters ruled out."
+    },
+    {
+      "Offense": "Ravens (BAL)",
+      "Team": "BAL",
+      "W1": 3,
+      "W2": 4,
+      "W3": 0,
+      "W4": 2,
+      "W5": 11,
+      "W6": 7,
+      "W7": 8,
+      "W8": 10,
+      "W9": 7,
+      "W10": 4,
+      "W11": 6,
+      "W12": 0,
+      "Last_2_Games": 6,
+      "Last_4_Games": 17,
+      "Total_pts": 62,
+      "Target_DST": "BYE (None)",
+      "Starting_QB": "Jacoby Brissett (Backup: Lamar on IR)",
+      "Opp_Implied_Pts": "-",
+      "Def_Spread": "-",
+      "Proj_Sacks": "-",
+      "Proj_INTs": "-",
+      "Proj_Fumbles": "-",
+      "Exp_Bracket": "-",
+      "Proj_Fantasy_Pts": "-",
+      "Predicted_Floor": "-",
+      "Runway_W10_W12": [],
+      "Runway_W12_W14": [],
+      "Runway_W13_W15": [],
+      "Runway_Grade": "BYE",
+      "Runway_Avg_Pts": 0.0,
+      "Def_DQI": "-",
+      "Def_Pressure_Rate%": "-",
+      "Def_Pass_EPA": "-",
+      "Def_3rd_Stop%": "-",
+      "Def_Takeaway_Drive%": "-",
+      "Def_Punt_Drive%": "-",
+      "Def_RZ_TD_Allowed%": "-",
+      "Def_Injuries": "BYE (None)",
+      "Sacks_Per_Press%": 17.9,
+      "QB_Fumble_Rate%": "-",
+      "QB_Fumbles": "-",
+      "Off_Pass_EPA_L4": -0.077,
+      "NGS_TTT": 2.84,
+      "NGS_Agg%": 20.1,
+      "Gametime_Weather": "BYE (N/A)",
+      "Streamer_Tier": "BYE",
+      "Current_Week_Rationale": "BYE WEEK (None) - Week 13 Bye (BAL). Defense holds 25.0% pressure rate and 62 fantasy points through Week 12."
+    },
+    {
+      "Offense": "Bills (BUF)",
+      "Team": "BUF",
+      "W1": 2,
+      "W2": 2,
+      "W3": 9,
+      "W4": 3,
+      "W5": 3,
+      "W6": 2,
+      "W7": "BYE",
+      "W8": 3,
+      "W9": 5,
+      "W10": 3,
+      "W11": 5,
+      "W12": 7,
+      "Last_2_Games": 12,
+      "Last_4_Games": 20,
+      "Total_pts": 44,
+      "Target_DST": "NE (Home)",
+      "Starting_QB": "Josh Allen (Starter)",
+      "Opp_Implied_Pts": 26.0,
+      "Def_Spread": -9.5,
+      "Proj_Sacks": 3.2,
+      "Proj_INTs": 2.0,
+      "Proj_Fumbles": 0.2,
+      "Exp_Bracket": 0.0,
+      "Proj_Fantasy_Pts": 6.5,
+      "Predicted_Floor": 2.5,
+      "Runway_W10_W12": [
+        {
+          "week": 13,
+          "matchup": "vs BUF",
+          "opp": "BUF",
+          "is_home": true,
+          "diff": "neutral",
+          "opp_ppg": 4.89
+        },
+        {
+          "week": 14,
+          "matchup": "vs MIN",
+          "opp": "MIN",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 7.22
+        },
+        {
+          "week": 15,
+          "matchup": "@ KC",
+          "opp": "KC",
+          "is_home": false,
+          "diff": "hard",
+          "opp_ppg": 3.44
+        }
+      ],
+      "Runway_W12_W14": [
+        {
+          "week": 13,
+          "matchup": "vs BUF",
+          "opp": "BUF",
+          "is_home": true,
+          "diff": "neutral",
+          "opp_ppg": 4.89
+        },
+        {
+          "week": 14,
+          "matchup": "vs MIN",
+          "opp": "MIN",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 7.22
+        },
+        {
+          "week": 15,
+          "matchup": "@ KC",
+          "opp": "KC",
+          "is_home": false,
+          "diff": "hard",
+          "opp_ppg": 3.44
+        }
+      ],
+      "Runway_W13_W15": [
+        {
+          "week": 13,
+          "matchup": "vs BUF",
+          "opp": "BUF",
+          "is_home": true,
+          "diff": "neutral",
+          "opp_ppg": 4.89
+        },
+        {
+          "week": 14,
+          "matchup": "vs MIN",
+          "opp": "MIN",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 7.22
+        },
+        {
+          "week": 15,
+          "matchup": "@ KC",
+          "opp": "KC",
+          "is_home": false,
+          "diff": "hard",
+          "opp_ppg": 3.44
+        }
+      ],
+      "Runway_Grade": "B",
+      "Runway_Avg_Pts": 5.18,
+      "Def_DQI": 76.8,
+      "Def_Pressure_Rate%": 22.8,
+      "Def_Pass_EPA": 0.075,
+      "Def_3rd_Stop%": 67.5,
+      "Def_Takeaway_Drive%": 50.0,
+      "Def_Punt_Drive%": 46.2,
+      "Def_RZ_TD_Allowed%": 21.1,
+      "Def_Injuries": "Harold Landry III (LB - IR)",
+      "Sacks_Per_Press%": 33.3,
+      "QB_Fumble_Rate%": 1.1,
+      "QB_Fumbles": 4,
+      "Off_Pass_EPA_L4": -0.033,
+      "NGS_TTT": 2.89,
+      "NGS_Agg%": 13.6,
+      "Gametime_Weather": "Clear / Mild (39\u00b0F, 6mph)",
+      "Streamer_Tier": "Neutral",
+      "Current_Week_Rationale": "Balanced Neutral matchup (6.5 proj pts). Facing Josh Allen, who converts an elevated 33.3% of pressures to sacks (S/P%). NE features a 22.8% pressure rate and 0.075 Def Pass EPA (76.8 DQI). They force turnovers on 50.0% of opponent drives. The Bills are implied for 26.0 points (0.0 bracket points). Projects for 3.2 sacks, 2.0 INTs, and 0.2 fumbles. Note defensive injuries: Harold Landry III (LB - IR)."
+    },
+    {
+      "Offense": "Panthers (CAR)",
+      "Team": "CAR",
+      "W1": 5,
+      "W2": 2,
+      "W3": 4,
+      "W4": 3,
+      "W5": "BYE",
+      "W6": 2,
+      "W7": 18,
+      "W8": 8,
+      "W9": 5,
+      "W10": 3,
+      "W11": 12,
+      "W12": 3,
+      "Last_2_Games": 15,
+      "Last_4_Games": 23,
+      "Total_pts": 65,
+      "Target_DST": "MIN (Home)",
+      "Starting_QB": "Bryce Young (Starter)",
+      "Opp_Implied_Pts": 18.5,
+      "Def_Spread": 6.5,
+      "Proj_Sacks": 5.3,
+      "Proj_INTs": 1.0,
+      "Proj_Fumbles": 0.7,
+      "Exp_Bracket": 0.0,
+      "Proj_Fantasy_Pts": 7.9,
+      "Predicted_Floor": 3.3,
+      "Runway_W10_W12": [
+        {
+          "week": 13,
+          "matchup": "vs CAR",
+          "opp": "CAR",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 7.22
+        },
+        {
+          "week": 14,
+          "matchup": "@ NE",
+          "opp": "NE",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.1
+        },
+        {
+          "week": 15,
+          "matchup": "vs DET",
+          "opp": "DET",
+          "is_home": true,
+          "diff": "hard",
+          "opp_ppg": 3.44
+        }
+      ],
+      "Runway_W12_W14": [
+        {
+          "week": 13,
+          "matchup": "vs CAR",
+          "opp": "CAR",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 7.22
+        },
+        {
+          "week": 14,
+          "matchup": "@ NE",
+          "opp": "NE",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.1
+        },
+        {
+          "week": 15,
+          "matchup": "vs DET",
+          "opp": "DET",
+          "is_home": true,
+          "diff": "hard",
+          "opp_ppg": 3.44
+        }
+      ],
+      "Runway_W13_W15": [
+        {
+          "week": 13,
+          "matchup": "vs CAR",
+          "opp": "CAR",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 7.22
+        },
+        {
+          "week": 14,
+          "matchup": "@ NE",
+          "opp": "NE",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.1
+        },
+        {
+          "week": 15,
+          "matchup": "vs DET",
+          "opp": "DET",
+          "is_home": true,
+          "diff": "hard",
+          "opp_ppg": 3.44
+        }
+      ],
+      "Runway_Grade": "A",
+      "Runway_Avg_Pts": 5.59,
+      "Def_DQI": 94.3,
+      "Def_Pressure_Rate%": 35.4,
+      "Def_Pass_EPA": -0.099,
+      "Def_3rd_Stop%": 70.3,
+      "Def_Takeaway_Drive%": 77.8,
+      "Def_Punt_Drive%": 29.6,
+      "Def_RZ_TD_Allowed%": 17.6,
+      "Def_Injuries": "Healthy",
+      "Sacks_Per_Press%": 29.7,
+      "QB_Fumble_Rate%": 0.5,
+      "QB_Fumbles": 2,
+      "Off_Pass_EPA_L4": 0.082,
+      "NGS_TTT": 2.81,
+      "NGS_Agg%": 13.4,
+      "Gametime_Weather": "Dome (Indoors)",
+      "Streamer_Tier": "Priority",
+      "Current_Week_Rationale": "Elite high-floor Priority streamer (7.9 proj pts, 3.3 floor). Facing Bryce Young, who converts 29.7% of pressures into sacks. MIN features a 35.4% pressure rate and -0.099 Def Pass EPA (94.3 DQI). Their 3rd-down defense is stout, halting 70.3% of attempts. The Panthers are implied for 18.5 points (0.0 bracket points). Projects for 5.3 sacks, 1.0 INTs, and 0.7 fumbles. Indoors in dome conditions. Defense enters healthy with no key starters ruled out."
+    },
+    {
+      "Offense": "Bears (CHI)",
+      "Team": "CHI",
+      "W1": 3,
+      "W2": 13,
+      "W3": 0,
+      "W4": 3,
+      "W5": 12,
+      "W6": 5,
+      "W7": 3,
+      "W8": 2,
+      "W9": 6,
+      "W10": "BYE",
+      "W11": 4,
+      "W12": 7,
+      "Last_2_Games": 11,
+      "Last_4_Games": 19,
+      "Total_pts": 58,
+      "Target_DST": "JAX (@ CHI)",
+      "Starting_QB": "Caleb Williams (Starter)",
+      "Opp_Implied_Pts": 24.5,
+      "Def_Spread": -3.5,
+      "Proj_Sacks": 1.2,
+      "Proj_INTs": 1.3,
+      "Proj_Fumbles": 0.7,
+      "Exp_Bracket": 0.0,
+      "Proj_Fantasy_Pts": 4.2,
+      "Predicted_Floor": 1.1,
+      "Runway_W10_W12": [
+        {
+          "week": 13,
+          "matchup": "@ CHI",
+          "opp": "CHI",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.44
+        },
+        {
+          "week": 14,
+          "matchup": "vs PIT",
+          "opp": "PIT",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 6.22
+        },
+        {
+          "week": 15,
+          "matchup": "@ HOU",
+          "opp": "HOU",
+          "is_home": false,
+          "diff": "neutral",
+          "opp_ppg": 4.33
+        }
+      ],
+      "Runway_W12_W14": [
+        {
+          "week": 13,
+          "matchup": "@ CHI",
+          "opp": "CHI",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.44
+        },
+        {
+          "week": 14,
+          "matchup": "vs PIT",
+          "opp": "PIT",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 6.22
+        },
+        {
+          "week": 15,
+          "matchup": "@ HOU",
+          "opp": "HOU",
+          "is_home": false,
+          "diff": "neutral",
+          "opp_ppg": 4.33
+        }
+      ],
+      "Runway_W13_W15": [
+        {
+          "week": 13,
+          "matchup": "@ CHI",
+          "opp": "CHI",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.44
+        },
+        {
+          "week": 14,
+          "matchup": "vs PIT",
+          "opp": "PIT",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 6.22
+        },
+        {
+          "week": 15,
+          "matchup": "@ HOU",
+          "opp": "HOU",
+          "is_home": false,
+          "diff": "neutral",
+          "opp_ppg": 4.33
+        }
+      ],
+      "Runway_Grade": "A",
+      "Runway_Avg_Pts": 5.66,
+      "Def_DQI": 82.2,
+      "Def_Pressure_Rate%": 19.0,
+      "Def_Pass_EPA": -0.061,
+      "Def_3rd_Stop%": 70.7,
+      "Def_Takeaway_Drive%": 68.0,
+      "Def_Punt_Drive%": 24.0,
+      "Def_RZ_TD_Allowed%": 14.3,
+      "Def_Injuries": "Healthy",
+      "Sacks_Per_Press%": 33.3,
+      "QB_Fumble_Rate%": 1.1,
+      "QB_Fumbles": 3,
+      "Off_Pass_EPA_L4": 0.002,
+      "NGS_TTT": 3.2,
+      "NGS_Agg%": 13.0,
+      "Gametime_Weather": "Windy (18 mph, g34), Heavy Rain (0.52\")",
+      "Streamer_Tier": "Avoid",
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (4.2 proj pts). Facing Caleb Williams, who converts an elevated 33.3% of pressures to sacks (S/P%) while holding the ball for 3.2s (TTT). JAX features a 19.0% pressure rate and -0.061 Def Pass EPA (82.2 DQI). Their 3rd-down defense is stout, halting 70.7% of attempts. The Bears are implied for 24.5 points (0.0 bracket points). Projects for 1.2 sacks, 1.3 INTs, and 0.7 fumbles. Weather alert: Windy (18 mph, g34), Heavy Rain (0.52\") could create slippery ball conditions. Defense enters healthy with no key starters ruled out."
+    },
+    {
+      "Offense": "Bengals (CIN)",
+      "Team": "CIN",
+      "W1": 8,
+      "W2": 5,
+      "W3": 3,
+      "W4": 4,
+      "W5": 1,
+      "W6": "BYE",
+      "W7": 1,
+      "W8": 7,
+      "W9": 2,
+      "W10": 1,
+      "W11": 3,
+      "W12": 2,
+      "Last_2_Games": 5,
+      "Last_4_Games": 8,
+      "Total_pts": 37,
+      "Target_DST": "CLE (Home)",
+      "Starting_QB": "Joe Burrow (Starter)",
+      "Opp_Implied_Pts": 24.5,
+      "Def_Spread": -6.5,
+      "Proj_Sacks": 2.9,
+      "Proj_INTs": 0.0,
+      "Proj_Fumbles": 0.0,
+      "Exp_Bracket": 0.0,
+      "Proj_Fantasy_Pts": 2.9,
+      "Predicted_Floor": 1.6,
+      "Runway_W10_W12": [
+        {
+          "week": 13,
+          "matchup": "vs CIN",
+          "opp": "CIN",
+          "is_home": true,
+          "diff": "neutral",
+          "opp_ppg": 4.11
+        },
+        {
+          "week": 14,
+          "matchup": "vs ATL",
+          "opp": "ATL",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 8.6
+        },
+        {
+          "week": 15,
+          "matchup": "@ NYG",
+          "opp": "NYG",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.56
+        }
+      ],
+      "Runway_W12_W14": [
+        {
+          "week": 13,
+          "matchup": "vs CIN",
+          "opp": "CIN",
+          "is_home": true,
+          "diff": "neutral",
+          "opp_ppg": 4.11
+        },
+        {
+          "week": 14,
+          "matchup": "vs ATL",
+          "opp": "ATL",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 8.6
+        },
+        {
+          "week": 15,
+          "matchup": "@ NYG",
+          "opp": "NYG",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.56
+        }
+      ],
+      "Runway_W13_W15": [
+        {
+          "week": 13,
+          "matchup": "vs CIN",
+          "opp": "CIN",
+          "is_home": true,
+          "diff": "neutral",
+          "opp_ppg": 4.11
+        },
+        {
+          "week": 14,
+          "matchup": "vs ATL",
+          "opp": "ATL",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 8.6
+        },
+        {
+          "week": 15,
+          "matchup": "@ NYG",
+          "opp": "NYG",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.56
+        }
+      ],
+      "Runway_Grade": "A+",
+      "Runway_Avg_Pts": 6.42,
+      "Def_DQI": 78.5,
+      "Def_Pressure_Rate%": 24.6,
+      "Def_Pass_EPA": -0.005,
+      "Def_3rd_Stop%": 65.2,
+      "Def_Takeaway_Drive%": 48.0,
+      "Def_Punt_Drive%": 20.0,
+      "Def_RZ_TD_Allowed%": 25.0,
+      "Def_Injuries": "Healthy",
+      "Sacks_Per_Press%": 25.8,
+      "QB_Fumble_Rate%": 0.5,
+      "QB_Fumbles": 2,
+      "Off_Pass_EPA_L4": 0.329,
+      "NGS_TTT": 2.71,
+      "NGS_Agg%": 13.8,
+      "Gametime_Weather": "Rain (0.14\")",
+      "Streamer_Tier": "Avoid",
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (2.9 proj pts). Facing Joe Burrow, who converts 25.8% of pressures into sacks. The Bengals enter in strong offensive form (+0.329 Pass EPA over their last 4 games). CLE features a 24.6% pressure rate and -0.005 Def Pass EPA (78.5 DQI). They force turnovers on 48.0% of opponent drives. The Bengals are implied for 24.5 points (0.0 bracket points). Projects for 2.9 sacks, 0.0 INTs, and 0.0 fumbles. Weather alert: Rain (0.14\") could create slippery ball conditions. Defense enters healthy with no key starters ruled out."
+    },
+    {
+      "Offense": "Browns (CLE)",
+      "Team": "CLE",
+      "W1": 10,
+      "W2": 2,
+      "W3": 3,
+      "W4": 4,
+      "W5": 13,
+      "W6": 8,
+      "W7": 3,
+      "W8": 17,
+      "W9": 5,
+      "W10": 5,
+      "W11": "BYE",
+      "W12": 7,
+      "Last_2_Games": 12,
+      "Last_4_Games": 34,
+      "Total_pts": 77,
+      "Target_DST": "CIN (@ CLE)",
+      "Starting_QB": "Shedeur Sanders (Backup: Watson out for season)",
+      "Opp_Implied_Pts": 18.0,
+      "Def_Spread": 6.5,
+      "Proj_Sacks": 3.9,
+      "Proj_INTs": 0.6,
+      "Proj_Fumbles": 0.0,
+      "Exp_Bracket": 0.0,
+      "Proj_Fantasy_Pts": 4.8,
+      "Predicted_Floor": 2.4,
+      "Runway_W10_W12": [
+        {
+          "week": 13,
+          "matchup": "@ CLE",
+          "opp": "CLE",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 7.7
+        },
+        {
+          "week": 14,
+          "matchup": "vs KC",
+          "opp": "KC",
+          "is_home": true,
+          "diff": "hard",
+          "opp_ppg": 3.44
+        },
+        {
+          "week": 15,
+          "matchup": "@ CAR",
+          "opp": "CAR",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 7.22
+        }
+      ],
+      "Runway_W12_W14": [
+        {
+          "week": 13,
+          "matchup": "@ CLE",
+          "opp": "CLE",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 7.7
+        },
+        {
+          "week": 14,
+          "matchup": "vs KC",
+          "opp": "KC",
+          "is_home": true,
+          "diff": "hard",
+          "opp_ppg": 3.44
+        },
+        {
+          "week": 15,
+          "matchup": "@ CAR",
+          "opp": "CAR",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 7.22
+        }
+      ],
+      "Runway_W13_W15": [
+        {
+          "week": 13,
+          "matchup": "@ CLE",
+          "opp": "CLE",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 7.7
+        },
+        {
+          "week": 14,
+          "matchup": "vs KC",
+          "opp": "KC",
+          "is_home": true,
+          "diff": "hard",
+          "opp_ppg": 3.44
+        },
+        {
+          "week": 15,
+          "matchup": "@ CAR",
+          "opp": "CAR",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 7.22
+        }
+      ],
+      "Runway_Grade": "A",
+      "Runway_Avg_Pts": 6.12,
+      "Def_DQI": 76.1,
+      "Def_Pressure_Rate%": 21.0,
+      "Def_Pass_EPA": 0.02,
+      "Def_3rd_Stop%": 61.8,
+      "Def_Takeaway_Drive%": 54.2,
+      "Def_Punt_Drive%": 12.5,
+      "Def_RZ_TD_Allowed%": 14.3,
+      "Def_Injuries": "Healthy",
+      "Sacks_Per_Press%": 39.2,
+      "QB_Fumble_Rate%": 0.0,
+      "QB_Fumbles": 0,
+      "Off_Pass_EPA_L4": 0.007,
+      "NGS_TTT": "-",
+      "NGS_Agg%": "-",
+      "Gametime_Weather": "Rain (0.14\")",
+      "Streamer_Tier": "Speculative",
+      "Current_Week_Rationale": "High-upside Speculative matchup attacking a backup QB (4.8 proj pts). Facing backup Shedeur Sanders (Watson out for season), who converts an elevated 39.2% of pressures to sacks (S/P%). CIN features a 21.0% pressure rate and 0.020 Def Pass EPA (76.1 DQI). They force turnovers on 54.2% of opponent drives. The Browns are implied for 18.0 points (0.0 bracket points). Projects for 3.9 sacks, 0.6 INTs, and 0.0 fumbles. Weather alert: Rain (0.14\") could create slippery ball conditions. Defense enters healthy with no key starters ruled out."
+    },
+    {
+      "Offense": "Cowboys (DAL)",
+      "Team": "DAL",
+      "W1": 1,
+      "W2": 2,
+      "W3": 2,
+      "W4": 3,
+      "W5": 3,
+      "W6": 6,
+      "W7": 0,
+      "W8": 4,
+      "W9": 5,
+      "W10": 3,
+      "W11": 0,
+      "W12": 16,
+      "Last_2_Games": 16,
+      "Last_4_Games": 24,
+      "Total_pts": 45,
+      "Target_DST": "SEA (Home)",
+      "Starting_QB": "Dak Prescott (Starter)",
+      "Opp_Implied_Pts": 22.5,
+      "Def_Spread": 6.5,
+      "Proj_Sacks": 2.0,
+      "Proj_INTs": 0.2,
+      "Proj_Fumbles": 0.3,
+      "Exp_Bracket": 0.0,
+      "Proj_Fantasy_Pts": 2.8,
+      "Predicted_Floor": 1.2,
+      "Runway_W10_W12": [
+        {
+          "week": 13,
+          "matchup": "vs DAL",
+          "opp": "DAL",
+          "is_home": true,
+          "diff": "neutral",
+          "opp_ppg": 4.5
+        },
+        {
+          "week": 14,
+          "matchup": "vs NYG",
+          "opp": "NYG",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 6.56
+        },
+        {
+          "week": 15,
+          "matchup": "@ PHI",
+          "opp": "PHI",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.44
+        }
+      ],
+      "Runway_W12_W14": [
+        {
+          "week": 13,
+          "matchup": "vs DAL",
+          "opp": "DAL",
+          "is_home": true,
+          "diff": "neutral",
+          "opp_ppg": 4.5
+        },
+        {
+          "week": 14,
+          "matchup": "vs NYG",
+          "opp": "NYG",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 6.56
+        },
+        {
+          "week": 15,
+          "matchup": "@ PHI",
+          "opp": "PHI",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.44
+        }
+      ],
+      "Runway_W13_W15": [
+        {
+          "week": 13,
+          "matchup": "vs DAL",
+          "opp": "DAL",
+          "is_home": true,
+          "diff": "neutral",
+          "opp_ppg": 4.5
+        },
+        {
+          "week": 14,
+          "matchup": "vs NYG",
+          "opp": "NYG",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 6.56
+        },
+        {
+          "week": 15,
+          "matchup": "@ PHI",
+          "opp": "PHI",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.44
+        }
+      ],
+      "Runway_Grade": "A",
+      "Runway_Avg_Pts": 5.83,
+      "Def_DQI": 82.7,
+      "Def_Pressure_Rate%": 25.8,
+      "Def_Pass_EPA": -0.069,
+      "Def_3rd_Stop%": 68.9,
+      "Def_Takeaway_Drive%": 44.4,
+      "Def_Punt_Drive%": 48.1,
+      "Def_RZ_TD_Allowed%": 22.2,
+      "Def_Injuries": "Healthy",
+      "Sacks_Per_Press%": 21.2,
+      "QB_Fumble_Rate%": 0.2,
+      "QB_Fumbles": 1,
+      "Off_Pass_EPA_L4": 0.326,
+      "NGS_TTT": 2.82,
+      "NGS_Agg%": 18.5,
+      "Gametime_Weather": "Clear / Mild (41\u00b0F, 2mph)",
+      "Streamer_Tier": "Avoid",
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (2.8 proj pts). Facing Dak Prescott, who converts 21.2% of pressures into sacks. The Cowboys enter in strong offensive form (+0.326 Pass EPA over their last 4 games). SEA features a 25.8% pressure rate and -0.069 Def Pass EPA (82.7 DQI). They force turnovers on 44.4% of opponent drives. The Cowboys are implied for 22.5 points (0.0 bracket points). Projects for 2.0 sacks, 0.2 INTs, and 0.3 fumbles. Defense enters healthy with no key starters ruled out."
+    },
+    {
+      "Offense": "Broncos (DEN)",
+      "Team": "DEN",
+      "W1": 9,
+      "W2": 1,
+      "W3": 2,
+      "W4": 1,
+      "W5": 2,
+      "W6": 2,
+      "W7": 1,
+      "W8": 1,
+      "W9": 2,
+      "W10": "BYE",
+      "W11": 2,
+      "W12": 25,
+      "Last_2_Games": 27,
+      "Last_4_Games": 30,
+      "Total_pts": 48,
+      "Target_DST": "MIA (@ DEN)",
+      "Starting_QB": "Bo Nix (Starter)",
+      "Opp_Implied_Pts": 26.5,
+      "Def_Spread": -16.5,
+      "Proj_Sacks": 1.6,
+      "Proj_INTs": 1.9,
+      "Proj_Fumbles": 0.1,
+      "Exp_Bracket": 0.0,
+      "Proj_Fantasy_Pts": 4.6,
+      "Predicted_Floor": 1.5,
+      "Runway_W10_W12": [
+        {
+          "week": 13,
+          "matchup": "@ DEN",
+          "opp": "DEN",
+          "is_home": false,
+          "diff": "neutral",
+          "opp_ppg": 5.33
+        },
+        {
+          "week": 14,
+          "matchup": "vs CHI",
+          "opp": "CHI",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 6.44
+        },
+        {
+          "week": 15,
+          "matchup": "@ GB",
+          "opp": "GB",
+          "is_home": false,
+          "diff": "neutral",
+          "opp_ppg": 5.0
+        }
+      ],
+      "Runway_W12_W14": [
+        {
+          "week": 13,
+          "matchup": "@ DEN",
+          "opp": "DEN",
+          "is_home": false,
+          "diff": "neutral",
+          "opp_ppg": 5.33
+        },
+        {
+          "week": 14,
+          "matchup": "vs CHI",
+          "opp": "CHI",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 6.44
+        },
+        {
+          "week": 15,
+          "matchup": "@ GB",
+          "opp": "GB",
+          "is_home": false,
+          "diff": "neutral",
+          "opp_ppg": 5.0
+        }
+      ],
+      "Runway_W13_W15": [
+        {
+          "week": 13,
+          "matchup": "@ DEN",
+          "opp": "DEN",
+          "is_home": false,
+          "diff": "neutral",
+          "opp_ppg": 5.33
+        },
+        {
+          "week": 14,
+          "matchup": "vs CHI",
+          "opp": "CHI",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 6.44
+        },
+        {
+          "week": 15,
+          "matchup": "@ GB",
+          "opp": "GB",
+          "is_home": false,
+          "diff": "neutral",
+          "opp_ppg": 5.0
+        }
+      ],
+      "Runway_Grade": "A",
+      "Runway_Avg_Pts": 5.59,
+      "Def_DQI": 68.3,
+      "Def_Pressure_Rate%": 20.3,
+      "Def_Pass_EPA": 0.137,
+      "Def_3rd_Stop%": 59.3,
+      "Def_Takeaway_Drive%": 46.2,
+      "Def_Punt_Drive%": 19.2,
+      "Def_RZ_TD_Allowed%": 30.0,
+      "Def_Injuries": "Healthy",
+      "Sacks_Per_Press%": 31.6,
+      "QB_Fumble_Rate%": 2.4,
+      "QB_Fumbles": 9,
+      "Off_Pass_EPA_L4": -0.016,
+      "NGS_TTT": 2.93,
+      "NGS_Agg%": 11.0,
+      "Gametime_Weather": "Freezing (30\u00b0F)",
+      "Streamer_Tier": "Avoid",
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (4.6 proj pts). Facing Bo Nix, who converts 31.6% of pressures into sacks. MIA features a 20.3% pressure rate and 0.137 Def Pass EPA (68.3 DQI). They force turnovers on 46.2% of opponent drives. The Broncos are implied for 26.5 points (0.0 bracket points). Projects for 1.6 sacks, 1.9 INTs, and 0.1 fumbles. Defense enters healthy with no key starters ruled out."
+    },
+    {
+      "Offense": "Lions (DET)",
+      "Team": "DET",
+      "W1": 2,
+      "W2": 4,
+      "W3": 2,
+      "W4": 1,
+      "W5": 3,
+      "W6": "BYE",
+      "W7": 3,
+      "W8": 5,
+      "W9": 4,
+      "W10": 4,
+      "W11": 1,
+      "W12": 2,
+      "Last_2_Games": 3,
+      "Last_4_Games": 11,
+      "Total_pts": 31,
+      "Target_DST": "ATL (Home)",
+      "Starting_QB": "Jared Goff (Starter)",
+      "Opp_Implied_Pts": 30.0,
+      "Def_Spread": -5.5,
+      "Proj_Sacks": 1.3,
+      "Proj_INTs": 0.5,
+      "Proj_Fumbles": 0.0,
+      "Exp_Bracket": 0.0,
+      "Proj_Fantasy_Pts": 2.1,
+      "Predicted_Floor": 0.9,
+      "Runway_W10_W12": [
+        {
+          "week": 13,
+          "matchup": "vs DET",
+          "opp": "DET",
+          "is_home": true,
+          "diff": "hard",
+          "opp_ppg": 3.44
+        },
+        {
+          "week": 14,
+          "matchup": "@ CLE",
+          "opp": "CLE",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 7.7
+        },
+        {
+          "week": 15,
+          "matchup": "@ WAS",
+          "opp": "WAS",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.33
+        }
+      ],
+      "Runway_W12_W14": [
+        {
+          "week": 13,
+          "matchup": "vs DET",
+          "opp": "DET",
+          "is_home": true,
+          "diff": "hard",
+          "opp_ppg": 3.44
+        },
+        {
+          "week": 14,
+          "matchup": "@ CLE",
+          "opp": "CLE",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 7.7
+        },
+        {
+          "week": 15,
+          "matchup": "@ WAS",
+          "opp": "WAS",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.33
+        }
+      ],
+      "Runway_W13_W15": [
+        {
+          "week": 13,
+          "matchup": "vs DET",
+          "opp": "DET",
+          "is_home": true,
+          "diff": "hard",
+          "opp_ppg": 3.44
+        },
+        {
+          "week": 14,
+          "matchup": "@ CLE",
+          "opp": "CLE",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 7.7
+        },
+        {
+          "week": 15,
+          "matchup": "@ WAS",
+          "opp": "WAS",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.33
+        }
+      ],
+      "Runway_Grade": "A",
+      "Runway_Avg_Pts": 5.82,
+      "Def_DQI": 72.8,
+      "Def_Pressure_Rate%": 23.0,
+      "Def_Pass_EPA": 0.07,
+      "Def_3rd_Stop%": 62.6,
+      "Def_Takeaway_Drive%": 37.0,
+      "Def_Punt_Drive%": 25.9,
+      "Def_RZ_TD_Allowed%": 27.8,
+      "Def_Injuries": "Samson Ebukam (DL - IR)",
+      "Sacks_Per_Press%": 24.1,
+      "QB_Fumble_Rate%": 1.8,
+      "QB_Fumbles": 7,
+      "Off_Pass_EPA_L4": 0.13,
+      "NGS_TTT": 2.85,
+      "NGS_Agg%": 14.9,
+      "Gametime_Weather": "Dome (Indoors)",
+      "Streamer_Tier": "Avoid",
+      "Current_Week_Rationale": "Severe high-scoring risk matchup to Avoid (2.1 proj pts). Facing Jared Goff, who converts 24.1% of pressures into sacks. ATL features a 23.0% pressure rate and 0.070 Def Pass EPA (72.8 DQI). They force turnovers on 37.0% of opponent drives. The Lions are implied for 30.0 points (0.0 bracket points). Projects for 1.3 sacks, 0.5 INTs, and 0.0 fumbles. Indoors in dome conditions. Note defensive injuries: Samson Ebukam (DL - IR)."
+    },
+    {
+      "Offense": "Packers (GB)",
+      "Team": "GB",
+      "W1": 6,
+      "W2": 4,
+      "W3": 2,
+      "W4": 2,
+      "W5": 2,
+      "W6": 4,
+      "W7": 2,
+      "W8": 3,
+      "W9": 3,
+      "W10": 15,
+      "W11": "BYE",
+      "W12": 7,
+      "Last_2_Games": 22,
+      "Last_4_Games": 28,
+      "Total_pts": 50,
+      "Target_DST": "NO (Home)",
+      "Starting_QB": "Jordan Love (Starter)",
+      "Opp_Implied_Pts": 25.0,
+      "Def_Spread": -6.5,
+      "Proj_Sacks": 4.2,
+      "Proj_INTs": 0.4,
+      "Proj_Fumbles": 0.5,
+      "Exp_Bracket": 0.0,
+      "Proj_Fantasy_Pts": 5.6,
+      "Predicted_Floor": 2.5,
+      "Runway_W10_W12": [
+        {
+          "week": 13,
+          "matchup": "vs GB",
+          "opp": "GB",
+          "is_home": true,
+          "diff": "neutral",
+          "opp_ppg": 5.0
+        },
+        {
+          "week": 14,
+          "matchup": "@ CAR",
+          "opp": "CAR",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 7.22
+        },
+        {
+          "week": 15,
+          "matchup": "@ TB",
+          "opp": "TB",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 7.89
+        }
+      ],
+      "Runway_W12_W14": [
+        {
+          "week": 13,
+          "matchup": "vs GB",
+          "opp": "GB",
+          "is_home": true,
+          "diff": "neutral",
+          "opp_ppg": 5.0
+        },
+        {
+          "week": 14,
+          "matchup": "@ CAR",
+          "opp": "CAR",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 7.22
+        },
+        {
+          "week": 15,
+          "matchup": "@ TB",
+          "opp": "TB",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 7.89
+        }
+      ],
+      "Runway_W13_W15": [
+        {
+          "week": 13,
+          "matchup": "vs GB",
+          "opp": "GB",
+          "is_home": true,
+          "diff": "neutral",
+          "opp_ppg": 5.0
+        },
+        {
+          "week": 14,
+          "matchup": "@ CAR",
+          "opp": "CAR",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 7.22
+        },
+        {
+          "week": 15,
+          "matchup": "@ TB",
+          "opp": "TB",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 7.89
+        }
+      ],
+      "Runway_Grade": "A+",
+      "Runway_Avg_Pts": 6.7,
+      "Def_DQI": 71.2,
+      "Def_Pressure_Rate%": 22.8,
+      "Def_Pass_EPA": 0.063,
+      "Def_3rd_Stop%": 59.3,
+      "Def_Takeaway_Drive%": 36.7,
+      "Def_Punt_Drive%": 33.3,
+      "Def_RZ_TD_Allowed%": 29.2,
+      "Def_Injuries": "Healthy",
+      "Sacks_Per_Press%": 38.7,
+      "QB_Fumble_Rate%": 1.2,
+      "QB_Fumbles": 5,
+      "Off_Pass_EPA_L4": 0.092,
+      "NGS_TTT": 2.6,
+      "NGS_Agg%": 16.6,
+      "Gametime_Weather": "Dome (Indoors)",
+      "Streamer_Tier": "Speculative",
+      "Current_Week_Rationale": "Intriguing Speculative streamer (5.6 proj pts). Facing Jordan Love, who converts an elevated 38.7% of pressures to sacks (S/P%) with a quick 2.6s Time to Throw. NO features a 22.8% pressure rate and 0.063 Def Pass EPA (71.2 DQI). They force turnovers on 36.7% of opponent drives. The Packers are implied for 25.0 points (0.0 bracket points). Projects for 4.2 sacks, 0.4 INTs, and 0.5 fumbles. Indoors in dome conditions. Defense enters healthy with no key starters ruled out."
+    },
+    {
+      "Offense": "Texans (HOU)",
+      "Team": "HOU",
+      "W1": 5,
+      "W2": 11,
+      "W3": 3,
+      "W4": 2,
+      "W5": 2,
+      "W6": 1,
+      "W7": 1,
+      "W8": "BYE",
+      "W9": 2,
+      "W10": 2,
+      "W11": 2,
+      "W12": 8,
+      "Last_2_Games": 10,
+      "Last_4_Games": 14,
+      "Total_pts": 39,
+      "Target_DST": "PIT (Home)",
+      "Starting_QB": "C.J. Stroud (Starter)",
+      "Opp_Implied_Pts": 21.0,
+      "Def_Spread": -2.5,
+      "Proj_Sacks": 3.9,
+      "Proj_INTs": 0.4,
+      "Proj_Fumbles": 0.0,
+      "Exp_Bracket": 0.0,
+      "Proj_Fantasy_Pts": 4.5,
+      "Predicted_Floor": 2.3,
+      "Runway_W10_W12": [
+        {
+          "week": 13,
+          "matchup": "vs HOU",
+          "opp": "HOU",
+          "is_home": true,
+          "diff": "neutral",
+          "opp_ppg": 4.33
+        },
+        {
+          "week": 14,
+          "matchup": "@ JAX",
+          "opp": "JAX",
+          "is_home": false,
+          "diff": "hard",
+          "opp_ppg": 3.33
+        },
+        {
+          "week": 15,
+          "matchup": "vs BAL",
+          "opp": "BAL",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 6.2
+        }
+      ],
+      "Runway_W12_W14": [
+        {
+          "week": 13,
+          "matchup": "vs HOU",
+          "opp": "HOU",
+          "is_home": true,
+          "diff": "neutral",
+          "opp_ppg": 4.33
+        },
+        {
+          "week": 14,
+          "matchup": "@ JAX",
+          "opp": "JAX",
+          "is_home": false,
+          "diff": "hard",
+          "opp_ppg": 3.33
+        },
+        {
+          "week": 15,
+          "matchup": "vs BAL",
+          "opp": "BAL",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 6.2
+        }
+      ],
+      "Runway_W13_W15": [
+        {
+          "week": 13,
+          "matchup": "vs HOU",
+          "opp": "HOU",
+          "is_home": true,
+          "diff": "neutral",
+          "opp_ppg": 4.33
+        },
+        {
+          "week": 14,
+          "matchup": "@ JAX",
+          "opp": "JAX",
+          "is_home": false,
+          "diff": "hard",
+          "opp_ppg": 3.33
+        },
+        {
+          "week": 15,
+          "matchup": "vs BAL",
+          "opp": "BAL",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 6.2
+        }
+      ],
+      "Runway_Grade": "C",
+      "Runway_Avg_Pts": 4.62,
+      "Def_DQI": 80.9,
+      "Def_Pressure_Rate%": 21.6,
+      "Def_Pass_EPA": -0.028,
+      "Def_3rd_Stop%": 69.3,
+      "Def_Takeaway_Drive%": 59.3,
+      "Def_Punt_Drive%": 44.4,
+      "Def_RZ_TD_Allowed%": 18.8,
+      "Def_Injuries": "Healthy",
+      "Sacks_Per_Press%": 32.4,
+      "QB_Fumble_Rate%": 1.0,
+      "QB_Fumbles": 4,
+      "Off_Pass_EPA_L4": 0.194,
+      "NGS_TTT": 2.9,
+      "NGS_Agg%": 20.3,
+      "Gametime_Weather": "Severe Gusts (40 mph), Rain (0.17\")",
+      "Streamer_Tier": "Avoid",
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (4.5 proj pts). Facing C.J. Stroud, who converts 32.4% of pressures into sacks (20.3% Agg% into tight windows). PIT features a 21.6% pressure rate and -0.028 Def Pass EPA (80.9 DQI). They force turnovers on 59.3% of opponent drives. The Texans are implied for 21.0 points (0.0 bracket points). Projects for 3.9 sacks, 0.4 INTs, and 0.0 fumbles. Weather alert: Severe Gusts (40 mph), Rain (0.17\") could create slippery ball conditions. Defense enters healthy with no key starters ruled out."
+    },
+    {
+      "Offense": "Colts (IND)",
+      "Team": "IND",
+      "W1": 4,
+      "W2": 1,
+      "W3": 7,
+      "W4": 4,
+      "W5": 1,
+      "W6": 21,
+      "W7": 8,
+      "W8": 16,
+      "W9": 4,
+      "W10": 9,
+      "W11": 12,
+      "W12": 7,
+      "Last_2_Games": 19,
+      "Last_4_Games": 32,
+      "Total_pts": 94,
+      "Target_DST": "BYE (None)",
+      "Starting_QB": "Anthony Richardson (Starter)",
+      "Opp_Implied_Pts": "-",
+      "Def_Spread": "-",
+      "Proj_Sacks": "-",
+      "Proj_INTs": "-",
+      "Proj_Fumbles": "-",
+      "Exp_Bracket": "-",
+      "Proj_Fantasy_Pts": "-",
+      "Predicted_Floor": "-",
+      "Runway_W10_W12": [],
+      "Runway_W12_W14": [],
+      "Runway_W13_W15": [],
+      "Runway_Grade": "BYE",
+      "Runway_Avg_Pts": 0.0,
+      "Def_DQI": "-",
+      "Def_Pressure_Rate%": "-",
+      "Def_Pass_EPA": "-",
+      "Def_3rd_Stop%": "-",
+      "Def_Takeaway_Drive%": "-",
+      "Def_Punt_Drive%": "-",
+      "Def_RZ_TD_Allowed%": "-",
+      "Def_Injuries": "BYE (None)",
+      "Sacks_Per_Press%": 22.7,
+      "QB_Fumble_Rate%": "-",
+      "QB_Fumbles": "-",
+      "Off_Pass_EPA_L4": -0.229,
+      "NGS_TTT": "-",
+      "NGS_Agg%": "-",
+      "Gametime_Weather": "BYE (N/A)",
+      "Streamer_Tier": "BYE",
+      "Current_Week_Rationale": "BYE WEEK (None) - Week 13 Bye (IND). Defense holds 21.4% pressure rate and 94 fantasy points through Week 12."
+    },
+    {
+      "Offense": "Jaguars (JAX)",
+      "Team": "JAX",
+      "W1": 1,
+      "W2": 6,
+      "W3": 2,
+      "W4": 4,
+      "W5": 3,
+      "W6": 1,
+      "W7": "BYE",
+      "W8": 4,
+      "W9": 1,
+      "W10": 2,
+      "W11": 5,
+      "W12": 1,
+      "Last_2_Games": 6,
+      "Last_4_Games": 9,
+      "Total_pts": 30,
+      "Target_DST": "CHI (Home)",
+      "Starting_QB": "Trevor Lawrence (Starter)",
+      "Opp_Implied_Pts": 21.0,
+      "Def_Spread": 3.5,
+      "Proj_Sacks": 1.6,
+      "Proj_INTs": 1.1,
+      "Proj_Fumbles": 0.1,
+      "Exp_Bracket": 0.0,
+      "Proj_Fantasy_Pts": 3.4,
+      "Predicted_Floor": 1.3,
+      "Runway_W10_W12": [
+        {
+          "week": 13,
+          "matchup": "vs JAX",
+          "opp": "JAX",
+          "is_home": true,
+          "diff": "hard",
+          "opp_ppg": 3.33
+        },
+        {
+          "week": 14,
+          "matchup": "@ MIA",
+          "opp": "MIA",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 8.33
+        },
+        {
+          "week": 15,
+          "matchup": "@ BUF",
+          "opp": "BUF",
+          "is_home": false,
+          "diff": "neutral",
+          "opp_ppg": 4.89
+        }
+      ],
+      "Runway_W12_W14": [
+        {
+          "week": 13,
+          "matchup": "vs JAX",
+          "opp": "JAX",
+          "is_home": true,
+          "diff": "hard",
+          "opp_ppg": 3.33
+        },
+        {
+          "week": 14,
+          "matchup": "@ MIA",
+          "opp": "MIA",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 8.33
+        },
+        {
+          "week": 15,
+          "matchup": "@ BUF",
+          "opp": "BUF",
+          "is_home": false,
+          "diff": "neutral",
+          "opp_ppg": 4.89
+        }
+      ],
+      "Runway_W13_W15": [
+        {
+          "week": 13,
+          "matchup": "vs JAX",
+          "opp": "JAX",
+          "is_home": true,
+          "diff": "hard",
+          "opp_ppg": 3.33
+        },
+        {
+          "week": 14,
+          "matchup": "@ MIA",
+          "opp": "MIA",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 8.33
+        },
+        {
+          "week": 15,
+          "matchup": "@ BUF",
+          "opp": "BUF",
+          "is_home": false,
+          "diff": "neutral",
+          "opp_ppg": 4.89
+        }
+      ],
+      "Runway_Grade": "A",
+      "Runway_Avg_Pts": 5.52,
+      "Def_DQI": 81.9,
+      "Def_Pressure_Rate%": 23.9,
+      "Def_Pass_EPA": -0.036,
+      "Def_3rd_Stop%": 75.0,
+      "Def_Takeaway_Drive%": 51.9,
+      "Def_Punt_Drive%": 37.0,
+      "Def_RZ_TD_Allowed%": 36.4,
+      "Def_Injuries": "Healthy",
+      "Sacks_Per_Press%": 23.8,
+      "QB_Fumble_Rate%": 1.4,
+      "QB_Fumbles": 5,
+      "Off_Pass_EPA_L4": 0.17,
+      "NGS_TTT": 2.88,
+      "NGS_Agg%": 17.8,
+      "Gametime_Weather": "Windy (18 mph, g34), Heavy Rain (0.52\")",
+      "Streamer_Tier": "Avoid",
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.4 proj pts). Facing Trevor Lawrence, who converts 23.8% of pressures into sacks. CHI features a 23.9% pressure rate and -0.036 Def Pass EPA (81.9 DQI). Their 3rd-down defense is stout, halting 75.0% of attempts. The Jaguars are implied for 21.0 points (0.0 bracket points). Projects for 1.6 sacks, 1.1 INTs, and 0.1 fumbles. Weather alert: Windy (18 mph, g34), Heavy Rain (0.52\") could create slippery ball conditions. Defense enters healthy with no key starters ruled out."
+    },
+    {
+      "Offense": "Chiefs (KC)",
+      "Team": "KC",
+      "W1": 3,
+      "W2": 2,
+      "W3": 1,
+      "W4": 2,
+      "W5": "BYE",
+      "W6": 2,
+      "W7": 9,
+      "W8": 2,
+      "W9": 4,
+      "W10": 1,
+      "W11": 1,
+      "W12": 4,
+      "Last_2_Games": 5,
+      "Last_4_Games": 10,
+      "Total_pts": 31,
+      "Target_DST": "LA (Home)",
+      "Starting_QB": "Patrick Mahomes (Starter)",
+      "Opp_Implied_Pts": 22.5,
+      "Def_Spread": -2.5,
+      "Proj_Sacks": 1.7,
+      "Proj_INTs": 0.0,
+      "Proj_Fumbles": 0.5,
+      "Exp_Bracket": 0.0,
+      "Proj_Fantasy_Pts": 2.5,
+      "Predicted_Floor": 0.9,
+      "Runway_W10_W12": [
+        {
+          "week": 13,
+          "matchup": "vs KC",
+          "opp": "KC",
+          "is_home": true,
+          "diff": "hard",
+          "opp_ppg": 3.44
+        },
+        {
+          "week": 14,
+          "matchup": "@ SF",
+          "opp": "SF",
+          "is_home": false,
+          "diff": "hard",
+          "opp_ppg": 3.0
+        },
+        {
+          "week": 15,
+          "matchup": "vs DAL",
+          "opp": "DAL",
+          "is_home": true,
+          "diff": "neutral",
+          "opp_ppg": 4.5
+        }
+      ],
+      "Runway_W12_W14": [
+        {
+          "week": 13,
+          "matchup": "vs KC",
+          "opp": "KC",
+          "is_home": true,
+          "diff": "hard",
+          "opp_ppg": 3.44
+        },
+        {
+          "week": 14,
+          "matchup": "@ SF",
+          "opp": "SF",
+          "is_home": false,
+          "diff": "hard",
+          "opp_ppg": 3.0
+        },
+        {
+          "week": 15,
+          "matchup": "vs DAL",
+          "opp": "DAL",
+          "is_home": true,
+          "diff": "neutral",
+          "opp_ppg": 4.5
+        }
+      ],
+      "Runway_W13_W15": [
+        {
+          "week": 13,
+          "matchup": "vs KC",
+          "opp": "KC",
+          "is_home": true,
+          "diff": "hard",
+          "opp_ppg": 3.44
+        },
+        {
+          "week": 14,
+          "matchup": "@ SF",
+          "opp": "SF",
+          "is_home": false,
+          "diff": "hard",
+          "opp_ppg": 3.0
+        },
+        {
+          "week": 15,
+          "matchup": "vs DAL",
+          "opp": "DAL",
+          "is_home": true,
+          "diff": "neutral",
+          "opp_ppg": 4.5
+        }
+      ],
+      "Runway_Grade": "D",
+      "Runway_Avg_Pts": 3.65,
+      "Def_DQI": 81.1,
+      "Def_Pressure_Rate%": 17.4,
+      "Def_Pass_EPA": -0.095,
+      "Def_3rd_Stop%": 74.1,
+      "Def_Takeaway_Drive%": 56.0,
+      "Def_Punt_Drive%": 28.0,
+      "Def_RZ_TD_Allowed%": 23.5,
+      "Def_Injuries": "Healthy",
+      "Sacks_Per_Press%": 16.1,
+      "QB_Fumble_Rate%": 1.3,
+      "QB_Fumbles": 5,
+      "Off_Pass_EPA_L4": 0.269,
+      "NGS_TTT": 2.73,
+      "NGS_Agg%": 10.1,
+      "Gametime_Weather": "Dome (Indoors)",
+      "Streamer_Tier": "Avoid",
+      "Current_Week_Rationale": "Low-ceiling matchup firmly in the Avoid tier (2.5 proj pts). Facing Patrick Mahomes, who avoids sacks effectively with an NFL-low 16.1% sack-per-pressure rate (S/P%). The Chiefs enter in strong offensive form (+0.269 Pass EPA over their last 4 games). LA features a 17.4% pressure rate and -0.095 Def Pass EPA (81.1 DQI). Their 3rd-down defense is stout, halting 74.1% of attempts. The Chiefs are implied for 22.5 points (0.0 bracket points). Projects for 1.7 sacks, 0.0 INTs, and 0.5 fumbles. Indoors in dome conditions. Defense enters healthy with no key starters ruled out."
+    },
+    {
+      "Offense": "Rams (LA)",
+      "Team": "LA",
+      "W1": 5,
+      "W2": 3,
+      "W3": 12,
+      "W4": 3,
+      "W5": 1,
+      "W6": 4,
+      "W7": 3,
+      "W8": 2,
+      "W9": 3,
+      "W10": 3,
+      "W11": "BYE",
+      "W12": 2,
+      "Last_2_Games": 5,
+      "Last_4_Games": 10,
+      "Total_pts": 41,
+      "Target_DST": "KC (@ LA)",
+      "Starting_QB": "Matthew Stafford (Starter)",
+      "Opp_Implied_Pts": 20.0,
+      "Def_Spread": 2.5,
+      "Proj_Sacks": 1.7,
+      "Proj_INTs": 1.0,
+      "Proj_Fumbles": 0.2,
+      "Exp_Bracket": 0.0,
+      "Proj_Fantasy_Pts": 3.5,
+      "Predicted_Floor": 1.3,
+      "Runway_W10_W12": [
+        {
+          "week": 13,
+          "matchup": "@ LA",
+          "opp": "LA",
+          "is_home": false,
+          "diff": "neutral",
+          "opp_ppg": 4.1
+        },
+        {
+          "week": 14,
+          "matchup": "@ CIN",
+          "opp": "CIN",
+          "is_home": false,
+          "diff": "neutral",
+          "opp_ppg": 4.11
+        },
+        {
+          "week": 15,
+          "matchup": "vs NE",
+          "opp": "NE",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 6.1
+        }
+      ],
+      "Runway_W12_W14": [
+        {
+          "week": 13,
+          "matchup": "@ LA",
+          "opp": "LA",
+          "is_home": false,
+          "diff": "neutral",
+          "opp_ppg": 4.1
+        },
+        {
+          "week": 14,
+          "matchup": "@ CIN",
+          "opp": "CIN",
+          "is_home": false,
+          "diff": "neutral",
+          "opp_ppg": 4.11
+        },
+        {
+          "week": 15,
+          "matchup": "vs NE",
+          "opp": "NE",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 6.1
+        }
+      ],
+      "Runway_W13_W15": [
+        {
+          "week": 13,
+          "matchup": "@ LA",
+          "opp": "LA",
+          "is_home": false,
+          "diff": "neutral",
+          "opp_ppg": 4.1
+        },
+        {
+          "week": 14,
+          "matchup": "@ CIN",
+          "opp": "CIN",
+          "is_home": false,
+          "diff": "neutral",
+          "opp_ppg": 4.11
+        },
+        {
+          "week": 15,
+          "matchup": "vs NE",
+          "opp": "NE",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 6.1
+        }
+      ],
+      "Runway_Grade": "C",
+      "Runway_Avg_Pts": 4.77,
+      "Def_DQI": 77.5,
+      "Def_Pressure_Rate%": 17.6,
+      "Def_Pass_EPA": -0.09,
+      "Def_3rd_Stop%": 66.3,
+      "Def_Takeaway_Drive%": 57.7,
+      "Def_Punt_Drive%": 38.5,
+      "Def_RZ_TD_Allowed%": 26.3,
+      "Def_Injuries": "Healthy",
+      "Sacks_Per_Press%": 25.0,
+      "QB_Fumble_Rate%": 0.5,
+      "QB_Fumbles": 2,
+      "Off_Pass_EPA_L4": 0.072,
+      "NGS_TTT": 2.7,
+      "NGS_Agg%": 12.9,
+      "Gametime_Weather": "Dome (Indoors)",
+      "Streamer_Tier": "Avoid",
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.5 proj pts). Facing Matthew Stafford, who converts 25.0% of pressures into sacks. KC features a 17.6% pressure rate and -0.090 Def Pass EPA (77.5 DQI). They force turnovers on 57.7% of opponent drives. The Rams are implied for 20.0 points (0.0 bracket points). Projects for 1.7 sacks, 1.0 INTs, and 0.2 fumbles. Indoors in dome conditions. Defense enters healthy with no key starters ruled out."
+    },
+    {
+      "Offense": "Chargers (LAC)",
+      "Team": "LAC",
+      "W1": 5,
+      "W2": 8,
+      "W3": 3,
+      "W4": 8,
+      "W5": 8,
+      "W6": 13,
+      "W7": "BYE",
+      "W8": 7,
+      "W9": 10,
+      "W10": 2,
+      "W11": 6,
+      "W12": 8,
+      "Last_2_Games": 14,
+      "Last_4_Games": 26,
+      "Total_pts": 78,
+      "Target_DST": "TB (Home)",
+      "Starting_QB": "DJ Uiagalelei (Backup: Herbert concussion Q)",
+      "Opp_Implied_Pts": 16.8,
+      "Def_Spread": 7.0,
+      "Proj_Sacks": 2.2,
+      "Proj_INTs": 2.0,
+      "Proj_Fumbles": 0.3,
+      "Exp_Bracket": 0.4,
+      "Proj_Fantasy_Pts": 6.1,
+      "Predicted_Floor": 2.1,
+      "Runway_W10_W12": [
+        {
+          "week": 13,
+          "matchup": "vs LAC",
+          "opp": "LAC",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 8.67
+        },
+        {
+          "week": 14,
+          "matchup": "@ BAL",
+          "opp": "BAL",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.2
+        },
+        {
+          "week": 15,
+          "matchup": "vs NO",
+          "opp": "NO",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 7.22
+        }
+      ],
+      "Runway_W12_W14": [
+        {
+          "week": 13,
+          "matchup": "vs LAC",
+          "opp": "LAC",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 8.67
+        },
+        {
+          "week": 14,
+          "matchup": "@ BAL",
+          "opp": "BAL",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.2
+        },
+        {
+          "week": 15,
+          "matchup": "vs NO",
+          "opp": "NO",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 7.22
+        }
+      ],
+      "Runway_W13_W15": [
+        {
+          "week": 13,
+          "matchup": "vs LAC",
+          "opp": "LAC",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 8.67
+        },
+        {
+          "week": 14,
+          "matchup": "@ BAL",
+          "opp": "BAL",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.2
+        },
+        {
+          "week": 15,
+          "matchup": "vs NO",
+          "opp": "NO",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 7.22
+        }
+      ],
+      "Runway_Grade": "A+",
+      "Runway_Avg_Pts": 7.36,
+      "Def_DQI": 79.7,
+      "Def_Pressure_Rate%": 18.7,
+      "Def_Pass_EPA": -0.064,
+      "Def_3rd_Stop%": 66.9,
+      "Def_Takeaway_Drive%": 80.0,
+      "Def_Punt_Drive%": 32.0,
+      "Def_RZ_TD_Allowed%": 27.8,
+      "Def_Injuries": "Healthy",
+      "Sacks_Per_Press%": 43.9,
+      "QB_Fumble_Rate%": 9.3,
+      "QB_Fumbles": 4,
+      "Off_Pass_EPA_L4": -0.09,
+      "NGS_TTT": "-",
+      "NGS_Agg%": "-",
+      "Gametime_Weather": "Clear / Mild (84\u00b0F, 12mph)",
+      "Streamer_Tier": "Speculative",
+      "Current_Week_Rationale": "High-upside Speculative matchup attacking a backup QB (6.1 proj pts). Facing backup DJ Uiagalelei (Herbert concussion Q), who converts an elevated 43.9% of pressures to sacks (S/P%) and coughing up a 9.3% fumble rate (4 fumbles). TB features a 18.7% pressure rate and -0.064 Def Pass EPA (79.7 DQI). They force turnovers on 80.0% of opponent drives. The Chargers are implied for only 16.8 points, providing 0.4 projected bracket points. Projects for 2.2 sacks, 2.0 INTs, and 0.3 fumbles. Defense enters healthy with no key starters ruled out."
+    },
+    {
+      "Offense": "Raiders (LV)",
+      "Team": "LV",
+      "W1": 2,
+      "W2": 3,
+      "W3": 4,
+      "W4": 2,
+      "W5": 4,
+      "W6": 1,
+      "W7": 2,
+      "W8": 1,
+      "W9": 17,
+      "W10": 9,
+      "W11": 12,
+      "W12": 6,
+      "Last_2_Games": 18,
+      "Last_4_Games": 44,
+      "Total_pts": 63,
+      "Target_DST": "BYE (None)",
+      "Starting_QB": "Fernando Mendoza (Backup: Rookie starter)",
+      "Opp_Implied_Pts": "-",
+      "Def_Spread": "-",
+      "Proj_Sacks": "-",
+      "Proj_INTs": "-",
+      "Proj_Fumbles": "-",
+      "Exp_Bracket": "-",
+      "Proj_Fantasy_Pts": "-",
+      "Predicted_Floor": "-",
+      "Runway_W10_W12": [],
+      "Runway_W12_W14": [],
+      "Runway_W13_W15": [],
+      "Runway_Grade": "BYE",
+      "Runway_Avg_Pts": 0.0,
+      "Def_DQI": "-",
+      "Def_Pressure_Rate%": "-",
+      "Def_Pass_EPA": "-",
+      "Def_3rd_Stop%": "-",
+      "Def_Takeaway_Drive%": "-",
+      "Def_Punt_Drive%": "-",
+      "Def_RZ_TD_Allowed%": "-",
+      "Def_Injuries": "BYE (None)",
+      "Sacks_Per_Press%": 32.7,
+      "QB_Fumble_Rate%": "-",
+      "QB_Fumbles": "-",
+      "Off_Pass_EPA_L4": -0.113,
+      "NGS_TTT": "-",
+      "NGS_Agg%": "-",
+      "Gametime_Weather": "BYE (N/A)",
+      "Streamer_Tier": "BYE",
+      "Current_Week_Rationale": "BYE WEEK (None) - Week 13 Bye (LV). Defense holds 20.6% pressure rate and 63 fantasy points through Week 12."
+    },
+    {
+      "Offense": "Dolphins (MIA)",
+      "Team": "MIA",
+      "W1": 10,
+      "W2": 7,
+      "W3": 5,
+      "W4": 6,
+      "W5": 6,
+      "W6": "BYE",
+      "W7": 2,
+      "W8": 6,
+      "W9": 7,
+      "W10": 10,
+      "W11": 6,
+      "W12": 10,
+      "Last_2_Games": 16,
+      "Last_4_Games": 33,
+      "Total_pts": 75,
+      "Target_DST": "DEN (Home)",
+      "Starting_QB": "Kyle McCord (Backup: Willis on IR)",
+      "Opp_Implied_Pts": 10.0,
+      "Def_Spread": 16.5,
+      "Proj_Sacks": 3.7,
+      "Proj_INTs": 0.7,
+      "Proj_Fumbles": 0.4,
+      "Exp_Bracket": 4.5,
+      "Proj_Fantasy_Pts": 9.9,
+      "Predicted_Floor": 4.1,
+      "Runway_W10_W12": [
+        {
+          "week": 13,
+          "matchup": "vs MIA",
+          "opp": "MIA",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 8.33
+        },
+        {
+          "week": 14,
+          "matchup": "@ NYJ",
+          "opp": "NYJ",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.0
+        },
+        {
+          "week": 15,
+          "matchup": "@ LV",
+          "opp": "LV",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.3
+        }
+      ],
+      "Runway_W12_W14": [
+        {
+          "week": 13,
+          "matchup": "vs MIA",
+          "opp": "MIA",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 8.33
+        },
+        {
+          "week": 14,
+          "matchup": "@ NYJ",
+          "opp": "NYJ",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.0
+        },
+        {
+          "week": 15,
+          "matchup": "@ LV",
+          "opp": "LV",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.3
+        }
+      ],
+      "Runway_W13_W15": [
+        {
+          "week": 13,
+          "matchup": "vs MIA",
+          "opp": "MIA",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 8.33
+        },
+        {
+          "week": 14,
+          "matchup": "@ NYJ",
+          "opp": "NYJ",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.0
+        },
+        {
+          "week": 15,
+          "matchup": "@ LV",
+          "opp": "LV",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.3
+        }
+      ],
+      "Runway_Grade": "A+",
+      "Runway_Avg_Pts": 6.88,
+      "Def_DQI": 74.9,
+      "Def_Pressure_Rate%": 27.5,
+      "Def_Pass_EPA": 0.014,
+      "Def_3rd_Stop%": 60.5,
+      "Def_Takeaway_Drive%": 53.8,
+      "Def_Punt_Drive%": 19.2,
+      "Def_RZ_TD_Allowed%": 50.0,
+      "Def_Injuries": "Healthy",
+      "Sacks_Per_Press%": 31.0,
+      "QB_Fumble_Rate%": 0.9,
+      "QB_Fumbles": 1,
+      "Off_Pass_EPA_L4": -0.266,
+      "NGS_TTT": 2.93,
+      "NGS_Agg%": 23.8,
+      "Gametime_Weather": "Freezing (30\u00b0F)",
+      "Streamer_Tier": "Priority",
+      "Current_Week_Rationale": "Uncontested #1 Priority smash play (9.9 proj pts, 4.1 floor). Facing backup Kyle McCord (Willis on IR), who converts 31.0% of pressures into sacks (23.8% Agg% into tight windows). The Dolphins passing attack is struggling at -0.266 Pass EPA over their last 4 games. DEN features a 27.5% pressure rate and 0.014 Def Pass EPA (74.9 DQI). They force turnovers on 53.8% of opponent drives. The Dolphins are implied for only 10.0 points, providing 4.5 projected bracket points. Projects for 3.7 sacks, 0.7 INTs, and 0.4 fumbles. Defense enters healthy with no key starters ruled out."
+    },
+    {
+      "Offense": "Vikings (MIN)",
+      "Team": "MIN",
+      "W1": 4,
+      "W2": 6,
+      "W3": 4,
+      "W4": 4,
+      "W5": 10,
+      "W6": "BYE",
+      "W7": 3,
+      "W8": 4,
+      "W9": 12,
+      "W10": 4,
+      "W11": 12,
+      "W12": 2,
+      "Last_2_Games": 14,
+      "Last_4_Games": 30,
+      "Total_pts": 65,
+      "Target_DST": "CAR (@ MIN)",
+      "Starting_QB": "Kirk Cousins (Starter)",
+      "Opp_Implied_Pts": 25.0,
+      "Def_Spread": -6.5,
+      "Proj_Sacks": 1.8,
+      "Proj_INTs": 1.8,
+      "Proj_Fumbles": 0.3,
+      "Exp_Bracket": 0.0,
+      "Proj_Fantasy_Pts": 5.0,
+      "Predicted_Floor": 1.6,
+      "Runway_W10_W12": [
+        {
+          "week": 13,
+          "matchup": "@ MIN",
+          "opp": "MIN",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 7.22
+        },
+        {
+          "week": 14,
+          "matchup": "vs NO",
+          "opp": "NO",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 7.22
+        },
+        {
+          "week": 15,
+          "matchup": "vs CIN",
+          "opp": "CIN",
+          "is_home": true,
+          "diff": "neutral",
+          "opp_ppg": 4.11
+        }
+      ],
+      "Runway_W12_W14": [
+        {
+          "week": 13,
+          "matchup": "@ MIN",
+          "opp": "MIN",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 7.22
+        },
+        {
+          "week": 14,
+          "matchup": "vs NO",
+          "opp": "NO",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 7.22
+        },
+        {
+          "week": 15,
+          "matchup": "vs CIN",
+          "opp": "CIN",
+          "is_home": true,
+          "diff": "neutral",
+          "opp_ppg": 4.11
+        }
+      ],
+      "Runway_W13_W15": [
+        {
+          "week": 13,
+          "matchup": "@ MIN",
+          "opp": "MIN",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 7.22
+        },
+        {
+          "week": 14,
+          "matchup": "vs NO",
+          "opp": "NO",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 7.22
+        },
+        {
+          "week": 15,
+          "matchup": "vs CIN",
+          "opp": "CIN",
+          "is_home": true,
+          "diff": "neutral",
+          "opp_ppg": 4.11
+        }
+      ],
+      "Runway_Grade": "A",
+      "Runway_Avg_Pts": 6.18,
+      "Def_DQI": 69.0,
+      "Def_Pressure_Rate%": 16.6,
+      "Def_Pass_EPA": 0.026,
+      "Def_3rd_Stop%": 59.1,
+      "Def_Takeaway_Drive%": 65.4,
+      "Def_Punt_Drive%": 23.1,
+      "Def_RZ_TD_Allowed%": 42.1,
+      "Def_Injuries": "Healthy",
+      "Sacks_Per_Press%": 21.2,
+      "QB_Fumble_Rate%": 0.9,
+      "QB_Fumbles": 4,
+      "Off_Pass_EPA_L4": -0.165,
+      "NGS_TTT": 2.84,
+      "NGS_Agg%": 19.9,
+      "Gametime_Weather": "Dome (Indoors)",
+      "Streamer_Tier": "Speculative",
+      "Current_Week_Rationale": "Volume turnover Speculative target (5.0 proj pts). Facing Kirk Cousins, who converts 21.2% of pressures into sacks. The Vikings passing attack is struggling at -0.165 Pass EPA over their last 4 games. CAR features a 16.6% pressure rate and 0.026 Def Pass EPA (69.0 DQI). They force turnovers on 65.4% of opponent drives. The Vikings are implied for 25.0 points (0.0 bracket points). Projects for 1.8 sacks, 1.8 INTs, and 0.3 fumbles. Indoors in dome conditions. Defense enters healthy with no key starters ruled out."
+    },
+    {
+      "Offense": "Patriots (NE)",
+      "Team": "NE",
+      "W1": 9,
+      "W2": 5,
+      "W3": 13,
+      "W4": 3,
+      "W5": 2,
+      "W6": 2,
+      "W7": 3,
+      "W8": 4,
+      "W9": 8,
+      "W10": 9,
+      "W11": "BYE",
+      "W12": 3,
+      "Last_2_Games": 12,
+      "Last_4_Games": 24,
+      "Total_pts": 61,
+      "Target_DST": "BUF (@ NE)",
+      "Starting_QB": "Tommy DeVito (Backup: Maye on IR)",
+      "Opp_Implied_Pts": 16.5,
+      "Def_Spread": 9.5,
+      "Proj_Sacks": 3.2,
+      "Proj_INTs": 1.7,
+      "Proj_Fumbles": 0.4,
+      "Exp_Bracket": 0.7,
+      "Proj_Fantasy_Pts": 7.1,
+      "Predicted_Floor": 2.6,
+      "Runway_W10_W12": [
+        {
+          "week": 13,
+          "matchup": "@ NE",
+          "opp": "NE",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.1
+        },
+        {
+          "week": 14,
+          "matchup": "@ GB",
+          "opp": "GB",
+          "is_home": false,
+          "diff": "neutral",
+          "opp_ppg": 5.0
+        },
+        {
+          "week": 15,
+          "matchup": "vs CHI",
+          "opp": "CHI",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 6.44
+        }
+      ],
+      "Runway_W12_W14": [
+        {
+          "week": 13,
+          "matchup": "@ NE",
+          "opp": "NE",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.1
+        },
+        {
+          "week": 14,
+          "matchup": "@ GB",
+          "opp": "GB",
+          "is_home": false,
+          "diff": "neutral",
+          "opp_ppg": 5.0
+        },
+        {
+          "week": 15,
+          "matchup": "vs CHI",
+          "opp": "CHI",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 6.44
+        }
+      ],
+      "Runway_W13_W15": [
+        {
+          "week": 13,
+          "matchup": "@ NE",
+          "opp": "NE",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.1
+        },
+        {
+          "week": 14,
+          "matchup": "@ GB",
+          "opp": "GB",
+          "is_home": false,
+          "diff": "neutral",
+          "opp_ppg": 5.0
+        },
+        {
+          "week": 15,
+          "matchup": "vs CHI",
+          "opp": "CHI",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 6.44
+        }
+      ],
+      "Runway_Grade": "A",
+      "Runway_Avg_Pts": 5.85,
+      "Def_DQI": 80.3,
+      "Def_Pressure_Rate%": 25.5,
+      "Def_Pass_EPA": -0.021,
+      "Def_3rd_Stop%": 70.1,
+      "Def_Takeaway_Drive%": 71.4,
+      "Def_Punt_Drive%": 23.8,
+      "Def_RZ_TD_Allowed%": 50.0,
+      "Def_Injuries": "Healthy",
+      "Sacks_Per_Press%": 41.2,
+      "QB_Fumble_Rate%": 1.6,
+      "QB_Fumbles": 1,
+      "Off_Pass_EPA_L4": -0.038,
+      "NGS_TTT": "-",
+      "NGS_Agg%": "-",
+      "Gametime_Weather": "Clear / Mild (39\u00b0F, 6mph)",
+      "Streamer_Tier": "Priority",
+      "Current_Week_Rationale": "Elite high-floor Priority streamer (7.1 proj pts, 2.6 floor). Facing backup Tommy DeVito (Maye on IR), who converts an elevated 41.2% of pressures to sacks (S/P%). BUF features a 25.5% pressure rate and -0.021 Def Pass EPA (80.3 DQI). Their 3rd-down defense is stout, halting 70.1% of attempts. The Patriots are implied for only 16.5 points, providing 0.7 projected bracket points. Projects for 3.2 sacks, 1.7 INTs, and 0.4 fumbles. Defense enters healthy with no key starters ruled out."
+    },
+    {
+      "Offense": "Saints (NO)",
+      "Team": "NO",
+      "W1": 8,
+      "W2": 3,
+      "W3": 6,
+      "W4": 3,
+      "W5": 7,
+      "W6": 1,
+      "W7": 6,
+      "W8": "BYE",
+      "W9": 7,
+      "W10": 5,
+      "W11": 13,
+      "W12": 6,
+      "Last_2_Games": 19,
+      "Last_4_Games": 31,
+      "Total_pts": 65,
+      "Target_DST": "GB (@ NO)",
+      "Starting_QB": "Spencer Rattler (Backup: Shough shoulder)",
+      "Opp_Implied_Pts": 18.5,
+      "Def_Spread": 6.5,
+      "Proj_Sacks": 5.5,
+      "Proj_INTs": 1.7,
+      "Proj_Fumbles": 0.7,
+      "Exp_Bracket": 0.0,
+      "Proj_Fantasy_Pts": 9.1,
+      "Predicted_Floor": 3.6,
+      "Runway_W10_W12": [
+        {
+          "week": 13,
+          "matchup": "@ NO",
+          "opp": "NO",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 7.22
+        },
+        {
+          "week": 14,
+          "matchup": "vs BUF",
+          "opp": "BUF",
+          "is_home": true,
+          "diff": "neutral",
+          "opp_ppg": 4.89
+        },
+        {
+          "week": 15,
+          "matchup": "vs MIA",
+          "opp": "MIA",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 8.33
+        }
+      ],
+      "Runway_W12_W14": [
+        {
+          "week": 13,
+          "matchup": "@ NO",
+          "opp": "NO",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 7.22
+        },
+        {
+          "week": 14,
+          "matchup": "vs BUF",
+          "opp": "BUF",
+          "is_home": true,
+          "diff": "neutral",
+          "opp_ppg": 4.89
+        },
+        {
+          "week": 15,
+          "matchup": "vs MIA",
+          "opp": "MIA",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 8.33
+        }
+      ],
+      "Runway_W13_W15": [
+        {
+          "week": 13,
+          "matchup": "@ NO",
+          "opp": "NO",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 7.22
+        },
+        {
+          "week": 14,
+          "matchup": "vs BUF",
+          "opp": "BUF",
+          "is_home": true,
+          "diff": "neutral",
+          "opp_ppg": 4.89
+        },
+        {
+          "week": 15,
+          "matchup": "vs MIA",
+          "opp": "MIA",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 8.33
+        }
+      ],
+      "Runway_Grade": "A+",
+      "Runway_Avg_Pts": 6.81,
+      "Def_DQI": 76.7,
+      "Def_Pressure_Rate%": 21.3,
+      "Def_Pass_EPA": -0.034,
+      "Def_3rd_Stop%": 62.5,
+      "Def_Takeaway_Drive%": 77.8,
+      "Def_Punt_Drive%": 33.3,
+      "Def_RZ_TD_Allowed%": 40.0,
+      "Def_Injuries": "Javon Hargrave (DL - IR)",
+      "Sacks_Per_Press%": 35.6,
+      "QB_Fumble_Rate%": 0.0,
+      "QB_Fumbles": 0,
+      "Off_Pass_EPA_L4": -0.066,
+      "NGS_TTT": "-",
+      "NGS_Agg%": "-",
+      "Gametime_Weather": "Dome (Indoors)",
+      "Streamer_Tier": "Priority",
+      "Current_Week_Rationale": "Uncontested #1 Priority smash play (9.1 proj pts, 3.6 floor). Facing backup Spencer Rattler (Shough shoulder), who converts an elevated 35.6% of pressures to sacks (S/P%). GB features a 21.3% pressure rate and -0.034 Def Pass EPA (76.7 DQI). They force turnovers on 77.8% of opponent drives. The Saints are implied for 18.5 points (0.0 bracket points). Projects for 5.5 sacks, 1.7 INTs, and 0.7 fumbles. Indoors in dome conditions. Note defensive injuries: Javon Hargrave (DL - IR)."
+    },
+    {
+      "Offense": "Giants (NYG)",
+      "Team": "NYG",
+      "W1": 3,
+      "W2": 10,
+      "W3": 6,
+      "W4": 7,
+      "W5": 4,
+      "W6": 9,
+      "W7": 3,
+      "W8": "BYE",
+      "W9": 7,
+      "W10": 3,
+      "W11": 2,
+      "W12": 5,
+      "Last_2_Games": 7,
+      "Last_4_Games": 17,
+      "Total_pts": 59,
+      "Target_DST": "SF (@ NYG)",
+      "Starting_QB": "J.J. McCarthy (Backup: Dart out for season)",
+      "Opp_Implied_Pts": 19.5,
+      "Def_Spread": 6.5,
+      "Proj_Sacks": 3.0,
+      "Proj_INTs": 1.4,
+      "Proj_Fumbles": 0.8,
+      "Exp_Bracket": 0.0,
+      "Proj_Fantasy_Pts": 6.3,
+      "Predicted_Floor": 2.1,
+      "Runway_W10_W12": [
+        {
+          "week": 13,
+          "matchup": "@ NYG",
+          "opp": "NYG",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.56
+        },
+        {
+          "week": 14,
+          "matchup": "vs LA",
+          "opp": "LA",
+          "is_home": true,
+          "diff": "neutral",
+          "opp_ppg": 4.1
+        },
+        {
+          "week": 15,
+          "matchup": "@ LAC",
+          "opp": "LAC",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 8.67
+        }
+      ],
+      "Runway_W12_W14": [
+        {
+          "week": 13,
+          "matchup": "@ NYG",
+          "opp": "NYG",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.56
+        },
+        {
+          "week": 14,
+          "matchup": "vs LA",
+          "opp": "LA",
+          "is_home": true,
+          "diff": "neutral",
+          "opp_ppg": 4.1
+        },
+        {
+          "week": 15,
+          "matchup": "@ LAC",
+          "opp": "LAC",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 8.67
+        }
+      ],
+      "Runway_W13_W15": [
+        {
+          "week": 13,
+          "matchup": "@ NYG",
+          "opp": "NYG",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.56
+        },
+        {
+          "week": 14,
+          "matchup": "vs LA",
+          "opp": "LA",
+          "is_home": true,
+          "diff": "neutral",
+          "opp_ppg": 4.1
+        },
+        {
+          "week": 15,
+          "matchup": "@ LAC",
+          "opp": "LAC",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 8.67
+        }
+      ],
+      "Runway_Grade": "A+",
+      "Runway_Avg_Pts": 6.44,
+      "Def_DQI": 77.7,
+      "Def_Pressure_Rate%": 21.3,
+      "Def_Pass_EPA": -0.003,
+      "Def_3rd_Stop%": 61.7,
+      "Def_Takeaway_Drive%": 66.7,
+      "Def_Punt_Drive%": 25.0,
+      "Def_RZ_TD_Allowed%": 16.7,
+      "Def_Injuries": "Healthy",
+      "Sacks_Per_Press%": 32.4,
+      "QB_Fumble_Rate%": 0.6,
+      "QB_Fumbles": 1,
+      "Off_Pass_EPA_L4": 0.053,
+      "NGS_TTT": 2.8,
+      "NGS_Agg%": 16.5,
+      "Gametime_Weather": "Clear / Mild (54\u00b0F, 7mph)",
+      "Streamer_Tier": "Speculative",
+      "Current_Week_Rationale": "High-upside Speculative matchup attacking a backup QB (6.3 proj pts). Facing backup J.J. McCarthy (Dart out for season), who converts 32.4% of pressures into sacks. SF features a 21.3% pressure rate and -0.003 Def Pass EPA (77.7 DQI). They force turnovers on 66.7% of opponent drives. The Giants are implied for 19.5 points (0.0 bracket points). Projects for 3.0 sacks, 1.4 INTs, and 0.8 fumbles. Defense enters healthy with no key starters ruled out."
+    },
+    {
+      "Offense": "Jets (NYJ)",
+      "Team": "NYJ",
+      "W1": 0,
+      "W2": 4,
+      "W3": 6,
+      "W4": 6,
+      "W5": 6,
+      "W6": 4,
+      "W7": 3,
+      "W8": 9,
+      "W9": 9,
+      "W10": 9,
+      "W11": 1,
+      "W12": 3,
+      "Last_2_Games": 4,
+      "Last_4_Games": 22,
+      "Total_pts": 60,
+      "Target_DST": "BYE (None)",
+      "Starting_QB": "Geno Smith (Starter)",
+      "Opp_Implied_Pts": "-",
+      "Def_Spread": "-",
+      "Proj_Sacks": "-",
+      "Proj_INTs": "-",
+      "Proj_Fumbles": "-",
+      "Exp_Bracket": "-",
+      "Proj_Fantasy_Pts": "-",
+      "Predicted_Floor": "-",
+      "Runway_W10_W12": [],
+      "Runway_W12_W14": [],
+      "Runway_W13_W15": [],
+      "Runway_Grade": "BYE",
+      "Runway_Avg_Pts": 0.0,
+      "Def_DQI": "-",
+      "Def_Pressure_Rate%": "-",
+      "Def_Pass_EPA": "-",
+      "Def_3rd_Stop%": "-",
+      "Def_Takeaway_Drive%": "-",
+      "Def_Punt_Drive%": "-",
+      "Def_RZ_TD_Allowed%": "-",
+      "Def_Injuries": "BYE (None)",
+      "Sacks_Per_Press%": 32.4,
+      "QB_Fumble_Rate%": "-",
+      "QB_Fumbles": "-",
+      "Off_Pass_EPA_L4": -0.034,
+      "NGS_TTT": 2.94,
+      "NGS_Agg%": 12.5,
+      "Gametime_Weather": "BYE (N/A)",
+      "Streamer_Tier": "BYE",
+      "Current_Week_Rationale": "BYE WEEK (None) - Week 13 Bye (NYJ). Defense holds 23.2% pressure rate and 60 fantasy points through Week 12."
+    },
+    {
+      "Offense": "Eagles (PHI)",
+      "Team": "PHI",
+      "W1": 3,
+      "W2": 5,
+      "W3": 8,
+      "W4": 4,
+      "W5": 1,
+      "W6": 3,
+      "W7": 3,
+      "W8": 10,
+      "W9": 11,
+      "W10": "BYE",
+      "W11": 4,
+      "W12": 6,
+      "Last_2_Games": 10,
+      "Last_4_Games": 31,
+      "Total_pts": 58,
+      "Target_DST": "ARI (Home)",
+      "Starting_QB": "Joe Milton III (Backup: Hurts on IR)",
+      "Opp_Implied_Pts": 21.5,
+      "Def_Spread": -4.5,
+      "Proj_Sacks": 2.3,
+      "Proj_INTs": 0.6,
+      "Proj_Fumbles": 0.0,
+      "Exp_Bracket": 0.0,
+      "Proj_Fantasy_Pts": 3.2,
+      "Predicted_Floor": 1.5,
+      "Runway_W10_W12": [
+        {
+          "week": 13,
+          "matchup": "vs PHI",
+          "opp": "PHI",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 6.44
+        },
+        {
+          "week": 14,
+          "matchup": "BYE",
+          "opp": "BYE",
+          "is_home": null,
+          "diff": "bye",
+          "opp_ppg": 0
+        },
+        {
+          "week": 15,
+          "matchup": "vs NYJ",
+          "opp": "NYJ",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 6.0
+        }
+      ],
+      "Runway_W12_W14": [
+        {
+          "week": 13,
+          "matchup": "vs PHI",
+          "opp": "PHI",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 6.44
+        },
+        {
+          "week": 14,
+          "matchup": "BYE",
+          "opp": "BYE",
+          "is_home": null,
+          "diff": "bye",
+          "opp_ppg": 0
+        },
+        {
+          "week": 15,
+          "matchup": "vs NYJ",
+          "opp": "NYJ",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 6.0
+        }
+      ],
+      "Runway_W13_W15": [
+        {
+          "week": 13,
+          "matchup": "vs PHI",
+          "opp": "PHI",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 6.44
+        },
+        {
+          "week": 14,
+          "matchup": "BYE",
+          "opp": "BYE",
+          "is_home": null,
+          "diff": "bye",
+          "opp_ppg": 0
+        },
+        {
+          "week": 15,
+          "matchup": "vs NYJ",
+          "opp": "NYJ",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 6.0
+        }
+      ],
+      "Runway_Grade": "B",
+      "Runway_Avg_Pts": 6.22,
+      "Def_DQI": 62.6,
+      "Def_Pressure_Rate%": 19.2,
+      "Def_Pass_EPA": 0.235,
+      "Def_3rd_Stop%": 59.9,
+      "Def_Takeaway_Drive%": 34.6,
+      "Def_Punt_Drive%": 26.9,
+      "Def_RZ_TD_Allowed%": 40.0,
+      "Def_Injuries": "Healthy",
+      "Sacks_Per_Press%": 45.5,
+      "QB_Fumble_Rate%": 0.0,
+      "QB_Fumbles": 0,
+      "Off_Pass_EPA_L4": -0.096,
+      "NGS_TTT": "-",
+      "NGS_Agg%": "-",
+      "Gametime_Weather": "Dome (Indoors)",
+      "Streamer_Tier": "Avoid",
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.2 proj pts). Facing backup Joe Milton III (Hurts on IR), who converts an elevated 45.5% of pressures to sacks (S/P%). ARI features a 19.2% pressure rate and 0.235 Def Pass EPA (62.6 DQI). They force turnovers on 34.6% of opponent drives. The Eagles are implied for 21.5 points (0.0 bracket points). Projects for 2.3 sacks, 0.6 INTs, and 0.0 fumbles. Indoors in dome conditions. Defense enters healthy with no key starters ruled out."
+    },
+    {
+      "Offense": "Steelers (PIT)",
+      "Team": "PIT",
+      "W1": 3,
+      "W2": 19,
+      "W3": 3,
+      "W4": 7,
+      "W5": 1,
+      "W6": 6,
+      "W7": 3,
+      "W8": 2,
+      "W9": "BYE",
+      "W10": 3,
+      "W11": 5,
+      "W12": 4,
+      "Last_2_Games": 9,
+      "Last_4_Games": 14,
+      "Total_pts": 56,
+      "Target_DST": "HOU (@ PIT)",
+      "Starting_QB": "Mason Rudolph (Backup: Rodgers released)",
+      "Opp_Implied_Pts": 18.5,
+      "Def_Spread": 2.5,
+      "Proj_Sacks": 3.7,
+      "Proj_INTs": 0.7,
+      "Proj_Fumbles": 0.2,
+      "Exp_Bracket": 0.0,
+      "Proj_Fantasy_Pts": 5.1,
+      "Predicted_Floor": 2.3,
+      "Runway_W10_W12": [
+        {
+          "week": 13,
+          "matchup": "@ PIT",
+          "opp": "PIT",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.22
+        },
+        {
+          "week": 14,
+          "matchup": "@ WAS",
+          "opp": "WAS",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.33
+        },
+        {
+          "week": 15,
+          "matchup": "vs JAX",
+          "opp": "JAX",
+          "is_home": true,
+          "diff": "hard",
+          "opp_ppg": 3.33
+        }
+      ],
+      "Runway_W12_W14": [
+        {
+          "week": 13,
+          "matchup": "@ PIT",
+          "opp": "PIT",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.22
+        },
+        {
+          "week": 14,
+          "matchup": "@ WAS",
+          "opp": "WAS",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.33
+        },
+        {
+          "week": 15,
+          "matchup": "vs JAX",
+          "opp": "JAX",
+          "is_home": true,
+          "diff": "hard",
+          "opp_ppg": 3.33
+        }
+      ],
+      "Runway_W13_W15": [
+        {
+          "week": 13,
+          "matchup": "@ PIT",
+          "opp": "PIT",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.22
+        },
+        {
+          "week": 14,
+          "matchup": "@ WAS",
+          "opp": "WAS",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.33
+        },
+        {
+          "week": 15,
+          "matchup": "vs JAX",
+          "opp": "JAX",
+          "is_home": true,
+          "diff": "hard",
+          "opp_ppg": 3.33
+        }
+      ],
+      "Runway_Grade": "B",
+      "Runway_Avg_Pts": 5.29,
+      "Def_DQI": 77.3,
+      "Def_Pressure_Rate%": 24.8,
+      "Def_Pass_EPA": 0.008,
+      "Def_3rd_Stop%": 68.1,
+      "Def_Takeaway_Drive%": 37.0,
+      "Def_Punt_Drive%": 18.5,
+      "Def_RZ_TD_Allowed%": 33.3,
+      "Def_Injuries": "Healthy",
+      "Sacks_Per_Press%": 37.0,
+      "QB_Fumble_Rate%": 0.0,
+      "QB_Fumbles": 0,
+      "Off_Pass_EPA_L4": -0.036,
+      "NGS_TTT": 2.78,
+      "NGS_Agg%": 12.5,
+      "Gametime_Weather": "Severe Gusts (40 mph), Rain (0.17\")",
+      "Streamer_Tier": "Speculative",
+      "Current_Week_Rationale": "High-upside Speculative matchup attacking a backup QB (5.1 proj pts). Facing backup Mason Rudolph (Rodgers released), who converts an elevated 37.0% of pressures to sacks (S/P%). HOU features a 24.8% pressure rate and 0.008 Def Pass EPA (77.3 DQI). They force turnovers on 37.0% of opponent drives. The Steelers are implied for 18.5 points (0.0 bracket points). Projects for 3.7 sacks, 0.7 INTs, and 0.2 fumbles. Weather alert: Severe Gusts (40 mph), Rain (0.17\") could create slippery ball conditions. Defense enters healthy with no key starters ruled out."
+    },
+    {
+      "Offense": "Seahawks (SEA)",
+      "Team": "SEA",
+      "W1": 5,
+      "W2": 2,
+      "W3": 9,
+      "W4": 4,
+      "W5": 15,
+      "W6": 8,
+      "W7": 1,
+      "W8": 4,
+      "W9": 0,
+      "W10": 5,
+      "W11": "BYE",
+      "W12": 11,
+      "Last_2_Games": 16,
+      "Last_4_Games": 20,
+      "Total_pts": 64,
+      "Target_DST": "DAL (@ SEA)",
+      "Starting_QB": "Sam Darnold (Starter)",
+      "Opp_Implied_Pts": 29.0,
+      "Def_Spread": -6.5,
+      "Proj_Sacks": 6.5,
+      "Proj_INTs": 0.5,
+      "Proj_Fumbles": 0.4,
+      "Exp_Bracket": 0.0,
+      "Proj_Fantasy_Pts": 7.9,
+      "Predicted_Floor": 3.8,
+      "Runway_W10_W12": [
+        {
+          "week": 13,
+          "matchup": "@ SEA",
+          "opp": "SEA",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.4
+        },
+        {
+          "week": 14,
+          "matchup": "BYE",
+          "opp": "BYE",
+          "is_home": null,
+          "diff": "bye",
+          "opp_ppg": 0
+        },
+        {
+          "week": 15,
+          "matchup": "@ LA",
+          "opp": "LA",
+          "is_home": false,
+          "diff": "neutral",
+          "opp_ppg": 4.1
+        }
+      ],
+      "Runway_W12_W14": [
+        {
+          "week": 13,
+          "matchup": "@ SEA",
+          "opp": "SEA",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.4
+        },
+        {
+          "week": 14,
+          "matchup": "BYE",
+          "opp": "BYE",
+          "is_home": null,
+          "diff": "bye",
+          "opp_ppg": 0
+        },
+        {
+          "week": 15,
+          "matchup": "@ LA",
+          "opp": "LA",
+          "is_home": false,
+          "diff": "neutral",
+          "opp_ppg": 4.1
+        }
+      ],
+      "Runway_W13_W15": [
+        {
+          "week": 13,
+          "matchup": "@ SEA",
+          "opp": "SEA",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.4
+        },
+        {
+          "week": 14,
+          "matchup": "BYE",
+          "opp": "BYE",
+          "is_home": null,
+          "diff": "bye",
+          "opp_ppg": 0
+        },
+        {
+          "week": 15,
+          "matchup": "@ LA",
+          "opp": "LA",
+          "is_home": false,
+          "diff": "neutral",
+          "opp_ppg": 4.1
+        }
+      ],
+      "Runway_Grade": "B",
+      "Runway_Avg_Pts": 5.25,
+      "Def_DQI": 65.4,
+      "Def_Pressure_Rate%": 21.3,
+      "Def_Pass_EPA": 0.173,
+      "Def_3rd_Stop%": 59.2,
+      "Def_Takeaway_Drive%": 37.0,
+      "Def_Punt_Drive%": 18.5,
+      "Def_RZ_TD_Allowed%": 40.9,
+      "Def_Injuries": "Healthy",
+      "Sacks_Per_Press%": 41.7,
+      "QB_Fumble_Rate%": 0.0,
+      "QB_Fumbles": 0,
+      "Off_Pass_EPA_L4": 0.044,
+      "NGS_TTT": 2.94,
+      "NGS_Agg%": 17.6,
+      "Gametime_Weather": "Clear / Mild (41\u00b0F, 2mph)",
+      "Streamer_Tier": "Priority",
+      "Current_Week_Rationale": "Elite high-floor Priority streamer (7.9 proj pts, 3.8 floor). Facing Sam Darnold, who converts an elevated 41.7% of pressures to sacks (S/P%). DAL features a 21.3% pressure rate and 0.173 Def Pass EPA (65.4 DQI). They force turnovers on 37.0% of opponent drives. The Seahawks are implied for 29.0 points (0.0 bracket points). Projects for 6.5 sacks, 0.5 INTs, and 0.4 fumbles. Defense enters healthy with no key starters ruled out."
+    },
+    {
+      "Offense": "49ers (SF)",
+      "Team": "SF",
+      "W1": 1,
+      "W2": 0,
+      "W3": 1,
+      "W4": 0,
+      "W5": 6,
+      "W6": 3,
+      "W7": 6,
+      "W8": "BYE",
+      "W9": 2,
+      "W10": 5,
+      "W11": 1,
+      "W12": 2,
+      "Last_2_Games": 3,
+      "Last_4_Games": 10,
+      "Total_pts": 27,
+      "Target_DST": "NYG (Home)",
+      "Starting_QB": "Mac Jones (Backup: Purdy ankle Q)",
+      "Opp_Implied_Pts": 26.0,
+      "Def_Spread": -6.5,
+      "Proj_Sacks": 2.0,
+      "Proj_INTs": 1.0,
+      "Proj_Fumbles": 0.2,
+      "Exp_Bracket": 0.0,
+      "Proj_Fantasy_Pts": 3.8,
+      "Predicted_Floor": 1.5,
+      "Runway_W10_W12": [
+        {
+          "week": 13,
+          "matchup": "vs SF",
+          "opp": "SF",
+          "is_home": true,
+          "diff": "hard",
+          "opp_ppg": 3.0
+        },
+        {
+          "week": 14,
+          "matchup": "@ SEA",
+          "opp": "SEA",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.4
+        },
+        {
+          "week": 15,
+          "matchup": "vs CLE",
+          "opp": "CLE",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 7.7
+        }
+      ],
+      "Runway_W12_W14": [
+        {
+          "week": 13,
+          "matchup": "vs SF",
+          "opp": "SF",
+          "is_home": true,
+          "diff": "hard",
+          "opp_ppg": 3.0
+        },
+        {
+          "week": 14,
+          "matchup": "@ SEA",
+          "opp": "SEA",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.4
+        },
+        {
+          "week": 15,
+          "matchup": "vs CLE",
+          "opp": "CLE",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 7.7
+        }
+      ],
+      "Runway_W13_W15": [
+        {
+          "week": 13,
+          "matchup": "vs SF",
+          "opp": "SF",
+          "is_home": true,
+          "diff": "hard",
+          "opp_ppg": 3.0
+        },
+        {
+          "week": 14,
+          "matchup": "@ SEA",
+          "opp": "SEA",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.4
+        },
+        {
+          "week": 15,
+          "matchup": "vs CLE",
+          "opp": "CLE",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 7.7
+        }
+      ],
+      "Runway_Grade": "A",
+      "Runway_Avg_Pts": 5.7,
+      "Def_DQI": 71.4,
+      "Def_Pressure_Rate%": 17.7,
+      "Def_Pass_EPA": 0.013,
+      "Def_3rd_Stop%": 66.0,
+      "Def_Takeaway_Drive%": 51.7,
+      "Def_Punt_Drive%": 37.9,
+      "Def_RZ_TD_Allowed%": 44.4,
+      "Def_Injuries": "Tremaine Edmunds (LB - IR)",
+      "Sacks_Per_Press%": 30.8,
+      "QB_Fumble_Rate%": 0.0,
+      "QB_Fumbles": 0,
+      "Off_Pass_EPA_L4": 0.384,
+      "NGS_TTT": 2.83,
+      "NGS_Agg%": 14.5,
+      "Gametime_Weather": "Clear / Mild (54\u00b0F, 7mph)",
+      "Streamer_Tier": "Avoid",
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.8 proj pts). Facing backup Mac Jones (Purdy ankle Q), who converts 30.8% of pressures into sacks. The 49ers enter in strong offensive form (+0.384 Pass EPA over their last 4 games). NYG features a 17.7% pressure rate and 0.013 Def Pass EPA (71.4 DQI). They force turnovers on 51.7% of opponent drives. The 49ers are implied for 26.0 points (0.0 bracket points). Projects for 2.0 sacks, 1.0 INTs, and 0.2 fumbles. Note defensive injuries: Tremaine Edmunds (LB - IR)."
+    },
+    {
+      "Offense": "Buccaneers (TB)",
+      "Team": "TB",
+      "W1": 14,
+      "W2": 4,
+      "W3": 14,
+      "W4": 5,
+      "W5": 1,
+      "W6": 7,
+      "W7": 0,
+      "W8": 2,
+      "W9": 12,
+      "W10": "BYE",
+      "W11": 4,
+      "W12": 8,
+      "Last_2_Games": 12,
+      "Last_4_Games": 26,
+      "Total_pts": 71,
+      "Target_DST": "LAC (@ TB)",
+      "Starting_QB": "Baker Mayfield (Starter)",
+      "Opp_Implied_Pts": 23.8,
+      "Def_Spread": -7.0,
+      "Proj_Sacks": 2.5,
+      "Proj_INTs": 1.1,
+      "Proj_Fumbles": 0.1,
+      "Exp_Bracket": 0.0,
+      "Proj_Fantasy_Pts": 4.3,
+      "Predicted_Floor": 1.8,
+      "Runway_W10_W12": [
+        {
+          "week": 13,
+          "matchup": "@ TB",
+          "opp": "TB",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 7.89
+        },
+        {
+          "week": 14,
+          "matchup": "@ LV",
+          "opp": "LV",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.3
+        },
+        {
+          "week": 15,
+          "matchup": "vs SF",
+          "opp": "SF",
+          "is_home": true,
+          "diff": "hard",
+          "opp_ppg": 3.0
+        }
+      ],
+      "Runway_W12_W14": [
+        {
+          "week": 13,
+          "matchup": "@ TB",
+          "opp": "TB",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 7.89
+        },
+        {
+          "week": 14,
+          "matchup": "@ LV",
+          "opp": "LV",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.3
+        },
+        {
+          "week": 15,
+          "matchup": "vs SF",
+          "opp": "SF",
+          "is_home": true,
+          "diff": "hard",
+          "opp_ppg": 3.0
+        }
+      ],
+      "Runway_W13_W15": [
+        {
+          "week": 13,
+          "matchup": "@ TB",
+          "opp": "TB",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 7.89
+        },
+        {
+          "week": 14,
+          "matchup": "@ LV",
+          "opp": "LV",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 6.3
+        },
+        {
+          "week": 15,
+          "matchup": "vs SF",
+          "opp": "SF",
+          "is_home": true,
+          "diff": "hard",
+          "opp_ppg": 3.0
+        }
+      ],
+      "Runway_Grade": "A",
+      "Runway_Avg_Pts": 5.73,
+      "Def_DQI": 73.3,
+      "Def_Pressure_Rate%": 20.7,
+      "Def_Pass_EPA": 0.095,
+      "Def_3rd_Stop%": 63.6,
+      "Def_Takeaway_Drive%": 51.9,
+      "Def_Punt_Drive%": 40.7,
+      "Def_RZ_TD_Allowed%": 21.7,
+      "Def_Injuries": "Derwin James (DB - IR)",
+      "Sacks_Per_Press%": 44.1,
+      "QB_Fumble_Rate%": 2.8,
+      "QB_Fumbles": 7,
+      "Off_Pass_EPA_L4": -0.109,
+      "NGS_TTT": 2.83,
+      "NGS_Agg%": 13.6,
+      "Gametime_Weather": "Clear / Mild (84\u00b0F, 12mph)",
+      "Streamer_Tier": "Avoid",
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (4.3 proj pts). Facing Baker Mayfield, who converts an elevated 44.1% of pressures to sacks (S/P%). LAC features a 20.7% pressure rate and 0.095 Def Pass EPA (73.3 DQI). They force turnovers on 51.9% of opponent drives. The Buccaneers are implied for 23.8 points (0.0 bracket points). Projects for 2.5 sacks, 1.1 INTs, and 0.1 fumbles. Note defensive injuries: Derwin James (DB - IR)."
+    },
+    {
+      "Offense": "Titans (TEN)",
+      "Team": "TEN",
+      "W1": 7,
+      "W2": 2,
+      "W3": 5,
+      "W4": 3,
+      "W5": 13,
+      "W6": 1,
+      "W7": 3,
+      "W8": 6,
+      "W9": "BYE",
+      "W10": 2,
+      "W11": 6,
+      "W12": 3,
+      "Last_2_Games": 9,
+      "Last_4_Games": 17,
+      "Total_pts": 51,
+      "Target_DST": "WAS (@ TEN)",
+      "Starting_QB": "Cam Ward (Backup: Rookie starter)",
+      "Opp_Implied_Pts": 20.0,
+      "Def_Spread": 4.5,
+      "Proj_Sacks": 1.6,
+      "Proj_INTs": 1.5,
+      "Proj_Fumbles": 1.1,
+      "Exp_Bracket": 0.0,
+      "Proj_Fantasy_Pts": 5.5,
+      "Predicted_Floor": 1.4,
+      "Runway_W10_W12": [
+        {
+          "week": 13,
+          "matchup": "@ TEN",
+          "opp": "TEN",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 5.67
+        },
+        {
+          "week": 14,
+          "matchup": "vs HOU",
+          "opp": "HOU",
+          "is_home": true,
+          "diff": "neutral",
+          "opp_ppg": 4.33
+        },
+        {
+          "week": 15,
+          "matchup": "vs ATL",
+          "opp": "ATL",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 8.6
+        }
+      ],
+      "Runway_W12_W14": [
+        {
+          "week": 13,
+          "matchup": "@ TEN",
+          "opp": "TEN",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 5.67
+        },
+        {
+          "week": 14,
+          "matchup": "vs HOU",
+          "opp": "HOU",
+          "is_home": true,
+          "diff": "neutral",
+          "opp_ppg": 4.33
+        },
+        {
+          "week": 15,
+          "matchup": "vs ATL",
+          "opp": "ATL",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 8.6
+        }
+      ],
+      "Runway_W13_W15": [
+        {
+          "week": 13,
+          "matchup": "@ TEN",
+          "opp": "TEN",
+          "is_home": false,
+          "diff": "easy",
+          "opp_ppg": 5.67
+        },
+        {
+          "week": 14,
+          "matchup": "vs HOU",
+          "opp": "HOU",
+          "is_home": true,
+          "diff": "neutral",
+          "opp_ppg": 4.33
+        },
+        {
+          "week": 15,
+          "matchup": "vs ATL",
+          "opp": "ATL",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 8.6
+        }
+      ],
+      "Runway_Grade": "A",
+      "Runway_Avg_Pts": 6.2,
+      "Def_DQI": 74.0,
+      "Def_Pressure_Rate%": 19.6,
+      "Def_Pass_EPA": 0.051,
+      "Def_3rd_Stop%": 63.3,
+      "Def_Takeaway_Drive%": 80.0,
+      "Def_Punt_Drive%": 40.0,
+      "Def_RZ_TD_Allowed%": 38.1,
+      "Def_Injuries": "Daron Payne (DL - IR)",
+      "Sacks_Per_Press%": 31.4,
+      "QB_Fumble_Rate%": 1.1,
+      "QB_Fumbles": 4,
+      "Off_Pass_EPA_L4": 0.04,
+      "NGS_TTT": 2.83,
+      "NGS_Agg%": 9.9,
+      "Gametime_Weather": "Windy (12 mph, g31), Heavy Rain (0.57\")",
+      "Streamer_Tier": "Speculative",
+      "Current_Week_Rationale": "High-upside Speculative matchup attacking a backup QB (5.5 proj pts). Facing backup Cam Ward (Rookie starter), who converts 31.4% of pressures into sacks. WAS features a 19.6% pressure rate and 0.051 Def Pass EPA (74.0 DQI). They force turnovers on 80.0% of opponent drives. The Titans are implied for 20.0 points (0.0 bracket points). Projects for 1.6 sacks, 1.5 INTs, and 1.1 fumbles. Weather alert: Windy (12 mph, g31), Heavy Rain (0.57\") could create slippery ball conditions. Note defensive injuries: Daron Payne (DL - IR)."
+    },
+    {
+      "Offense": "Commanders (WAS)",
+      "Team": "WAS",
+      "W1": 1,
+      "W2": 1,
+      "W3": 8,
+      "W4": 6,
+      "W5": 11,
+      "W6": 4,
+      "W7": "BYE",
+      "W8": 3,
+      "W9": 9,
+      "W10": 3,
+      "W11": 3,
+      "W12": 8,
+      "Last_2_Games": 11,
+      "Last_4_Games": 23,
+      "Total_pts": 57,
+      "Target_DST": "TEN (Home)",
+      "Starting_QB": "Jayden Daniels (Starter)",
+      "Opp_Implied_Pts": 24.5,
+      "Def_Spread": -4.5,
+      "Proj_Sacks": 1.1,
+      "Proj_INTs": 0.9,
+      "Proj_Fumbles": 0.2,
+      "Exp_Bracket": 0.0,
+      "Proj_Fantasy_Pts": 2.8,
+      "Predicted_Floor": 0.9,
+      "Runway_W10_W12": [
+        {
+          "week": 13,
+          "matchup": "vs WAS",
+          "opp": "WAS",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 6.33
+        },
+        {
+          "week": 14,
+          "matchup": "@ DET",
+          "opp": "DET",
+          "is_home": false,
+          "diff": "hard",
+          "opp_ppg": 3.44
+        },
+        {
+          "week": 15,
+          "matchup": "vs IND",
+          "opp": "IND",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 9.4
+        }
+      ],
+      "Runway_W12_W14": [
+        {
+          "week": 13,
+          "matchup": "vs WAS",
+          "opp": "WAS",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 6.33
+        },
+        {
+          "week": 14,
+          "matchup": "@ DET",
+          "opp": "DET",
+          "is_home": false,
+          "diff": "hard",
+          "opp_ppg": 3.44
+        },
+        {
+          "week": 15,
+          "matchup": "vs IND",
+          "opp": "IND",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 9.4
+        }
+      ],
+      "Runway_W13_W15": [
+        {
+          "week": 13,
+          "matchup": "vs WAS",
+          "opp": "WAS",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 6.33
+        },
+        {
+          "week": 14,
+          "matchup": "@ DET",
+          "opp": "DET",
+          "is_home": false,
+          "diff": "hard",
+          "opp_ppg": 3.44
+        },
+        {
+          "week": 15,
+          "matchup": "vs IND",
+          "opp": "IND",
+          "is_home": true,
+          "diff": "easy",
+          "opp_ppg": 9.4
+        }
+      ],
+      "Runway_Grade": "A",
+      "Runway_Avg_Pts": 6.39,
+      "Def_DQI": 64.5,
+      "Def_Pressure_Rate%": 17.0,
+      "Def_Pass_EPA": 0.231,
+      "Def_3rd_Stop%": 59.9,
+      "Def_Takeaway_Drive%": 44.4,
+      "Def_Punt_Drive%": 29.6,
+      "Def_RZ_TD_Allowed%": 23.8,
+      "Def_Injuries": "Healthy",
+      "Sacks_Per_Press%": 36.0,
+      "QB_Fumble_Rate%": 0.5,
+      "QB_Fumbles": 2,
+      "Off_Pass_EPA_L4": 0.004,
+      "NGS_TTT": 2.8,
+      "NGS_Agg%": 12.6,
+      "Gametime_Weather": "Windy (12 mph, g31), Heavy Rain (0.57\")",
+      "Streamer_Tier": "Avoid",
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (2.8 proj pts). Facing Jayden Daniels, who converts an elevated 36.0% of pressures to sacks (S/P%). TEN features a 17.0% pressure rate and 0.231 Def Pass EPA (64.5 DQI). They force turnovers on 44.4% of opponent drives. The Commanders are implied for 24.5 points (0.0 bracket points). Projects for 1.1 sacks, 0.9 INTs, and 0.2 fumbles. Weather alert: Windy (12 mph, g31), Heavy Rain (0.57\") could create slippery ball conditions. Defense enters healthy with no key starters ruled out."
+    }
+  ],
+  "raw_feature_store": {
+    "ARI": {
+      "team": "ARI",
+      "team_name": "Cardinals",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.0984,
+        "Off_Int_Rate_L4": 0.0508,
+        "Off_Fumb_Rate_L4": 0.0076,
+        "Off_Hit_Rate_L4": 0.1639,
+        "Off_S_per_P": 0.375,
+        "Off_Pass_EPA_L4": -0.2994,
+        "Off_Rush_EPA_L4": -0.1314,
+        "Dbs_Per_G_L4": 30.5,
+        "Passes_Per_G_L4": 29.5,
+        "Plays_Per_G_L4": 65.75,
+        "Last_2_Games_Pts_Allowed": 25,
+        "Last_4_Games_Pts_Allowed": 49,
+        "Total_Pts_Allowed_W1_11": 92
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.0303,
+        "Def_Int_Rate_L4": 0.0157,
+        "Def_Fumb_Rate_L4": 0.0,
+        "Def_Pressure_Rate%": 19.24,
+        "Def_Pressure_Rate_L4%": 15.91,
+        "Def_Pass_EPA": 0.2351,
+        "Def_3rd_Stop%": 59.9,
+        "Def_Takeaway_Drive%": 34.6,
+        "Def_Punt_Drive%": 26.9,
+        "Def_RZ_TD_Allowed%": 40.0,
+        "Def_RZ_Stop%": 60.0,
+        "Def_DQI": 62.6,
+        "DQI_Z_Scores": {
+          "z_press": -0.682,
+          "z_epa": -2.201,
+          "z_stop3": -1.057,
+          "z_to": -1.167,
+          "z_rz": -0.903,
+          "composite_z": -1.242
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "Kedon Slovis",
+        "backup_flag": "Yes (Johnson benched / Beck Q)",
+        "is_backup": true,
+        "ngs_ttt_sec": "-",
+        "ngs_agg_pct": "-",
+        "qb_fumble_rate_pct": 0.0,
+        "qb_fumbles_total": 0
+      },
+      "environmental_context": {
+        "gametime_weather": "Dome (Indoors)",
+        "def_injuries": "Healthy"
+      },
+      "matchup_context": {
+        "dst_assigned": "PHI",
+        "location": "home",
+        "opp_implied_pts": 17.0,
+        "def_spread": 4.5
+      }
+    },
+    "ATL": {
+      "team": "ATL",
+      "team_name": "Falcons",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.0451,
+        "Off_Int_Rate_L4": 0.072,
+        "Off_Fumb_Rate_L4": 0.0063,
+        "Off_Hit_Rate_L4": 0.0602,
+        "Off_S_per_P": 0.4286,
+        "Off_Pass_EPA_L4": -0.3024,
+        "Off_Rush_EPA_L4": 0.0858,
+        "Dbs_Per_G_L4": 33.25,
+        "Passes_Per_G_L4": 31.25,
+        "Plays_Per_G_L4": 79.25,
+        "Last_2_Games_Pts_Allowed": 21,
+        "Last_4_Games_Pts_Allowed": 36,
+        "Total_Pts_Allowed_W1_11": 86
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.0476,
+        "Def_Int_Rate_L4": 0.0099,
+        "Def_Fumb_Rate_L4": 0.0,
+        "Def_Pressure_Rate%": 23.0,
+        "Def_Pressure_Rate_L4%": 24.76,
+        "Def_Pass_EPA": 0.0697,
+        "Def_3rd_Stop%": 62.6,
+        "Def_Takeaway_Drive%": 37.0,
+        "Def_Punt_Drive%": 25.9,
+        "Def_RZ_TD_Allowed%": 27.8,
+        "Def_RZ_Stop%": 72.2,
+        "Def_DQI": 72.8,
+        "DQI_Z_Scores": {
+          "z_press": 0.305,
+          "z_epa": -0.354,
+          "z_stop3": -0.475,
+          "z_to": -1.012,
+          "z_rz": 0.25,
+          "composite_z": -0.222
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "Michael Penix Jr.",
+        "backup_flag": "No",
+        "is_backup": false,
+        "ngs_ttt_sec": 2.63,
+        "ngs_agg_pct": 14.4,
+        "qb_fumble_rate_pct": 0.0,
+        "qb_fumbles_total": 0
+      },
+      "environmental_context": {
+        "gametime_weather": "Dome (Indoors)",
+        "def_injuries": "Samson Ebukam (DL - IR)"
+      },
+      "matchup_context": {
+        "dst_assigned": "DET",
+        "location": "home",
+        "opp_implied_pts": 24.5,
+        "def_spread": 5.5
+      }
+    },
+    "BAL": {
+      "team": "BAL",
+      "team_name": "Ravens",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.0365,
+        "Off_Int_Rate_L4": 0.0294,
+        "Off_Fumb_Rate_L4": 0.015,
+        "Off_Hit_Rate_L4": 0.1679,
+        "Off_S_per_P": 0.1786,
+        "Off_Pass_EPA_L4": -0.0766,
+        "Off_Rush_EPA_L4": 0.0005,
+        "Dbs_Per_G_L4": 34.25,
+        "Passes_Per_G_L4": 34.0,
+        "Plays_Per_G_L4": 83.25,
+        "Last_2_Games_Pts_Allowed": 6,
+        "Last_4_Games_Pts_Allowed": 17,
+        "Total_Pts_Allowed_W1_11": 62
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.0949,
+        "Def_Int_Rate_L4": 0.0078,
+        "Def_Fumb_Rate_L4": 0.003,
+        "Def_Pressure_Rate%": 25.0,
+        "Def_Pressure_Rate_L4%": 30.66,
+        "Def_Pass_EPA": 0.0636,
+        "Def_3rd_Stop%": 64.1,
+        "Def_Takeaway_Drive%": 38.5,
+        "Def_Punt_Drive%": 30.8,
+        "Def_RZ_TD_Allowed%": 21.1,
+        "Def_RZ_Stop%": 78.9,
+        "Def_DQI": 76.0,
+        "DQI_Z_Scores": {
+          "z_press": 0.83,
+          "z_epa": -0.287,
+          "z_stop3": -0.152,
+          "z_to": -0.916,
+          "z_rz": 0.883,
+          "composite_z": 0.1
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "Jacoby Brissett",
+        "backup_flag": "Yes (Lamar on IR)",
+        "is_backup": true,
+        "ngs_ttt_sec": 2.84,
+        "ngs_agg_pct": 20.1,
+        "qb_fumble_rate_pct": 0.0,
+        "qb_fumbles_total": 0
+      },
+      "environmental_context": {
+        "gametime_weather": "BYE (N/A)",
+        "def_injuries": "Healthy"
+      },
+      "matchup_context": {
+        "dst_assigned": "BYE",
+        "location": "None",
+        "opp_implied_pts": null,
+        "def_spread": null
+      }
+    },
+    "BUF": {
+      "team": "BUF",
+      "team_name": "Bills",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.0752,
+        "Off_Int_Rate_L4": 0.0465,
+        "Off_Fumb_Rate_L4": 0.0028,
+        "Off_Hit_Rate_L4": 0.1504,
+        "Off_S_per_P": 0.3333,
+        "Off_Pass_EPA_L4": -0.0329,
+        "Off_Rush_EPA_L4": 0.1056,
+        "Dbs_Per_G_L4": 33.25,
+        "Passes_Per_G_L4": 32.25,
+        "Plays_Per_G_L4": 88.25,
+        "Last_2_Games_Pts_Allowed": 12,
+        "Last_4_Games_Pts_Allowed": 20,
+        "Total_Pts_Allowed_W1_11": 44
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.0604,
+        "Def_Int_Rate_L4": 0.028,
+        "Def_Fumb_Rate_L4": 0.0068,
+        "Def_Pressure_Rate%": 25.45,
+        "Def_Pressure_Rate_L4%": 29.53,
+        "Def_Pass_EPA": -0.0206,
+        "Def_3rd_Stop%": 70.1,
+        "Def_Takeaway_Drive%": 71.4,
+        "Def_Punt_Drive%": 23.8,
+        "Def_RZ_TD_Allowed%": 50.0,
+        "Def_RZ_Stop%": 50.0,
+        "Def_DQI": 80.3,
+        "DQI_Z_Scores": {
+          "z_press": 0.948,
+          "z_epa": 0.653,
+          "z_stop3": 1.142,
+          "z_to": 1.201,
+          "z_rz": -1.847,
+          "composite_z": 0.532
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "Josh Allen",
+        "backup_flag": "No",
+        "is_backup": false,
+        "ngs_ttt_sec": 2.89,
+        "ngs_agg_pct": 13.6,
+        "qb_fumble_rate_pct": 1.1,
+        "qb_fumbles_total": 4
+      },
+      "environmental_context": {
+        "gametime_weather": "Clear / Mild (39\u00b0F, 6mph)",
+        "def_injuries": "Healthy"
+      },
+      "matchup_context": {
+        "dst_assigned": "NE",
+        "location": "away",
+        "opp_implied_pts": 26.0,
+        "def_spread": -9.5
+      }
+    },
+    "CAR": {
+      "team": "CAR",
+      "team_name": "Panthers",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.078,
+        "Off_Int_Rate_L4": 0.0144,
+        "Off_Fumb_Rate_L4": 0.0059,
+        "Off_Hit_Rate_L4": 0.1844,
+        "Off_S_per_P": 0.2973,
+        "Off_Pass_EPA_L4": 0.0824,
+        "Off_Rush_EPA_L4": 0.1125,
+        "Dbs_Per_G_L4": 35.25,
+        "Passes_Per_G_L4": 34.75,
+        "Plays_Per_G_L4": 85.0,
+        "Last_2_Games_Pts_Allowed": 15,
+        "Last_4_Games_Pts_Allowed": 23,
+        "Total_Pts_Allowed_W1_11": 65
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.0682,
+        "Def_Int_Rate_L4": 0.0296,
+        "Def_Fumb_Rate_L4": 0.0058,
+        "Def_Pressure_Rate%": 16.63,
+        "Def_Pressure_Rate_L4%": 19.89,
+        "Def_Pass_EPA": 0.0262,
+        "Def_3rd_Stop%": 59.1,
+        "Def_Takeaway_Drive%": 65.4,
+        "Def_Punt_Drive%": 23.1,
+        "Def_RZ_TD_Allowed%": 42.1,
+        "Def_RZ_Stop%": 57.9,
+        "Def_DQI": 69.0,
+        "DQI_Z_Scores": {
+          "z_press": -1.367,
+          "z_epa": 0.13,
+          "z_stop3": -1.23,
+          "z_to": 0.815,
+          "z_rz": -1.101,
+          "composite_z": -0.598
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "Bryce Young",
+        "backup_flag": "No",
+        "is_backup": false,
+        "ngs_ttt_sec": 2.81,
+        "ngs_agg_pct": 13.4,
+        "qb_fumble_rate_pct": 0.5,
+        "qb_fumbles_total": 2
+      },
+      "environmental_context": {
+        "gametime_weather": "Dome (Indoors)",
+        "def_injuries": "Healthy"
+      },
+      "matchup_context": {
+        "dst_assigned": "MIN",
+        "location": "away",
+        "opp_implied_pts": 18.5,
+        "def_spread": 6.5
+      }
+    },
+    "CHI": {
+      "team": "CHI",
+      "team_name": "Bears",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.0519,
+        "Off_Int_Rate_L4": 0.0342,
+        "Off_Fumb_Rate_L4": 0.0122,
+        "Off_Hit_Rate_L4": 0.1039,
+        "Off_S_per_P": 0.3333,
+        "Off_Pass_EPA_L4": 0.0016,
+        "Off_Rush_EPA_L4": 0.0855,
+        "Dbs_Per_G_L4": 38.5,
+        "Passes_Per_G_L4": 36.5,
+        "Plays_Per_G_L4": 82.25,
+        "Last_2_Games_Pts_Allowed": 11,
+        "Last_4_Games_Pts_Allowed": 19,
+        "Total_Pts_Allowed_W1_11": 58
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.0843,
+        "Def_Int_Rate_L4": 0.0314,
+        "Def_Fumb_Rate_L4": 0.0028,
+        "Def_Pressure_Rate%": 23.92,
+        "Def_Pressure_Rate_L4%": 23.49,
+        "Def_Pass_EPA": -0.0357,
+        "Def_3rd_Stop%": 75.0,
+        "Def_Takeaway_Drive%": 51.9,
+        "Def_Punt_Drive%": 37.0,
+        "Def_RZ_TD_Allowed%": 36.4,
+        "Def_RZ_Stop%": 63.6,
+        "Def_DQI": 81.9,
+        "DQI_Z_Scores": {
+          "z_press": 0.546,
+          "z_epa": 0.822,
+          "z_stop3": 2.199,
+          "z_to": -0.054,
+          "z_rz": -0.563,
+          "composite_z": 0.689
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "Caleb Williams",
+        "backup_flag": "No",
+        "is_backup": false,
+        "ngs_ttt_sec": 3.2,
+        "ngs_agg_pct": 13.0,
+        "qb_fumble_rate_pct": 1.1,
+        "qb_fumbles_total": 3
+      },
+      "environmental_context": {
+        "gametime_weather": "Windy (18 mph, g34), Heavy Rain (0.52\")",
+        "def_injuries": "Healthy"
+      },
+      "matchup_context": {
+        "dst_assigned": "JAX",
+        "location": "home",
+        "opp_implied_pts": 24.5,
+        "def_spread": -3.5
+      }
+    },
+    "CIN": {
+      "team": "CIN",
+      "team_name": "Bengals",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.0552,
+        "Off_Int_Rate_L4": 0.0,
+        "Off_Fumb_Rate_L4": 0.0,
+        "Off_Hit_Rate_L4": 0.1586,
+        "Off_S_per_P": 0.2581,
+        "Off_Pass_EPA_L4": 0.3293,
+        "Off_Rush_EPA_L4": -0.0152,
+        "Dbs_Per_G_L4": 36.25,
+        "Passes_Per_G_L4": 34.5,
+        "Plays_Per_G_L4": 76.0,
+        "Last_2_Games_Pts_Allowed": 5,
+        "Last_4_Games_Pts_Allowed": 8,
+        "Total_Pts_Allowed_W1_11": 37
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.0513,
+        "Def_Int_Rate_L4": 0.0138,
+        "Def_Fumb_Rate_L4": 0.0,
+        "Def_Pressure_Rate%": 21.0,
+        "Def_Pressure_Rate_L4%": 15.38,
+        "Def_Pass_EPA": 0.02,
+        "Def_3rd_Stop%": 61.8,
+        "Def_Takeaway_Drive%": 54.2,
+        "Def_Punt_Drive%": 12.5,
+        "Def_RZ_TD_Allowed%": 14.3,
+        "Def_RZ_Stop%": 85.7,
+        "Def_DQI": 76.1,
+        "DQI_Z_Scores": {
+          "z_press": -0.219,
+          "z_epa": 0.2,
+          "z_stop3": -0.648,
+          "z_to": 0.094,
+          "z_rz": 1.525,
+          "composite_z": 0.109
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "Joe Burrow",
+        "backup_flag": "No",
+        "is_backup": false,
+        "ngs_ttt_sec": 2.71,
+        "ngs_agg_pct": 13.8,
+        "qb_fumble_rate_pct": 0.5,
+        "qb_fumbles_total": 2
+      },
+      "environmental_context": {
+        "gametime_weather": "Rain (0.14\")",
+        "def_injuries": "Healthy"
+      },
+      "matchup_context": {
+        "dst_assigned": "CLE",
+        "location": "away",
+        "opp_implied_pts": 24.5,
+        "def_spread": -6.5
+      }
+    },
+    "CLE": {
+      "team": "CLE",
+      "team_name": "Browns",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.1099,
+        "Off_Int_Rate_L4": 0.0059,
+        "Off_Fumb_Rate_L4": 0.0086,
+        "Off_Hit_Rate_L4": 0.1703,
+        "Off_S_per_P": 0.3922,
+        "Off_Pass_EPA_L4": 0.0066,
+        "Off_Rush_EPA_L4": -0.163,
+        "Dbs_Per_G_L4": 45.5,
+        "Passes_Per_G_L4": 42.25,
+        "Plays_Per_G_L4": 87.5,
+        "Last_2_Games_Pts_Allowed": 12,
+        "Last_4_Games_Pts_Allowed": 34,
+        "Total_Pts_Allowed_W1_11": 77
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.0949,
+        "Def_Int_Rate_L4": 0.016,
+        "Def_Fumb_Rate_L4": 0.003,
+        "Def_Pressure_Rate%": 24.57,
+        "Def_Pressure_Rate_L4%": 23.36,
+        "Def_Pass_EPA": -0.0045,
+        "Def_3rd_Stop%": 65.2,
+        "Def_Takeaway_Drive%": 48.0,
+        "Def_Punt_Drive%": 20.0,
+        "Def_RZ_TD_Allowed%": 25.0,
+        "Def_RZ_Stop%": 75.0,
+        "Def_DQI": 78.5,
+        "DQI_Z_Scores": {
+          "z_press": 0.716,
+          "z_epa": 0.473,
+          "z_stop3": 0.086,
+          "z_to": -0.305,
+          "z_rz": 0.514,
+          "composite_z": 0.346
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "Shedeur Sanders",
+        "backup_flag": "Yes (Watson out for season)",
+        "is_backup": true,
+        "ngs_ttt_sec": "-",
+        "ngs_agg_pct": "-",
+        "qb_fumble_rate_pct": 0.0,
+        "qb_fumbles_total": 0
+      },
+      "environmental_context": {
+        "gametime_weather": "Rain (0.14\")",
+        "def_injuries": "Healthy"
+      },
+      "matchup_context": {
+        "dst_assigned": "CIN",
+        "location": "home",
+        "opp_implied_pts": 18.0,
+        "def_spread": 6.5
+      }
+    },
+    "DAL": {
+      "team": "DAL",
+      "team_name": "Cowboys",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.0429,
+        "Off_Int_Rate_L4": 0.0129,
+        "Off_Fumb_Rate_L4": 0.0079,
+        "Off_Hit_Rate_L4": 0.1595,
+        "Off_S_per_P": 0.2121,
+        "Off_Pass_EPA_L4": 0.3257,
+        "Off_Rush_EPA_L4": 0.1405,
+        "Dbs_Per_G_L4": 40.75,
+        "Passes_Per_G_L4": 38.75,
+        "Plays_Per_G_L4": 95.5,
+        "Last_2_Games_Pts_Allowed": 16,
+        "Last_4_Games_Pts_Allowed": 24,
+        "Total_Pts_Allowed_W1_11": 45
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.1141,
+        "Def_Int_Rate_L4": 0.0141,
+        "Def_Fumb_Rate_L4": 0.006,
+        "Def_Pressure_Rate%": 21.27,
+        "Def_Pressure_Rate_L4%": 25.5,
+        "Def_Pass_EPA": 0.1731,
+        "Def_3rd_Stop%": 59.2,
+        "Def_Takeaway_Drive%": 37.0,
+        "Def_Punt_Drive%": 18.5,
+        "Def_RZ_TD_Allowed%": 40.9,
+        "Def_RZ_Stop%": 59.1,
+        "Def_DQI": 65.4,
+        "DQI_Z_Scores": {
+          "z_press": -0.15,
+          "z_epa": -1.509,
+          "z_stop3": -1.208,
+          "z_to": -1.012,
+          "z_rz": -0.988,
+          "composite_z": -0.956
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "Dak Prescott",
+        "backup_flag": "No",
+        "is_backup": false,
+        "ngs_ttt_sec": 2.82,
+        "ngs_agg_pct": 18.5,
+        "qb_fumble_rate_pct": 0.2,
+        "qb_fumbles_total": 1
+      },
+      "environmental_context": {
+        "gametime_weather": "Clear / Mild (41\u00b0F, 2mph)",
+        "def_injuries": "Healthy"
+      },
+      "matchup_context": {
+        "dst_assigned": "SEA",
+        "location": "away",
+        "opp_implied_pts": 22.5,
+        "def_spread": 6.5
+      }
+    },
+    "DEN": {
+      "team": "DEN",
+      "team_name": "Broncos",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.0387,
+        "Off_Int_Rate_L4": 0.0263,
+        "Off_Fumb_Rate_L4": 0.0028,
+        "Off_Hit_Rate_L4": 0.0839,
+        "Off_S_per_P": 0.3158,
+        "Off_Pass_EPA_L4": -0.0163,
+        "Off_Rush_EPA_L4": -0.0333,
+        "Dbs_Per_G_L4": 38.75,
+        "Passes_Per_G_L4": 38.0,
+        "Plays_Per_G_L4": 88.5,
+        "Last_2_Games_Pts_Allowed": 27,
+        "Last_4_Games_Pts_Allowed": 30,
+        "Total_Pts_Allowed_W1_11": 48
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.0748,
+        "Def_Int_Rate_L4": 0.014,
+        "Def_Fumb_Rate_L4": 0.0063,
+        "Def_Pressure_Rate%": 27.54,
+        "Def_Pressure_Rate_L4%": 25.17,
+        "Def_Pass_EPA": 0.0138,
+        "Def_3rd_Stop%": 60.5,
+        "Def_Takeaway_Drive%": 53.8,
+        "Def_Punt_Drive%": 19.2,
+        "Def_RZ_TD_Allowed%": 50.0,
+        "Def_RZ_Stop%": 50.0,
+        "Def_DQI": 74.9,
+        "DQI_Z_Scores": {
+          "z_press": 1.496,
+          "z_epa": 0.269,
+          "z_stop3": -0.928,
+          "z_to": 0.068,
+          "z_rz": -1.847,
+          "composite_z": -0.011
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "Bo Nix",
+        "backup_flag": "No",
+        "is_backup": false,
+        "ngs_ttt_sec": 2.93,
+        "ngs_agg_pct": 11.0,
+        "qb_fumble_rate_pct": 2.4,
+        "qb_fumbles_total": 9
+      },
+      "environmental_context": {
+        "gametime_weather": "Freezing (30\u00b0F)",
+        "def_injuries": "Healthy"
+      },
+      "matchup_context": {
+        "dst_assigned": "MIA",
+        "location": "home",
+        "opp_implied_pts": 26.5,
+        "def_spread": -16.5
+      }
+    },
+    "DET": {
+      "team": "DET",
+      "team_name": "Lions",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.0526,
+        "Off_Int_Rate_L4": 0.031,
+        "Off_Fumb_Rate_L4": 0.0,
+        "Off_Hit_Rate_L4": 0.1654,
+        "Off_S_per_P": 0.2414,
+        "Off_Pass_EPA_L4": 0.1303,
+        "Off_Rush_EPA_L4": 0.2157,
+        "Dbs_Per_G_L4": 33.25,
+        "Passes_Per_G_L4": 32.25,
+        "Plays_Per_G_L4": 82.25,
+        "Last_2_Games_Pts_Allowed": 3,
+        "Last_4_Games_Pts_Allowed": 11,
+        "Total_Pts_Allowed_W1_11": 31
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.1013,
+        "Def_Int_Rate_L4": 0.0138,
+        "Def_Fumb_Rate_L4": 0.003,
+        "Def_Pressure_Rate%": 24.84,
+        "Def_Pressure_Rate_L4%": 25.32,
+        "Def_Pass_EPA": 0.1014,
+        "Def_3rd_Stop%": 59.4,
+        "Def_Takeaway_Drive%": 38.5,
+        "Def_Punt_Drive%": 23.1,
+        "Def_RZ_TD_Allowed%": 45.8,
+        "Def_RZ_Stop%": 54.2,
+        "Def_DQI": 69.3,
+        "DQI_Z_Scores": {
+          "z_press": 0.789,
+          "z_epa": -0.709,
+          "z_stop3": -1.165,
+          "z_to": -0.916,
+          "z_rz": -1.451,
+          "composite_z": -0.568
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "Jared Goff",
+        "backup_flag": "No",
+        "is_backup": false,
+        "ngs_ttt_sec": 2.85,
+        "ngs_agg_pct": 14.9,
+        "qb_fumble_rate_pct": 1.8,
+        "qb_fumbles_total": 7
+      },
+      "environmental_context": {
+        "gametime_weather": "Dome (Indoors)",
+        "def_injuries": "Healthy"
+      },
+      "matchup_context": {
+        "dst_assigned": "ATL",
+        "location": "away",
+        "opp_implied_pts": 30.0,
+        "def_spread": -5.5
+      }
+    },
+    "GB": {
+      "team": "GB",
+      "team_name": "Packers",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.0845,
+        "Off_Int_Rate_L4": 0.0286,
+        "Off_Fumb_Rate_L4": 0.0194,
+        "Off_Hit_Rate_L4": 0.1338,
+        "Off_S_per_P": 0.3871,
+        "Off_Pass_EPA_L4": 0.0917,
+        "Off_Rush_EPA_L4": -0.1213,
+        "Dbs_Per_G_L4": 35.5,
+        "Passes_Per_G_L4": 35.0,
+        "Plays_Per_G_L4": 77.5,
+        "Last_2_Games_Pts_Allowed": 22,
+        "Last_4_Games_Pts_Allowed": 28,
+        "Total_Pts_Allowed_W1_11": 50
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.0909,
+        "Def_Int_Rate_L4": 0.0397,
+        "Def_Fumb_Rate_L4": 0.0057,
+        "Def_Pressure_Rate%": 21.3,
+        "Def_Pressure_Rate_L4%": 24.68,
+        "Def_Pass_EPA": -0.0341,
+        "Def_3rd_Stop%": 62.5,
+        "Def_Takeaway_Drive%": 77.8,
+        "Def_Punt_Drive%": 33.3,
+        "Def_RZ_TD_Allowed%": 40.0,
+        "Def_RZ_Stop%": 60.0,
+        "Def_DQI": 76.7,
+        "DQI_Z_Scores": {
+          "z_press": -0.142,
+          "z_epa": 0.803,
+          "z_stop3": -0.497,
+          "z_to": 1.612,
+          "z_rz": -0.903,
+          "composite_z": 0.172
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "Jordan Love",
+        "backup_flag": "No",
+        "is_backup": false,
+        "ngs_ttt_sec": 2.6,
+        "ngs_agg_pct": 16.6,
+        "qb_fumble_rate_pct": 1.2,
+        "qb_fumbles_total": 5
+      },
+      "environmental_context": {
+        "gametime_weather": "Dome (Indoors)",
+        "def_injuries": "Javon Hargrave (DL - IR)"
+      },
+      "matchup_context": {
+        "dst_assigned": "NO",
+        "location": "away",
+        "opp_implied_pts": 25.0,
+        "def_spread": -6.5
+      }
+    },
+    "HOU": {
+      "team": "HOU",
+      "team_name": "Texans",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.0671,
+        "Off_Int_Rate_L4": 0.0195,
+        "Off_Fumb_Rate_L4": 0.0,
+        "Off_Hit_Rate_L4": 0.1402,
+        "Off_S_per_P": 0.3235,
+        "Off_Pass_EPA_L4": 0.1942,
+        "Off_Rush_EPA_L4": -0.061,
+        "Dbs_Per_G_L4": 41.0,
+        "Passes_Per_G_L4": 38.5,
+        "Plays_Per_G_L4": 88.0,
+        "Last_2_Games_Pts_Allowed": 10,
+        "Last_4_Games_Pts_Allowed": 14,
+        "Total_Pts_Allowed_W1_11": 39
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.0966,
+        "Def_Int_Rate_L4": 0.0213,
+        "Def_Fumb_Rate_L4": 0.0031,
+        "Def_Pressure_Rate%": 24.82,
+        "Def_Pressure_Rate_L4%": 26.9,
+        "Def_Pass_EPA": 0.0075,
+        "Def_3rd_Stop%": 68.1,
+        "Def_Takeaway_Drive%": 37.0,
+        "Def_Punt_Drive%": 18.5,
+        "Def_RZ_TD_Allowed%": 33.3,
+        "Def_RZ_Stop%": 66.7,
+        "Def_DQI": 77.3,
+        "DQI_Z_Scores": {
+          "z_press": 0.783,
+          "z_epa": 0.339,
+          "z_stop3": 0.711,
+          "z_to": -1.012,
+          "z_rz": -0.27,
+          "composite_z": 0.23
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "C.J. Stroud",
+        "backup_flag": "No",
+        "is_backup": false,
+        "ngs_ttt_sec": 2.9,
+        "ngs_agg_pct": 20.3,
+        "qb_fumble_rate_pct": 1.0,
+        "qb_fumbles_total": 4
+      },
+      "environmental_context": {
+        "gametime_weather": "Severe Gusts (40 mph), Rain (0.17\")",
+        "def_injuries": "Healthy"
+      },
+      "matchup_context": {
+        "dst_assigned": "PIT",
+        "location": "away",
+        "opp_implied_pts": 21.0,
+        "def_spread": -2.5
+      }
+    },
+    "IND": {
+      "team": "IND",
+      "team_name": "Colts",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.041,
+        "Off_Int_Rate_L4": 0.0435,
+        "Off_Fumb_Rate_L4": 0.0033,
+        "Off_Hit_Rate_L4": 0.1393,
+        "Off_S_per_P": 0.2273,
+        "Off_Pass_EPA_L4": -0.2294,
+        "Off_Rush_EPA_L4": -0.0551,
+        "Dbs_Per_G_L4": 30.5,
+        "Passes_Per_G_L4": 28.75,
+        "Plays_Per_G_L4": 76.25,
+        "Last_2_Games_Pts_Allowed": 19,
+        "Last_4_Games_Pts_Allowed": 32,
+        "Total_Pts_Allowed_W1_11": 94
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.0821,
+        "Def_Int_Rate_L4": 0.0156,
+        "Def_Fumb_Rate_L4": 0.0088,
+        "Def_Pressure_Rate%": 21.37,
+        "Def_Pressure_Rate_L4%": 25.37,
+        "Def_Pass_EPA": 0.0748,
+        "Def_3rd_Stop%": 70.6,
+        "Def_Takeaway_Drive%": 33.3,
+        "Def_Punt_Drive%": 22.2,
+        "Def_RZ_TD_Allowed%": 44.4,
+        "Def_RZ_Stop%": 55.6,
+        "Def_DQI": 72.3,
+        "DQI_Z_Scores": {
+          "z_press": -0.122,
+          "z_epa": -0.412,
+          "z_stop3": 1.25,
+          "z_to": -1.25,
+          "z_rz": -1.318,
+          "composite_z": -0.269
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "Anthony Richardson",
+        "backup_flag": "No",
+        "is_backup": false,
+        "ngs_ttt_sec": "-",
+        "ngs_agg_pct": "-",
+        "qb_fumble_rate_pct": 3.3,
+        "qb_fumbles_total": 1
+      },
+      "environmental_context": {
+        "gametime_weather": "BYE (N/A)",
+        "def_injuries": "Healthy"
+      },
+      "matchup_context": {
+        "dst_assigned": "BYE",
+        "location": "None",
+        "opp_implied_pts": null,
+        "def_spread": null
+      }
+    },
+    "JAX": {
+      "team": "JAX",
+      "team_name": "Jaguars",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.034,
+        "Off_Int_Rate_L4": 0.0208,
+        "Off_Fumb_Rate_L4": 0.003,
+        "Off_Hit_Rate_L4": 0.1088,
+        "Off_S_per_P": 0.2381,
+        "Off_Pass_EPA_L4": 0.1703,
+        "Off_Rush_EPA_L4": -0.0044,
+        "Dbs_Per_G_L4": 36.75,
+        "Passes_Per_G_L4": 36.0,
+        "Plays_Per_G_L4": 84.0,
+        "Last_2_Games_Pts_Allowed": 6,
+        "Last_4_Games_Pts_Allowed": 9,
+        "Total_Pts_Allowed_W1_11": 30
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.0397,
+        "Def_Int_Rate_L4": 0.0216,
+        "Def_Fumb_Rate_L4": 0.0062,
+        "Def_Pressure_Rate%": 19.0,
+        "Def_Pressure_Rate_L4%": 15.23,
+        "Def_Pass_EPA": -0.0607,
+        "Def_3rd_Stop%": 70.7,
+        "Def_Takeaway_Drive%": 68.0,
+        "Def_Punt_Drive%": 24.0,
+        "Def_RZ_TD_Allowed%": 14.3,
+        "Def_RZ_Stop%": 85.7,
+        "Def_DQI": 82.2,
+        "DQI_Z_Scores": {
+          "z_press": -0.744,
+          "z_epa": 1.1,
+          "z_stop3": 1.272,
+          "z_to": 0.982,
+          "z_rz": 1.525,
+          "composite_z": 0.719
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "Trevor Lawrence",
+        "backup_flag": "No",
+        "is_backup": false,
+        "ngs_ttt_sec": 2.88,
+        "ngs_agg_pct": 17.8,
+        "qb_fumble_rate_pct": 1.4,
+        "qb_fumbles_total": 5
+      },
+      "environmental_context": {
+        "gametime_weather": "Windy (18 mph, g34), Heavy Rain (0.52\")",
+        "def_injuries": "Healthy"
+      },
+      "matchup_context": {
+        "dst_assigned": "CHI",
+        "location": "away",
+        "opp_implied_pts": 21.0,
+        "def_spread": 3.5
+      }
+    },
+    "KC": {
+      "team": "KC",
+      "team_name": "Chiefs",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.0347,
+        "Off_Int_Rate_L4": 0.0,
+        "Off_Fumb_Rate_L4": 0.0063,
+        "Off_Hit_Rate_L4": 0.1806,
+        "Off_S_per_P": 0.1613,
+        "Off_Pass_EPA_L4": 0.2693,
+        "Off_Rush_EPA_L4": 0.0265,
+        "Dbs_Per_G_L4": 36.0,
+        "Passes_Per_G_L4": 34.75,
+        "Plays_Per_G_L4": 79.5,
+        "Last_2_Games_Pts_Allowed": 5,
+        "Last_4_Games_Pts_Allowed": 10,
+        "Total_Pts_Allowed_W1_11": 31
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.0878,
+        "Def_Int_Rate_L4": 0.0214,
+        "Def_Fumb_Rate_L4": 0.006,
+        "Def_Pressure_Rate%": 17.59,
+        "Def_Pressure_Rate_L4%": 21.62,
+        "Def_Pass_EPA": -0.0896,
+        "Def_3rd_Stop%": 66.3,
+        "Def_Takeaway_Drive%": 57.7,
+        "Def_Punt_Drive%": 38.5,
+        "Def_RZ_TD_Allowed%": 26.3,
+        "Def_RZ_Stop%": 73.7,
+        "Def_DQI": 77.5,
+        "DQI_Z_Scores": {
+          "z_press": -1.115,
+          "z_epa": 1.422,
+          "z_stop3": 0.323,
+          "z_to": 0.319,
+          "z_rz": 0.391,
+          "composite_z": 0.248
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "Patrick Mahomes",
+        "backup_flag": "No",
+        "is_backup": false,
+        "ngs_ttt_sec": 2.73,
+        "ngs_agg_pct": 10.1,
+        "qb_fumble_rate_pct": 1.3,
+        "qb_fumbles_total": 5
+      },
+      "environmental_context": {
+        "gametime_weather": "Dome (Indoors)",
+        "def_injuries": "Healthy"
+      },
+      "matchup_context": {
+        "dst_assigned": "LA",
+        "location": "away",
+        "opp_implied_pts": 22.5,
+        "def_spread": -2.5
+      }
+    },
+    "LA": {
+      "team": "LA",
+      "team_name": "Rams",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.041,
+        "Off_Int_Rate_L4": 0.0331,
+        "Off_Fumb_Rate_L4": 0.0028,
+        "Off_Hit_Rate_L4": 0.123,
+        "Off_S_per_P": 0.25,
+        "Off_Pass_EPA_L4": 0.0723,
+        "Off_Rush_EPA_L4": 0.0678,
+        "Dbs_Per_G_L4": 30.5,
+        "Passes_Per_G_L4": 30.25,
+        "Plays_Per_G_L4": 88.25,
+        "Last_2_Games_Pts_Allowed": 5,
+        "Last_4_Games_Pts_Allowed": 10,
+        "Total_Pts_Allowed_W1_11": 41
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.0909,
+        "Def_Int_Rate_L4": 0.0484,
+        "Def_Fumb_Rate_L4": 0.0076,
+        "Def_Pressure_Rate%": 17.36,
+        "Def_Pressure_Rate_L4%": 21.97,
+        "Def_Pass_EPA": -0.0948,
+        "Def_3rd_Stop%": 74.1,
+        "Def_Takeaway_Drive%": 56.0,
+        "Def_Punt_Drive%": 28.0,
+        "Def_RZ_TD_Allowed%": 23.5,
+        "Def_RZ_Stop%": 76.5,
+        "Def_DQI": 81.1,
+        "DQI_Z_Scores": {
+          "z_press": -1.176,
+          "z_epa": 1.48,
+          "z_stop3": 2.005,
+          "z_to": 0.21,
+          "z_rz": 0.656,
+          "composite_z": 0.607
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "Matthew Stafford",
+        "backup_flag": "No",
+        "is_backup": false,
+        "ngs_ttt_sec": 2.7,
+        "ngs_agg_pct": 12.9,
+        "qb_fumble_rate_pct": 0.5,
+        "qb_fumbles_total": 2
+      },
+      "environmental_context": {
+        "gametime_weather": "Dome (Indoors)",
+        "def_injuries": "Healthy"
+      },
+      "matchup_context": {
+        "dst_assigned": "KC",
+        "location": "home",
+        "opp_implied_pts": 20.0,
+        "def_spread": 2.5
+      }
+    },
+    "LAC": {
+      "team": "LAC",
+      "team_name": "Chargers",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.1314,
+        "Off_Int_Rate_L4": 0.0165,
+        "Off_Fumb_Rate_L4": 0.0091,
+        "Off_Hit_Rate_L4": 0.1679,
+        "Off_S_per_P": 0.439,
+        "Off_Pass_EPA_L4": -0.0904,
+        "Off_Rush_EPA_L4": -0.0334,
+        "Dbs_Per_G_L4": 34.25,
+        "Passes_Per_G_L4": 30.25,
+        "Plays_Per_G_L4": 82.5,
+        "Last_2_Games_Pts_Allowed": 14,
+        "Last_4_Games_Pts_Allowed": 26,
+        "Total_Pts_Allowed_W1_11": 78
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.0435,
+        "Def_Int_Rate_L4": 0.0224,
+        "Def_Fumb_Rate_L4": 0.0031,
+        "Def_Pressure_Rate%": 20.68,
+        "Def_Pressure_Rate_L4%": 18.12,
+        "Def_Pass_EPA": 0.0951,
+        "Def_3rd_Stop%": 63.6,
+        "Def_Takeaway_Drive%": 51.9,
+        "Def_Punt_Drive%": 40.7,
+        "Def_RZ_TD_Allowed%": 21.7,
+        "Def_RZ_Stop%": 78.3,
+        "Def_DQI": 73.3,
+        "DQI_Z_Scores": {
+          "z_press": -0.304,
+          "z_epa": -0.638,
+          "z_stop3": -0.259,
+          "z_to": -0.054,
+          "z_rz": 0.826,
+          "composite_z": -0.172
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "DJ Uiagalelei",
+        "backup_flag": "Yes (Herbert concussion Q)",
+        "is_backup": true,
+        "ngs_ttt_sec": "-",
+        "ngs_agg_pct": "-",
+        "qb_fumble_rate_pct": 9.3,
+        "qb_fumbles_total": 4
+      },
+      "environmental_context": {
+        "gametime_weather": "Clear / Mild (84\u00b0F, 12mph)",
+        "def_injuries": "Derwin James (DB - IR)"
+      },
+      "matchup_context": {
+        "dst_assigned": "TB",
+        "location": "away",
+        "opp_implied_pts": 16.75,
+        "def_spread": 7.0
+      }
+    },
+    "LV": {
+      "team": "LV",
+      "team_name": "Raiders",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.1214,
+        "Off_Int_Rate_L4": 0.0308,
+        "Off_Fumb_Rate_L4": 0.0066,
+        "Off_Hit_Rate_L4": 0.25,
+        "Off_S_per_P": 0.3269,
+        "Off_Pass_EPA_L4": -0.1135,
+        "Off_Rush_EPA_L4": -0.1189,
+        "Dbs_Per_G_L4": 35.0,
+        "Passes_Per_G_L4": 32.5,
+        "Plays_Per_G_L4": 75.25,
+        "Last_2_Games_Pts_Allowed": 18,
+        "Last_4_Games_Pts_Allowed": 44,
+        "Total_Pts_Allowed_W1_11": 63
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.0606,
+        "Def_Int_Rate_L4": 0.0164,
+        "Def_Fumb_Rate_L4": 0.0091,
+        "Def_Pressure_Rate%": 20.57,
+        "Def_Pressure_Rate_L4%": 14.39,
+        "Def_Pass_EPA": 0.1606,
+        "Def_3rd_Stop%": 59.1,
+        "Def_Takeaway_Drive%": 69.2,
+        "Def_Punt_Drive%": 26.9,
+        "Def_RZ_TD_Allowed%": 31.6,
+        "Def_RZ_Stop%": 68.4,
+        "Def_DQI": 69.7,
+        "DQI_Z_Scores": {
+          "z_press": -0.332,
+          "z_epa": -1.369,
+          "z_stop3": -1.23,
+          "z_to": 1.059,
+          "z_rz": -0.109,
+          "composite_z": -0.529
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "Fernando Mendoza",
+        "backup_flag": "Yes (Rookie starter)",
+        "is_backup": true,
+        "ngs_ttt_sec": "-",
+        "ngs_agg_pct": "-",
+        "qb_fumble_rate_pct": 0.0,
+        "qb_fumbles_total": 0
+      },
+      "environmental_context": {
+        "gametime_weather": "BYE (N/A)",
+        "def_injuries": "Healthy"
+      },
+      "matchup_context": {
+        "dst_assigned": "BYE",
+        "location": "None",
+        "opp_implied_pts": null,
+        "def_spread": null
+      }
+    },
+    "MIA": {
+      "team": "MIA",
+      "team_name": "Dolphins",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.0855,
+        "Off_Int_Rate_L4": 0.0274,
+        "Off_Fumb_Rate_L4": 0.0031,
+        "Off_Hit_Rate_L4": 0.1908,
+        "Off_S_per_P": 0.3095,
+        "Off_Pass_EPA_L4": -0.2662,
+        "Off_Rush_EPA_L4": -0.1303,
+        "Dbs_Per_G_L4": 38.0,
+        "Passes_Per_G_L4": 36.5,
+        "Plays_Per_G_L4": 80.5,
+        "Last_2_Games_Pts_Allowed": 16,
+        "Last_4_Games_Pts_Allowed": 33,
+        "Total_Pts_Allowed_W1_11": 75
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.0703,
+        "Def_Int_Rate_L4": 0.04,
+        "Def_Fumb_Rate_L4": 0.0031,
+        "Def_Pressure_Rate%": 20.29,
+        "Def_Pressure_Rate_L4%": 24.22,
+        "Def_Pass_EPA": 0.1368,
+        "Def_3rd_Stop%": 59.3,
+        "Def_Takeaway_Drive%": 46.2,
+        "Def_Punt_Drive%": 19.2,
+        "Def_RZ_TD_Allowed%": 30.0,
+        "Def_RZ_Stop%": 70.0,
+        "Def_DQI": 68.3,
+        "DQI_Z_Scores": {
+          "z_press": -0.406,
+          "z_epa": -1.103,
+          "z_stop3": -1.187,
+          "z_to": -0.421,
+          "z_rz": 0.042,
+          "composite_z": -0.672
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "Kyle McCord",
+        "backup_flag": "Yes (Willis on IR)",
+        "is_backup": true,
+        "ngs_ttt_sec": 2.93,
+        "ngs_agg_pct": 23.8,
+        "qb_fumble_rate_pct": 0.9,
+        "qb_fumbles_total": 1
+      },
+      "environmental_context": {
+        "gametime_weather": "Freezing (30\u00b0F)",
+        "def_injuries": "Healthy"
+      },
+      "matchup_context": {
+        "dst_assigned": "DEN",
+        "location": "away",
+        "opp_implied_pts": 10.0,
+        "def_spread": 16.5
+      }
+    },
+    "MIN": {
+      "team": "MIN",
+      "team_name": "Vikings",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.049,
+        "Off_Int_Rate_L4": 0.0355,
+        "Off_Fumb_Rate_L4": 0.0065,
+        "Off_Hit_Rate_L4": 0.1818,
+        "Off_S_per_P": 0.2121,
+        "Off_Pass_EPA_L4": -0.1648,
+        "Off_Rush_EPA_L4": -0.0301,
+        "Dbs_Per_G_L4": 35.75,
+        "Passes_Per_G_L4": 35.25,
+        "Plays_Per_G_L4": 76.75,
+        "Last_2_Games_Pts_Allowed": 14,
+        "Last_4_Games_Pts_Allowed": 30,
+        "Total_Pts_Allowed_W1_11": 65
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.126,
+        "Def_Int_Rate_L4": 0.0403,
+        "Def_Fumb_Rate_L4": 0.0125,
+        "Def_Pressure_Rate%": 35.36,
+        "Def_Pressure_Rate_L4%": 36.22,
+        "Def_Pass_EPA": -0.0994,
+        "Def_3rd_Stop%": 70.3,
+        "Def_Takeaway_Drive%": 77.8,
+        "Def_Punt_Drive%": 29.6,
+        "Def_RZ_TD_Allowed%": 17.6,
+        "Def_RZ_Stop%": 82.4,
+        "Def_DQI": 94.3,
+        "DQI_Z_Scores": {
+          "z_press": 3.547,
+          "z_epa": 1.531,
+          "z_stop3": 1.185,
+          "z_to": 1.612,
+          "z_rz": 1.213,
+          "composite_z": 1.931
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "Kirk Cousins",
+        "backup_flag": "No",
+        "is_backup": false,
+        "ngs_ttt_sec": 2.84,
+        "ngs_agg_pct": 19.9,
+        "qb_fumble_rate_pct": 0.9,
+        "qb_fumbles_total": 4
+      },
+      "environmental_context": {
+        "gametime_weather": "Dome (Indoors)",
+        "def_injuries": "Healthy"
+      },
+      "matchup_context": {
+        "dst_assigned": "CAR",
+        "location": "home",
+        "opp_implied_pts": 25.0,
+        "def_spread": -6.5
+      }
+    },
+    "NE": {
+      "team": "NE",
+      "team_name": "Patriots",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.1045,
+        "Off_Int_Rate_L4": 0.0397,
+        "Off_Fumb_Rate_L4": 0.0064,
+        "Off_Hit_Rate_L4": 0.1493,
+        "Off_S_per_P": 0.4118,
+        "Off_Pass_EPA_L4": -0.0385,
+        "Off_Rush_EPA_L4": 0.067,
+        "Dbs_Per_G_L4": 33.5,
+        "Passes_Per_G_L4": 31.5,
+        "Plays_Per_G_L4": 77.75,
+        "Last_2_Games_Pts_Allowed": 12,
+        "Last_4_Games_Pts_Allowed": 24,
+        "Total_Pts_Allowed_W1_11": 61
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.0839,
+        "Def_Int_Rate_L4": 0.0288,
+        "Def_Fumb_Rate_L4": 0.0058,
+        "Def_Pressure_Rate%": 22.78,
+        "Def_Pressure_Rate_L4%": 21.68,
+        "Def_Pass_EPA": 0.0754,
+        "Def_3rd_Stop%": 67.5,
+        "Def_Takeaway_Drive%": 50.0,
+        "Def_Punt_Drive%": 46.2,
+        "Def_RZ_TD_Allowed%": 21.1,
+        "Def_RZ_Stop%": 78.9,
+        "Def_DQI": 76.8,
+        "DQI_Z_Scores": {
+          "z_press": 0.248,
+          "z_epa": -0.419,
+          "z_stop3": 0.582,
+          "z_to": -0.176,
+          "z_rz": 0.883,
+          "composite_z": 0.18
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "Tommy DeVito",
+        "backup_flag": "Yes (Maye on IR)",
+        "is_backup": true,
+        "ngs_ttt_sec": "-",
+        "ngs_agg_pct": "-",
+        "qb_fumble_rate_pct": 1.6,
+        "qb_fumbles_total": 1
+      },
+      "environmental_context": {
+        "gametime_weather": "Clear / Mild (39\u00b0F, 6mph)",
+        "def_injuries": "Harold Landry III (LB - IR)"
+      },
+      "matchup_context": {
+        "dst_assigned": "BUF",
+        "location": "home",
+        "opp_implied_pts": 16.5,
+        "def_spread": 9.5
+      }
+    },
+    "NO": {
+      "team": "NO",
+      "team_name": "Saints",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.087,
+        "Off_Int_Rate_L4": 0.0179,
+        "Off_Fumb_Rate_L4": 0.0117,
+        "Off_Hit_Rate_L4": 0.1576,
+        "Off_S_per_P": 0.3556,
+        "Off_Pass_EPA_L4": -0.0662,
+        "Off_Rush_EPA_L4": -0.1389,
+        "Dbs_Per_G_L4": 46.0,
+        "Passes_Per_G_L4": 42.0,
+        "Plays_Per_G_L4": 85.75,
+        "Last_2_Games_Pts_Allowed": 19,
+        "Last_4_Games_Pts_Allowed": 31,
+        "Total_Pts_Allowed_W1_11": 65
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.0923,
+        "Def_Int_Rate_L4": 0.0087,
+        "Def_Fumb_Rate_L4": 0.003,
+        "Def_Pressure_Rate%": 22.76,
+        "Def_Pressure_Rate_L4%": 28.46,
+        "Def_Pass_EPA": 0.0632,
+        "Def_3rd_Stop%": 59.3,
+        "Def_Takeaway_Drive%": 36.7,
+        "Def_Punt_Drive%": 33.3,
+        "Def_RZ_TD_Allowed%": 29.2,
+        "Def_RZ_Stop%": 70.8,
+        "Def_DQI": 71.2,
+        "DQI_Z_Scores": {
+          "z_press": 0.242,
+          "z_epa": -0.282,
+          "z_stop3": -1.187,
+          "z_to": -1.032,
+          "z_rz": 0.117,
+          "composite_z": -0.384
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "Spencer Rattler",
+        "backup_flag": "Yes (Shough shoulder)",
+        "is_backup": true,
+        "ngs_ttt_sec": "-",
+        "ngs_agg_pct": "-",
+        "qb_fumble_rate_pct": 0.0,
+        "qb_fumbles_total": 0
+      },
+      "environmental_context": {
+        "gametime_weather": "Dome (Indoors)",
+        "def_injuries": "Healthy"
+      },
+      "matchup_context": {
+        "dst_assigned": "GB",
+        "location": "home",
+        "opp_implied_pts": 18.5,
+        "def_spread": 6.5
+      }
+    },
+    "NYG": {
+      "team": "NYG",
+      "team_name": "Giants",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.0822,
+        "Off_Int_Rate_L4": 0.0147,
+        "Off_Fumb_Rate_L4": 0.0091,
+        "Off_Hit_Rate_L4": 0.1712,
+        "Off_S_per_P": 0.3243,
+        "Off_Pass_EPA_L4": 0.0532,
+        "Off_Rush_EPA_L4": -0.0449,
+        "Dbs_Per_G_L4": 36.5,
+        "Passes_Per_G_L4": 34.0,
+        "Plays_Per_G_L4": 82.75,
+        "Last_2_Games_Pts_Allowed": 7,
+        "Last_4_Games_Pts_Allowed": 17,
+        "Total_Pts_Allowed_W1_11": 59
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.0675,
+        "Def_Int_Rate_L4": 0.0333,
+        "Def_Fumb_Rate_L4": 0.0029,
+        "Def_Pressure_Rate%": 17.69,
+        "Def_Pressure_Rate_L4%": 23.31,
+        "Def_Pass_EPA": 0.0128,
+        "Def_3rd_Stop%": 66.0,
+        "Def_Takeaway_Drive%": 51.7,
+        "Def_Punt_Drive%": 37.9,
+        "Def_RZ_TD_Allowed%": 44.4,
+        "Def_RZ_Stop%": 55.6,
+        "Def_DQI": 71.4,
+        "DQI_Z_Scores": {
+          "z_press": -1.088,
+          "z_epa": 0.28,
+          "z_stop3": 0.258,
+          "z_to": -0.067,
+          "z_rz": -1.318,
+          "composite_z": -0.358
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "J.J. McCarthy",
+        "backup_flag": "Yes (Dart out for season)",
+        "is_backup": true,
+        "ngs_ttt_sec": 2.8,
+        "ngs_agg_pct": 16.5,
+        "qb_fumble_rate_pct": 0.6,
+        "qb_fumbles_total": 1
+      },
+      "environmental_context": {
+        "gametime_weather": "Clear / Mild (54\u00b0F, 7mph)",
+        "def_injuries": "Tremaine Edmunds (LB - IR)"
+      },
+      "matchup_context": {
+        "dst_assigned": "SF",
+        "location": "home",
+        "opp_implied_pts": 19.5,
+        "def_spread": 6.5
+      }
+    },
+    "NYJ": {
+      "team": "NYJ",
+      "team_name": "Jets",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.0902,
+        "Off_Int_Rate_L4": 0.0078,
+        "Off_Fumb_Rate_L4": 0.0094,
+        "Off_Hit_Rate_L4": 0.188,
+        "Off_S_per_P": 0.3243,
+        "Off_Pass_EPA_L4": -0.0336,
+        "Off_Rush_EPA_L4": -0.0396,
+        "Dbs_Per_G_L4": 33.25,
+        "Passes_Per_G_L4": 32.0,
+        "Plays_Per_G_L4": 79.75,
+        "Last_2_Games_Pts_Allowed": 4,
+        "Last_4_Games_Pts_Allowed": 22,
+        "Total_Pts_Allowed_W1_11": 60
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.1029,
+        "Def_Int_Rate_L4": 0.0234,
+        "Def_Fumb_Rate_L4": 0.0062,
+        "Def_Pressure_Rate%": 23.24,
+        "Def_Pressure_Rate_L4%": 26.47,
+        "Def_Pass_EPA": 0.0931,
+        "Def_3rd_Stop%": 65.1,
+        "Def_Takeaway_Drive%": 50.0,
+        "Def_Punt_Drive%": 50.0,
+        "Def_RZ_TD_Allowed%": 22.7,
+        "Def_RZ_Stop%": 77.3,
+        "Def_DQI": 75.3,
+        "DQI_Z_Scores": {
+          "z_press": 0.369,
+          "z_epa": -0.616,
+          "z_stop3": 0.064,
+          "z_to": -0.176,
+          "z_rz": 0.731,
+          "composite_z": 0.034
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "Geno Smith",
+        "backup_flag": "No",
+        "is_backup": false,
+        "ngs_ttt_sec": 2.94,
+        "ngs_agg_pct": 12.5,
+        "qb_fumble_rate_pct": 1.1,
+        "qb_fumbles_total": 4
+      },
+      "environmental_context": {
+        "gametime_weather": "BYE (N/A)",
+        "def_injuries": "Healthy"
+      },
+      "matchup_context": {
+        "dst_assigned": "BYE",
+        "location": "None",
+        "opp_implied_pts": null,
+        "def_spread": null
+      }
+    },
+    "PHI": {
+      "team": "PHI",
+      "team_name": "Eagles",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.1307,
+        "Off_Int_Rate_L4": 0.0142,
+        "Off_Fumb_Rate_L4": 0.0092,
+        "Off_Hit_Rate_L4": 0.1569,
+        "Off_S_per_P": 0.4545,
+        "Off_Pass_EPA_L4": -0.0963,
+        "Off_Rush_EPA_L4": -0.0823,
+        "Dbs_Per_G_L4": 38.25,
+        "Passes_Per_G_L4": 35.25,
+        "Plays_Per_G_L4": 81.5,
+        "Last_2_Games_Pts_Allowed": 10,
+        "Last_4_Games_Pts_Allowed": 31,
+        "Total_Pts_Allowed_W1_11": 58
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.1039,
+        "Def_Int_Rate_L4": 0.0069,
+        "Def_Fumb_Rate_L4": 0.0028,
+        "Def_Pressure_Rate%": 17.58,
+        "Def_Pressure_Rate_L4%": 28.57,
+        "Def_Pass_EPA": 0.1125,
+        "Def_3rd_Stop%": 64.3,
+        "Def_Takeaway_Drive%": 19.2,
+        "Def_Punt_Drive%": 38.5,
+        "Def_RZ_TD_Allowed%": 33.3,
+        "Def_RZ_Stop%": 66.7,
+        "Def_DQI": 66.3,
+        "DQI_Z_Scores": {
+          "z_press": -1.118,
+          "z_epa": -0.832,
+          "z_stop3": -0.108,
+          "z_to": -2.157,
+          "z_rz": -0.27,
+          "composite_z": -0.873
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "Joe Milton III",
+        "backup_flag": "Yes (Hurts on IR)",
+        "is_backup": true,
+        "ngs_ttt_sec": "-",
+        "ngs_agg_pct": "-",
+        "qb_fumble_rate_pct": 0.0,
+        "qb_fumbles_total": 0
+      },
+      "environmental_context": {
+        "gametime_weather": "Dome (Indoors)",
+        "def_injuries": "Healthy"
+      },
+      "matchup_context": {
+        "dst_assigned": "ARI",
+        "location": "away",
+        "opp_implied_pts": 21.5,
+        "def_spread": -4.5
+      }
+    },
+    "PIT": {
+      "team": "PIT",
+      "team_name": "Steelers",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.0769,
+        "Off_Int_Rate_L4": 0.0079,
+        "Off_Fumb_Rate_L4": 0.0033,
+        "Off_Hit_Rate_L4": 0.1308,
+        "Off_S_per_P": 0.3704,
+        "Off_Pass_EPA_L4": -0.0358,
+        "Off_Rush_EPA_L4": -0.0101,
+        "Dbs_Per_G_L4": 32.5,
+        "Passes_Per_G_L4": 31.5,
+        "Plays_Per_G_L4": 75.25,
+        "Last_2_Games_Pts_Allowed": 9,
+        "Last_4_Games_Pts_Allowed": 14,
+        "Total_Pts_Allowed_W1_11": 56
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.0926,
+        "Def_Int_Rate_L4": 0.0126,
+        "Def_Fumb_Rate_L4": 0.0121,
+        "Def_Pressure_Rate%": 21.63,
+        "Def_Pressure_Rate_L4%": 22.22,
+        "Def_Pass_EPA": -0.0279,
+        "Def_3rd_Stop%": 69.3,
+        "Def_Takeaway_Drive%": 59.3,
+        "Def_Punt_Drive%": 44.4,
+        "Def_RZ_TD_Allowed%": 18.8,
+        "Def_RZ_Stop%": 81.2,
+        "Def_DQI": 80.9,
+        "DQI_Z_Scores": {
+          "z_press": -0.055,
+          "z_epa": 0.734,
+          "z_stop3": 0.97,
+          "z_to": 0.422,
+          "z_rz": 1.1,
+          "composite_z": 0.592
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "Mason Rudolph",
+        "backup_flag": "Yes (Rodgers released)",
+        "is_backup": true,
+        "ngs_ttt_sec": 2.78,
+        "ngs_agg_pct": 12.5,
+        "qb_fumble_rate_pct": 0.0,
+        "qb_fumbles_total": 0
+      },
+      "environmental_context": {
+        "gametime_weather": "Severe Gusts (40 mph), Rain (0.17\")",
+        "def_injuries": "Healthy"
+      },
+      "matchup_context": {
+        "dst_assigned": "HOU",
+        "location": "home",
+        "opp_implied_pts": 18.5,
+        "def_spread": 2.5
+      }
+    },
+    "SEA": {
+      "team": "SEA",
+      "team_name": "Seahawks",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.1163,
+        "Off_Int_Rate_L4": 0.0246,
+        "Off_Fumb_Rate_L4": 0.0063,
+        "Off_Hit_Rate_L4": 0.1628,
+        "Off_S_per_P": 0.4167,
+        "Off_Pass_EPA_L4": 0.0439,
+        "Off_Rush_EPA_L4": -0.0436,
+        "Dbs_Per_G_L4": 32.25,
+        "Passes_Per_G_L4": 30.5,
+        "Plays_Per_G_L4": 79.5,
+        "Last_2_Games_Pts_Allowed": 16,
+        "Last_4_Games_Pts_Allowed": 20,
+        "Total_Pts_Allowed_W1_11": 64
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.0759,
+        "Def_Int_Rate_L4": 0.0072,
+        "Def_Fumb_Rate_L4": 0.0033,
+        "Def_Pressure_Rate%": 25.82,
+        "Def_Pressure_Rate_L4%": 23.45,
+        "Def_Pass_EPA": -0.0688,
+        "Def_3rd_Stop%": 68.9,
+        "Def_Takeaway_Drive%": 44.4,
+        "Def_Punt_Drive%": 48.1,
+        "Def_RZ_TD_Allowed%": 22.2,
+        "Def_RZ_Stop%": 77.8,
+        "Def_DQI": 82.7,
+        "DQI_Z_Scores": {
+          "z_press": 1.045,
+          "z_epa": 1.19,
+          "z_stop3": 0.883,
+          "z_to": -0.536,
+          "z_rz": 0.779,
+          "composite_z": 0.772
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "Sam Darnold",
+        "backup_flag": "No",
+        "is_backup": false,
+        "ngs_ttt_sec": 2.94,
+        "ngs_agg_pct": 17.6,
+        "qb_fumble_rate_pct": 0.0,
+        "qb_fumbles_total": 0
+      },
+      "environmental_context": {
+        "gametime_weather": "Clear / Mild (41\u00b0F, 2mph)",
+        "def_injuries": "Healthy"
+      },
+      "matchup_context": {
+        "dst_assigned": "DAL",
+        "location": "home",
+        "opp_implied_pts": 29.0,
+        "def_spread": -6.5
+      }
+    },
+    "SF": {
+      "team": "SF",
+      "team_name": "49ers",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.0611,
+        "Off_Int_Rate_L4": 0.0161,
+        "Off_Fumb_Rate_L4": 0.0,
+        "Off_Hit_Rate_L4": 0.1374,
+        "Off_S_per_P": 0.3077,
+        "Off_Pass_EPA_L4": 0.3845,
+        "Off_Rush_EPA_L4": 0.0863,
+        "Dbs_Per_G_L4": 32.75,
+        "Passes_Per_G_L4": 31.0,
+        "Plays_Per_G_L4": 81.0,
+        "Last_2_Games_Pts_Allowed": 3,
+        "Last_4_Games_Pts_Allowed": 10,
+        "Total_Pts_Allowed_W1_11": 27
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.0651,
+        "Def_Int_Rate_L4": 0.0424,
+        "Def_Fumb_Rate_L4": 0.0091,
+        "Def_Pressure_Rate%": 21.28,
+        "Def_Pressure_Rate_L4%": 24.85,
+        "Def_Pass_EPA": -0.0035,
+        "Def_3rd_Stop%": 61.7,
+        "Def_Takeaway_Drive%": 66.7,
+        "Def_Punt_Drive%": 25.0,
+        "Def_RZ_TD_Allowed%": 16.7,
+        "Def_RZ_Stop%": 83.3,
+        "Def_DQI": 77.7,
+        "DQI_Z_Scores": {
+          "z_press": -0.146,
+          "z_epa": 0.461,
+          "z_stop3": -0.669,
+          "z_to": 0.898,
+          "z_rz": 1.298,
+          "composite_z": 0.274
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "Mac Jones",
+        "backup_flag": "Yes (Purdy ankle Q)",
+        "is_backup": true,
+        "ngs_ttt_sec": 2.83,
+        "ngs_agg_pct": 14.5,
+        "qb_fumble_rate_pct": 0.0,
+        "qb_fumbles_total": 0
+      },
+      "environmental_context": {
+        "gametime_weather": "Clear / Mild (54\u00b0F, 7mph)",
+        "def_injuries": "Healthy"
+      },
+      "matchup_context": {
+        "dst_assigned": "NYG",
+        "location": "away",
+        "opp_implied_pts": 26.0,
+        "def_spread": -6.5
+      }
+    },
+    "TB": {
+      "team": "TB",
+      "team_name": "Buccaneers",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.1087,
+        "Off_Int_Rate_L4": 0.031,
+        "Off_Fumb_Rate_L4": 0.0029,
+        "Off_Hit_Rate_L4": 0.1377,
+        "Off_S_per_P": 0.4412,
+        "Off_Pass_EPA_L4": -0.109,
+        "Off_Rush_EPA_L4": 0.0259,
+        "Dbs_Per_G_L4": 34.5,
+        "Passes_Per_G_L4": 32.25,
+        "Plays_Per_G_L4": 85.75,
+        "Last_2_Games_Pts_Allowed": 12,
+        "Last_4_Games_Pts_Allowed": 26,
+        "Total_Pts_Allowed_W1_11": 71
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.0315,
+        "Def_Int_Rate_L4": 0.0656,
+        "Def_Fumb_Rate_L4": 0.0033,
+        "Def_Pressure_Rate%": 18.69,
+        "Def_Pressure_Rate_L4%": 17.32,
+        "Def_Pass_EPA": -0.0645,
+        "Def_3rd_Stop%": 66.9,
+        "Def_Takeaway_Drive%": 80.0,
+        "Def_Punt_Drive%": 32.0,
+        "Def_RZ_TD_Allowed%": 27.8,
+        "Def_RZ_Stop%": 72.2,
+        "Def_DQI": 79.7,
+        "DQI_Z_Scores": {
+          "z_press": -0.827,
+          "z_epa": 1.142,
+          "z_stop3": 0.452,
+          "z_to": 1.754,
+          "z_rz": 0.25,
+          "composite_z": 0.47
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "Baker Mayfield",
+        "backup_flag": "No",
+        "is_backup": false,
+        "ngs_ttt_sec": 2.83,
+        "ngs_agg_pct": 13.6,
+        "qb_fumble_rate_pct": 2.8,
+        "qb_fumbles_total": 7
+      },
+      "environmental_context": {
+        "gametime_weather": "Clear / Mild (84\u00b0F, 12mph)",
+        "def_injuries": "Healthy"
+      },
+      "matchup_context": {
+        "dst_assigned": "LAC",
+        "location": "home",
+        "opp_implied_pts": 23.75,
+        "def_spread": -7.0
+      }
+    },
+    "TEN": {
+      "team": "TEN",
+      "team_name": "Titans",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.0651,
+        "Off_Int_Rate_L4": 0.0064,
+        "Off_Fumb_Rate_L4": 0.0087,
+        "Off_Hit_Rate_L4": 0.142,
+        "Off_S_per_P": 0.3143,
+        "Off_Pass_EPA_L4": 0.0396,
+        "Off_Rush_EPA_L4": 0.0957,
+        "Dbs_Per_G_L4": 42.25,
+        "Passes_Per_G_L4": 39.0,
+        "Plays_Per_G_L4": 86.0,
+        "Last_2_Games_Pts_Allowed": 9,
+        "Last_4_Games_Pts_Allowed": 17,
+        "Total_Pts_Allowed_W1_11": 51
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.0311,
+        "Def_Int_Rate_L4": 0.0261,
+        "Def_Fumb_Rate_L4": 0.0029,
+        "Def_Pressure_Rate%": 16.99,
+        "Def_Pressure_Rate_L4%": 11.8,
+        "Def_Pass_EPA": 0.2306,
+        "Def_3rd_Stop%": 59.9,
+        "Def_Takeaway_Drive%": 44.4,
+        "Def_Punt_Drive%": 29.6,
+        "Def_RZ_TD_Allowed%": 23.8,
+        "Def_RZ_Stop%": 76.2,
+        "Def_DQI": 64.5,
+        "DQI_Z_Scores": {
+          "z_press": -1.272,
+          "z_epa": -2.15,
+          "z_stop3": -1.057,
+          "z_to": -0.536,
+          "z_rz": 0.628,
+          "composite_z": -1.053
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "Cam Ward",
+        "backup_flag": "Yes (Rookie starter)",
+        "is_backup": true,
+        "ngs_ttt_sec": 2.83,
+        "ngs_agg_pct": 9.9,
+        "qb_fumble_rate_pct": 1.1,
+        "qb_fumbles_total": 4
+      },
+      "environmental_context": {
+        "gametime_weather": "Windy (12 mph, g31), Heavy Rain (0.57\")",
+        "def_injuries": "Healthy"
+      },
+      "matchup_context": {
+        "dst_assigned": "WAS",
+        "location": "home",
+        "opp_implied_pts": 20.0,
+        "def_spread": 4.5
+      }
+    },
+    "WAS": {
+      "team": "WAS",
+      "team_name": "Commanders",
+      "offense_features": {
+        "Off_Sack_Rate_L4": 0.0581,
+        "Off_Int_Rate_L4": 0.0216,
+        "Off_Fumb_Rate_L4": 0.006,
+        "Off_Hit_Rate_L4": 0.1032,
+        "Off_S_per_P": 0.36,
+        "Off_Pass_EPA_L4": 0.0036,
+        "Off_Rush_EPA_L4": 0.0016,
+        "Dbs_Per_G_L4": 38.75,
+        "Passes_Per_G_L4": 34.75,
+        "Plays_Per_G_L4": 83.0,
+        "Last_2_Games_Pts_Allowed": 11,
+        "Last_4_Games_Pts_Allowed": 23,
+        "Total_Pts_Allowed_W1_11": 57
+      },
+      "defense_features": {
+        "Def_Sack_Rate_L4": 0.0385,
+        "Def_Int_Rate_L4": 0.0397,
+        "Def_Fumb_Rate_L4": 0.0123,
+        "Def_Pressure_Rate%": 19.55,
+        "Def_Pressure_Rate_L4%": 19.87,
+        "Def_Pass_EPA": 0.0513,
+        "Def_3rd_Stop%": 63.3,
+        "Def_Takeaway_Drive%": 80.0,
+        "Def_Punt_Drive%": 40.0,
+        "Def_RZ_TD_Allowed%": 38.1,
+        "Def_RZ_Stop%": 61.9,
+        "Def_DQI": 74.0,
+        "DQI_Z_Scores": {
+          "z_press": -0.6,
+          "z_epa": -0.149,
+          "z_stop3": -0.324,
+          "z_to": 1.754,
+          "z_rz": -0.723,
+          "composite_z": -0.098
+        }
+      },
+      "opponent_qb": {
+        "qb_name": "Jayden Daniels",
+        "backup_flag": "No",
+        "is_backup": false,
+        "ngs_ttt_sec": 2.8,
+        "ngs_agg_pct": 12.6,
+        "qb_fumble_rate_pct": 0.5,
+        "qb_fumbles_total": 2
+      },
+      "environmental_context": {
+        "gametime_weather": "Windy (12 mph, g31), Heavy Rain (0.57\")",
+        "def_injuries": "Daron Payne (DL - IR)"
+      },
+      "matchup_context": {
+        "dst_assigned": "TEN",
+        "location": "away",
+        "opp_implied_pts": 24.5,
+        "def_spread": -4.5
+      }
+    }
+  }
+}
