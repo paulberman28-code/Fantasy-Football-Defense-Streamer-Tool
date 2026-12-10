@@ -2,9 +2,9 @@ Defense,Team,W1,W2,W3,W4,W5,W6,W7,W8,W9,W10,W11,W12,W13,GP,Last_2_Games,Last_4_G
 Vikings (MIN),MIN,6,13,14,6,7,BYE,8,5,5,15,1,13,3,12,16,32,96,8.0,8.0,0.0,Steady,44,21,19,93.9,34.1,-0.087,71.1,@ Patriots (NE),Priority,@ Patriots (NE),Priority,@ Patriots (NE),Priority,@ Patriots (NE),Priority
 Steelers (PIT),PIT,15,5,3,4,1,7,6,17,BYE,1,4,25,5,12,30,35,93,7.8,8.8,1.0,Steady,34,18,23,80.4,20.8,-0.02,69.3,@ Jaguars (JAX),Avoid,@ Jaguars (JAX),Avoid,@ Jaguars (JAX),Avoid,@ Jaguars (JAX),Avoid
 49ers (SF),SF,5,7,2,1,15,4,0,BYE,17,3,12,11,3,12,14,29,80,6.7,7.2,0.5,Steady,27,20,9,78.1,21.8,0.006,60.8,vs Rams (LA),Avoid,vs Rams (LA),Avoid,vs Rams (LA),Avoid,vs Rams (LA),Avoid
-Seahawks (SEA),SEA,9,6,8,8,6,2,9,2,10,9,BYE,2,8,12,10,29,79,6.6,7.2,0.6,Steady,30,17,26,82.9,25.0,-0.072,67.8,vs Giants (NYG),Speculative,vs Giants (NYG),Speculative,vs Giants (NYG),Speculative,vs Giants (NYG),Speculative
+Seahawks (SEA),SEA,9,6,8,8,6,2,9,2,10,9,BYE,2,8,12,10,29,79,6.6,7.2,0.6,Steady,30,17,26,82.9,25.0,-0.072,67.8,vs Giants (NYG),Neutral,vs Giants (NYG),Neutral,vs Giants (NYG),Neutral,vs Giants (NYG),Neutral
 Bears (CHI),CHI,5,6,8,6,2,8,3,4,12,BYE,13,2,9,12,11,36,78,6.5,9.0,2.5,Surging,35,20,15,84.7,24.1,-0.07,76.0,@ Dolphins (MIA),Priority,@ Dolphins (MIA),Priority,@ Dolphins (MIA),Priority,@ Dolphins (MIA),Priority
-Buccaneers (TB),TB,8,2,4,2,3,6,18,14,6,BYE,1,3,7,12,10,17,74,6.2,4.2,-2.0,Cooling,22,24,16,79.5,18.9,-0.057,65.8,@ Ravens (BAL),Neutral,@ Ravens (BAL),Neutral,@ Ravens (BAL),Neutral,@ Ravens (BAL),Neutral
+Buccaneers (TB),TB,8,2,4,2,3,6,18,14,6,BYE,1,3,7,12,10,17,74,6.2,4.2,-2.0,Cooling,22,24,16,79.5,18.9,-0.057,65.8,@ Ravens (BAL),Avoid,@ Ravens (BAL),Avoid,@ Ravens (BAL),Avoid,@ Ravens (BAL),Avoid
 Broncos (DEN),DEN,3,6,12,0,8,8,3,2,5,BYE,12,4,7,12,11,28,70,5.8,7.0,1.2,Steady,36,14,6,76.3,28.2,0.004,62.1,@ Jets (NYJ),Speculative,@ Jets (NYJ),Speculative,@ Jets (NYJ),Speculative,@ Jets (NYJ),Speculative
 Bengals (CIN),CIN,14,11,3,4,6,BYE,8,6,1,3,3,6,3,12,9,15,68,5.7,3.8,-1.9,Cooling,33,14,13,75.9,21.2,0.033,61.5,vs Chiefs (KC),Avoid,vs Chiefs (KC),Avoid,vs Chiefs (KC),Avoid,vs Chiefs (KC),Avoid
 Chiefs (KC),KC,9,1,5,2,BYE,13,1,1,9,8,6,7,6,12,13,27,68,5.7,6.8,1.1,Steady,25,15,28,78.2,18.8,-0.094,65.8,@ Bengals (CIN),Avoid,@ Bengals (CIN),Avoid,@ Bengals (CIN),Avoid,@ Bengals (CIN),Avoid
@@ -12,14 +12,14 @@ Texans (HOU),HOU,2,5,7,3,13,1,3,BYE,10,5,12,0,4,12,4,21,65,5.4,5.2,-0.2,Steady,3
 Commanders (WAS),WAS,3,2,9,4,4,3,BYE,10,3,3,3,19,1,12,20,26,64,5.3,6.5,1.2,Steady,23,20,3,72.7,19.7,0.075,62.1,vs Texans (HOU),Avoid,vs Texans (HOU),Avoid,vs Texans (HOU),Avoid,vs Texans (HOU),Avoid
 Bills (BUF),BUF,5,4,3,3,1,1,BYE,10,12,9,6,4,6,12,10,25,64,5.3,6.2,0.9,Steady,30,15,19,80.5,26.2,-0.008,70.2,@ Packers (GB),Speculative,@ Packers (GB),Speculative,@ Packers (GB),Speculative,@ Packers (GB),Speculative
 Lions (DET),DET,8,2,6,3,6,BYE,2,4,7,9,4,7,6,12,13,26,64,5.3,6.5,1.2,Steady,41,12,9,71.0,23.6,0.075,62.0,vs Titans (TEN),Speculative,vs Titans (TEN),Speculative,vs Titans (TEN),Speculative,vs Titans (TEN),Speculative
-Packers (GB),GB,4,4,1,5,12,6,3,8,8,4,BYE,2,7,12,9,21,64,5.3,5.2,-0.1,Steady,34,24,6,77.9,21.9,-0.034,62.2,vs Bills (BUF),Priority,vs Bills (BUF),Priority,vs Bills (BUF),Priority,vs Bills (BUF),Priority
+Packers (GB),GB,4,4,1,5,12,6,3,8,8,4,BYE,2,7,12,9,21,64,5.3,5.2,-0.1,Steady,34,24,6,77.9,21.9,-0.034,62.2,vs Bills (BUF),Neutral,vs Bills (BUF),Neutral,vs Bills (BUF),Neutral,vs Bills (BUF),Neutral
 Giants (NYG),NYG,1,3,5,11,11,1,1,BYE,11,3,5,7,4,12,11,19,63,5.2,4.8,-0.4,Steady,23,16,6,69.9,18.0,0.049,64.1,@ Seahawks (SEA),Avoid,@ Seahawks (SEA),Avoid,@ Seahawks (SEA),Avoid,@ Seahawks (SEA),Avoid
 Patriots (NE),NE,5,19,2,3,4,4,3,6,3,4,BYE,8,1,12,9,16,62,5.2,4.0,-1.2,Steady,29,14,13,76.1,21.3,0.086,67.6,vs Vikings (MIN),Avoid,vs Vikings (MIN),Avoid,vs Vikings (MIN),Avoid,vs Vikings (MIN),Avoid
 Rams (LA),LA,1,10,2,4,3,1,2,7,9,14,BYE,7,2,12,9,32,62,5.2,8.0,2.8,Surging,22,17,23,78.7,15.8,-0.062,71.2,@ 49ers (SF),Avoid,@ 49ers (SF),Avoid,@ 49ers (SF),Avoid,@ 49ers (SF),Avoid
 Jaguars (JAX),JAX,10,1,13,4,1,1,BYE,16,7,2,2,3,1,12,4,8,61,5.1,2.0,-3.1,Cooling,22,17,16,80.8,18.4,-0.046,70.8,vs Steelers (PIT),Avoid,vs Steelers (PIT),Avoid,vs Steelers (PIT),Avoid,vs Steelers (PIT),Avoid
 Browns (CLE),CLE,1,4,4,7,6,7,3,2,7,2,BYE,6,10,12,16,25,59,4.9,6.2,1.3,Steady,38,15,6,81.2,26.4,-0.018,66.1,vs Falcons (ATL),Speculative,vs Falcons (ATL),Speculative,vs Falcons (ATL),Speculative,vs Falcons (ATL),Speculative
 Raiders (LV),LV,10,8,6,2,2,2,3,9,2,5,2,7,BYE,12,9,16,58,4.8,4.0,-0.8,Steady,26,18,6,69.4,20.6,0.161,59.1,vs Chargers (LAC),Neutral,vs Chargers (LAC),Neutral,vs Chargers (LAC),Neutral,vs Chargers (LAC),Neutral
-Panthers (CAR),CAR,3,21,3,1,BYE,3,0,3,2,5,6,8,3,12,11,22,58,4.8,5.5,0.7,Steady,25,20,7,68.2,16.8,0.048,58.3,vs Saints (NO),Priority,vs Saints (NO),Priority,vs Saints (NO),Priority,vs Saints (NO),Priority
+Panthers (CAR),CAR,3,21,3,1,BYE,3,0,3,2,5,6,8,3,12,11,22,58,4.8,5.5,0.7,Steady,25,20,7,68.2,16.8,0.048,58.3,vs Saints (NO),Speculative,vs Saints (NO),Speculative,vs Saints (NO),Speculative,vs Saints (NO),Speculative
 Jets (NYJ),NYJ,7,4,2,3,13,2,2,1,4,3,6,10,BYE,12,16,23,57,4.8,5.8,1.0,Steady,34,14,9,75.2,23.2,0.093,65.1,vs Broncos (DEN),Avoid,vs Broncos (DEN),Avoid,vs Broncos (DEN),Avoid,vs Broncos (DEN),Avoid
 Eagles (PHI),PHI,1,2,0,3,3,2,0,3,7,BYE,5,16,13,12,29,41,55,4.6,10.2,5.6,Surging,28,9,0,68.4,19.1,0.108,64.6,vs Colts (IND),Avoid,vs Colts (IND),Avoid,vs Colts (IND),Avoid,vs Colts (IND),Avoid
 Titans (TEN),TEN,0,5,6,2,2,21,3,7,BYE,2,0,1,4,12,5,7,53,4.4,1.8,-2.6,Cooling,25,13,3,65.7,17.6,0.214,60.8,@ Lions (DET),Avoid,@ Lions (DET),Avoid,@ Lions (DET),Avoid,@ Lions (DET),Avoid
@@ -29,5 +29,5 @@ Cowboys (DAL),DAL,3,1,0,2,1,4,3,13,4,5,6,6,1,13,7,18,49,3.8,4.5,0.7,Steady,33,10
 Colts (IND),IND,3,2,3,6,1,1,3,4,5,10,2,5,BYE,12,7,22,45,3.8,5.5,1.7,Surging,27,9,3,72.2,21.4,0.075,70.6,@ Eagles (PHI),Speculative,@ Eagles (PHI),Speculative,@ Eagles (PHI),Speculative,@ Eagles (PHI),Speculative
 Falcons (ATL),ATL,3,2,2,3,11,5,6,2,2,1,BYE,2,4,12,6,9,43,3.6,2.2,-1.4,Steady,24,11,0,73.6,23.4,0.077,64.2,@ Browns (CLE),Avoid,@ Browns (CLE),Avoid,@ Browns (CLE),Avoid,@ Browns (CLE),Avoid
 Cardinals (ARI),ARI,5,2,1,7,3,4,1,4,0,3,1,8,3,13,11,15,42,3.2,3.8,0.6,Steady,24,12,0,63.1,19.1,0.216,59.3,BYE (None),BYE,BYE (None),BYE,BYE (None),BYE,BYE (None),BYE
-Dolphins (MIA),MIA,2,0,1,4,1,BYE,3,4,4,9,5,3,1,12,4,18,37,3.1,4.5,1.4,Steady,19,12,0,65.6,19.5,0.169,57.3,vs Bears (CHI),Speculative,vs Bears (CHI),Speculative,vs Bears (CHI),Speculative,vs Bears (CHI),Speculative
+Dolphins (MIA),MIA,2,0,1,4,1,BYE,3,4,4,9,5,3,1,12,4,18,37,3.1,4.5,1.4,Steady,19,12,0,65.6,19.5,0.169,57.3,vs Bears (CHI),Avoid,vs Bears (CHI),Avoid,vs Bears (CHI),Avoid,vs Bears (CHI),Avoid
 Chargers (LAC),LAC,1,3,9,4,2,2,BYE,2,2,4,1,3,2,12,5,10,35,2.9,2.5,-0.4,Steady,18,17,0,71.8,19.8,0.112,61.6,@ Raiders (LV),Neutral,@ Raiders (LV),Neutral,@ Raiders (LV),Neutral,@ Raiders (LV),Neutral

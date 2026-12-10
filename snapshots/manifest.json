@@ -63,12 +63,12 @@
     "snapshot_id": "2026_week_14",
     "season": 2026,
     "week": 14,
-    "timestamp_utc": "2026-12-10T22:31:11.848250+00:00",
-    "timestamp_local": "December 10, 2026 at 04:31 PM",
-    "git_commit_hash": "d142030c8b794136a6081416dad8f0b550dfb800",
+    "timestamp_utc": "2026-12-10T22:52:29.548464+00:00",
+    "timestamp_local": "December 10, 2026 at 04:52 PM",
+    "git_commit_hash": "53be51b2bf2db2b9b51e41af7632efbe8a2f3c57",
     "file_json": "snapshots/week_14_2026_snapshot.json",
     "file_csv": "snapshots/week_14_2026_snapshot.csv",
     "records_count": 32,
-    "sha256": "b900829d67d21950eedc4fe5784e1566ec7b25371a84669d9dfafb943823be85"
+    "sha256": "01efd5ae79ada35bebedb6a553039287347148ce310e5faecd9213ac027067bb"
   }
 ]

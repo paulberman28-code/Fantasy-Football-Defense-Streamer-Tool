@@ -3,7 +3,7 @@ window.DEFENSE_DATA = {
     "season": 2026,
     "currentWeek": 14,
     "lookAheadWeek": 15,
-    "lastUpdated": "December 10, 2026 at 04:31 PM",
+    "lastUpdated": "December 10, 2026 at 04:52 PM",
     "totalOffenses": 32
   },
   "weekMatchups": [
@@ -84,11 +84,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 16.2,
       "Def_Spread": 3.0,
       "Proj_Sacks": 2.8,
-      "Proj_INTs": 1.1,
+      "Proj_INTs": 1.0,
       "Proj_Fumbles": 0.3,
       "Exp_Bracket": 0.9,
-      "Proj_Fantasy_Pts": 5.8,
-      "Predicted_Floor": 2.3,
+      "Proj_Fantasy_Pts": 5.7,
+      "Predicted_Floor": 2.2,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -211,7 +211,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": "-",
       "Gametime_Weather": "Windy (15 mph, g34)",
       "Streamer_Tier": "Speculative",
-      "Current_Week_Rationale": "High-upside Speculative matchup attacking a backup QB (5.8 proj pts). Facing backup Andy Dalton (Penix shoulder IR), who converts an elevated 38.9% of pressures to sacks (S/P%). The Falcons passing attack is struggling at -0.219 Pass EPA over their last 4 games. CLE features a 26.4% pressure rate and -0.018 Def Pass EPA (81.2 DQI). They force turnovers on 56.0% of opponent drives. The Falcons are implied for only 16.2 points, providing 0.9 projected bracket points. Projects for 2.8 sacks, 1.1 INTs, and 0.3 fumbles. Weather factor: Windy (15 mph, g34). Note defensive injuries: M. Graham (DT - Shoulder, DNP), T. Pride Jr. (CB - Concussion, DNP)."
+      "Current_Week_Rationale": "High-upside Speculative matchup attacking a backup QB (5.7 proj pts). Facing backup Andy Dalton (Penix shoulder IR), who converts an elevated 38.9% of pressures to sacks (S/P%). The Falcons passing attack is struggling at -0.219 Pass EPA over their last 4 games. CLE features a 26.4% pressure rate and -0.018 Def Pass EPA (81.2 DQI). They force turnovers on 56.0% of opponent drives. The Falcons are implied for only 16.2 points, providing 0.9 projected bracket points. Projects for 2.8 sacks, 1.0 INTs, and 0.3 fumbles. Weather factor: Windy (15 mph, g34). Note defensive injuries: M. Graham (DT - Shoulder, DNP), T. Pride Jr. (CB - Concussion, DNP)."
     },
     {
       "Offense": "Ravens (BAL)",
@@ -237,11 +237,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 23.0,
       "Def_Spread": -2.5,
       "Proj_Sacks": 0.8,
-      "Proj_INTs": 2.2,
+      "Proj_INTs": 1.4,
       "Proj_Fumbles": 0.5,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 4.9,
-      "Predicted_Floor": 1.2,
+      "Proj_Fantasy_Pts": 3.7,
+      "Predicted_Floor": 0.9,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -363,8 +363,8 @@ window.DEFENSE_DATA = {
       "NGS_TTT": 2.84,
       "NGS_Agg%": 20.1,
       "Gametime_Weather": "Clear / Breezy (54\u00b0F, 10mph, g18)",
-      "Streamer_Tier": "Neutral",
-      "Current_Week_Rationale": "Balanced Neutral matchup (4.9 proj pts). Facing backup Jacoby Brissett (Lamar out), who avoids sacks effectively with an NFL-low 17.9% sack-per-pressure rate (S/P%) (20.1% Agg% into tight windows). TB features a 18.9% pressure rate and -0.057 Def Pass EPA (79.5 DQI). They force turnovers on 88.0% of opponent drives. The Ravens are implied for 23.0 points (0.0 bracket points). Projects for 0.8 sacks, 2.2 INTs, and 0.5 fumbles. Weather factor: Clear / Breezy (54\u00b0F, 10mph, g18). Note defensive injuries: A. Winfield Jr. (S - Ankle, DNP)."
+      "Streamer_Tier": "Avoid",
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.7 proj pts). Facing backup Jacoby Brissett (Lamar out), who avoids sacks effectively with an NFL-low 17.9% sack-per-pressure rate (S/P%) (20.1% Agg% into tight windows). TB features a 18.9% pressure rate and -0.057 Def Pass EPA (79.5 DQI). They force turnovers on 88.0% of opponent drives. The Ravens are implied for 23.0 points (0.0 bracket points). Projects for 0.8 sacks, 1.4 INTs, and 0.5 fumbles. Weather factor: Clear / Breezy (54\u00b0F, 10mph, g18). Note defensive injuries: A. Winfield Jr. (S - Ankle, DNP)."
     },
     {
       "Offense": "Bills (BUF)",
@@ -390,11 +390,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 26.0,
       "Def_Spread": -2.5,
       "Proj_Sacks": 2.0,
-      "Proj_INTs": 3.2,
+      "Proj_INTs": 1.7,
       "Proj_Fumbles": 0.3,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 7.3,
-      "Predicted_Floor": 2.2,
+      "Proj_Fantasy_Pts": 5.0,
+      "Predicted_Floor": 1.7,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -516,8 +516,8 @@ window.DEFENSE_DATA = {
       "NGS_TTT": 2.89,
       "NGS_Agg%": 13.6,
       "Gametime_Weather": "Freezing (28\u00b0F)",
-      "Streamer_Tier": "Priority",
-      "Current_Week_Rationale": "Elite high-floor Priority streamer (7.3 proj pts, 2.2 floor). Facing Josh Allen, who converts an elevated 33.3% of pressures to sacks (S/P%). GB features a 21.9% pressure rate and -0.034 Def Pass EPA (77.9 DQI). They force turnovers on 88.9% of opponent drives. The Bills are implied for 26.0 points (0.0 bracket points). Projects for 2.0 sacks, 3.2 INTs, and 0.3 fumbles. Note defensive injuries: Javon Hargrave (DL - IR), L. Van Ness (LB - Toe, DNP)."
+      "Streamer_Tier": "Neutral",
+      "Current_Week_Rationale": "Balanced Neutral matchup (5.0 proj pts). Facing Josh Allen, who converts an elevated 33.3% of pressures to sacks (S/P%). GB features a 21.9% pressure rate and -0.034 Def Pass EPA (77.9 DQI). They force turnovers on 88.9% of opponent drives. The Bills are implied for 26.0 points (0.0 bracket points). Projects for 2.0 sacks, 1.7 INTs, and 0.3 fumbles. Note defensive injuries: Javon Hargrave (DL - IR), L. Van Ness (LB - Toe, DNP)."
     },
     {
       "Offense": "Panthers (CAR)",
@@ -543,11 +543,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 25.5,
       "Def_Spread": -5.5,
       "Proj_Sacks": 3.2,
-      "Proj_INTs": 0.2,
+      "Proj_INTs": 0.5,
       "Proj_Fumbles": 0.1,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 3.7,
-      "Predicted_Floor": 1.8,
+      "Proj_Fantasy_Pts": 4.1,
+      "Predicted_Floor": 1.9,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -670,7 +670,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 13.1,
       "Gametime_Weather": "Clear / Mild (55\u00b0F, 5mph)",
       "Streamer_Tier": "Avoid",
-      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.7 proj pts). Facing Bryce Young, who converts 28.2% of pressures into sacks. NO features a 22.9% pressure rate and 0.078 Def Pass EPA (71.6 DQI). They force turnovers on 40.0% of opponent drives. The Panthers are implied for 25.5 points (0.0 bracket points). Projects for 3.2 sacks, 0.2 INTs, and 0.1 fumbles. Note defensive injuries: M. Emerson (CB - Shin, DNP)."
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (4.1 proj pts). Facing Bryce Young, who converts 28.2% of pressures into sacks. NO features a 22.9% pressure rate and 0.078 Def Pass EPA (71.6 DQI). They force turnovers on 40.0% of opponent drives. The Panthers are implied for 25.5 points (0.0 bracket points). Projects for 3.2 sacks, 0.5 INTs, and 0.1 fumbles. Note defensive injuries: M. Emerson (CB - Shin, DNP)."
     },
     {
       "Offense": "Bears (CHI)",
@@ -696,11 +696,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 28.0,
       "Def_Spread": -15.5,
       "Proj_Sacks": 1.7,
-      "Proj_INTs": 1.9,
+      "Proj_INTs": 1.3,
       "Proj_Fumbles": 0.3,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 5.0,
-      "Predicted_Floor": 1.6,
+      "Proj_Fantasy_Pts": 4.1,
+      "Predicted_Floor": 1.4,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -822,8 +822,8 @@ window.DEFENSE_DATA = {
       "NGS_TTT": 3.23,
       "NGS_Agg%": 12.5,
       "Gametime_Weather": "Windy (20 mph, g26)",
-      "Streamer_Tier": "Speculative",
-      "Current_Week_Rationale": "Volume turnover Speculative target (5.0 proj pts). Facing Caleb Williams, who converts an elevated 33.3% of pressures to sacks (S/P%) while holding the ball for 3.23s (TTT). MIA features a 19.5% pressure rate and 0.169 Def Pass EPA (65.6 DQI). They force turnovers on 46.2% of opponent drives. The Bears are implied for 28.0 points (0.0 bracket points). Projects for 1.7 sacks, 1.9 INTs, and 0.3 fumbles. Weather factor: Windy (20 mph, g26). Defense enters healthy with no key starters ruled out."
+      "Streamer_Tier": "Avoid",
+      "Current_Week_Rationale": "Severe high-scoring risk matchup to Avoid (4.1 proj pts). Facing Caleb Williams, who converts an elevated 33.3% of pressures to sacks (S/P%) while holding the ball for 3.23s (TTT). MIA features a 19.5% pressure rate and 0.169 Def Pass EPA (65.6 DQI). They force turnovers on 46.2% of opponent drives. The Bears are implied for 28.0 points (0.0 bracket points). Projects for 1.7 sacks, 1.3 INTs, and 0.3 fumbles. Weather factor: Windy (20 mph, g26). Defense enters healthy with no key starters ruled out."
     },
     {
       "Offense": "Bengals (CIN)",
@@ -849,11 +849,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 22.5,
       "Def_Spread": 2.5,
       "Proj_Sacks": 3.4,
-      "Proj_INTs": 0.3,
+      "Proj_INTs": 0.6,
       "Proj_Fumbles": 0.1,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 4.0,
-      "Predicted_Floor": 2.0,
+      "Proj_Fantasy_Pts": 4.5,
+      "Predicted_Floor": 2.1,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -976,7 +976,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 15.1,
       "Gametime_Weather": "Clear / Breezy (51\u00b0F, 5mph, g22)",
       "Streamer_Tier": "Avoid",
-      "Current_Week_Rationale": "Unfavorable matchup to Avoid (4.0 proj pts). Facing Joe Burrow, who converts 25.0% of pressures into sacks. KC features a 18.8% pressure rate and -0.094 Def Pass EPA (78.2 DQI). They force turnovers on 57.7% of opponent drives. The Bengals are implied for 22.5 points (0.0 bracket points). Projects for 3.4 sacks, 0.3 INTs, and 0.1 fumbles. Weather factor: Clear / Breezy (51\u00b0F, 5mph, g22). Defense enters healthy with no key starters ruled out."
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (4.5 proj pts). Facing Joe Burrow, who converts 25.0% of pressures into sacks. KC features a 18.8% pressure rate and -0.094 Def Pass EPA (78.2 DQI). They force turnovers on 57.7% of opponent drives. The Bengals are implied for 22.5 points (0.0 bracket points). Projects for 3.4 sacks, 0.6 INTs, and 0.1 fumbles. Weather factor: Clear / Breezy (51\u00b0F, 5mph, g22). Defense enters healthy with no key starters ruled out."
     },
     {
       "Offense": "Browns (CLE)",
@@ -1002,11 +1002,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 19.2,
       "Def_Spread": -3.0,
       "Proj_Sacks": 2.4,
-      "Proj_INTs": 0.3,
+      "Proj_INTs": 0.5,
       "Proj_Fumbles": 0.0,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 2.9,
-      "Predicted_Floor": 1.4,
+      "Proj_Fantasy_Pts": 3.2,
+      "Predicted_Floor": 1.5,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -1129,7 +1129,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": "-",
       "Gametime_Weather": "Windy (15 mph, g34)",
       "Streamer_Tier": "Avoid",
-      "Current_Week_Rationale": "Unfavorable matchup to Avoid (2.9 proj pts). Facing backup Shedeur Sanders (Watson out for season), who converts an elevated 36.8% of pressures to sacks (S/P%). ATL features a 23.4% pressure rate and 0.077 Def Pass EPA (73.6 DQI). They force turnovers on 37.0% of opponent drives. The Browns are implied for 19.2 points (0.0 bracket points). Projects for 2.4 sacks, 0.3 INTs, and 0.0 fumbles. Weather factor: Windy (15 mph, g34). Note defensive injuries: Samson Ebukam (DL - IR), L. London (DT - Hip, DNP), B. Bowman Jr. (CB - Hamstring, DNP)."
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.2 proj pts). Facing backup Shedeur Sanders (Watson out for season), who converts an elevated 36.8% of pressures to sacks (S/P%). ATL features a 23.4% pressure rate and 0.077 Def Pass EPA (73.6 DQI). They force turnovers on 37.0% of opponent drives. The Browns are implied for 19.2 points (0.0 bracket points). Projects for 2.4 sacks, 0.5 INTs, and 0.0 fumbles. Weather factor: Windy (15 mph, g34). Note defensive injuries: Samson Ebukam (DL - IR), L. London (DT - Hip, DNP), B. Bowman Jr. (CB - Hamstring, DNP)."
     },
     {
       "Offense": "Cowboys (DAL)",
@@ -1208,11 +1208,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 22.8,
       "Def_Spread": -3.0,
       "Proj_Sacks": 2.4,
-      "Proj_INTs": 1.1,
+      "Proj_INTs": 0.9,
       "Proj_Fumbles": 0.2,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 4.4,
-      "Predicted_Floor": 1.7,
+      "Proj_Fantasy_Pts": 4.1,
+      "Predicted_Floor": 1.6,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -1335,7 +1335,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 10.5,
       "Gametime_Weather": "Clear / Mild (52\u00b0F, 8mph)",
       "Streamer_Tier": "Avoid",
-      "Current_Week_Rationale": "Unfavorable matchup to Avoid (4.4 proj pts). Facing Bo Nix, who converts 31.6% of pressures into sacks. NYJ features a 23.2% pressure rate and 0.093 Def Pass EPA (75.2 DQI). They force turnovers on 50.0% of opponent drives. The Broncos are implied for 22.8 points (0.0 bracket points). Projects for 2.4 sacks, 1.1 INTs, and 0.2 fumbles. Defense enters healthy with no key starters ruled out."
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (4.1 proj pts). Facing Bo Nix, who converts 31.6% of pressures into sacks. NYJ features a 23.2% pressure rate and 0.093 Def Pass EPA (75.2 DQI). They force turnovers on 50.0% of opponent drives. The Broncos are implied for 22.8 points (0.0 bracket points). Projects for 2.4 sacks, 0.9 INTs, and 0.2 fumbles. Defense enters healthy with no key starters ruled out."
     },
     {
       "Offense": "Lions (DET)",
@@ -1361,11 +1361,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 31.5,
       "Def_Spread": -9.5,
       "Proj_Sacks": 0.8,
-      "Proj_INTs": 0.3,
+      "Proj_INTs": 0.5,
       "Proj_Fumbles": 0.0,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 1.3,
-      "Predicted_Floor": 0.5,
+      "Proj_Fantasy_Pts": 1.6,
+      "Predicted_Floor": 0.6,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -1488,7 +1488,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 14.6,
       "Gametime_Weather": "Dome (Indoors)",
       "Streamer_Tier": "Avoid",
-      "Current_Week_Rationale": "Severe high-scoring risk matchup to Avoid (1.3 proj pts). Facing Jared Goff, who converts 21.4% of pressures into sacks. TEN features a 17.6% pressure rate and 0.214 Def Pass EPA (65.7 DQI). They force turnovers on 48.1% of opponent drives. The Lions are implied for 31.5 points (0.0 bracket points). Projects for 0.8 sacks, 0.3 INTs, and 0.0 fumbles. Indoors in dome conditions. Note defensive injuries: J. Franklin-Myers (DE - Back, DNP), T. Jones (DE - Hamstring, DNP)."
+      "Current_Week_Rationale": "Severe high-scoring risk matchup to Avoid (1.6 proj pts). Facing Jared Goff, who converts 21.4% of pressures into sacks. TEN features a 17.6% pressure rate and 0.214 Def Pass EPA (65.7 DQI). They force turnovers on 48.1% of opponent drives. The Lions are implied for 31.5 points (0.0 bracket points). Projects for 0.8 sacks, 0.5 INTs, and 0.0 fumbles. Indoors in dome conditions. Note defensive injuries: J. Franklin-Myers (DE - Back, DNP), T. Jones (DE - Hamstring, DNP)."
     },
     {
       "Offense": "Packers (GB)",
@@ -1667,10 +1667,10 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 23.8,
       "Def_Spread": -3.0,
       "Proj_Sacks": 1.8,
-      "Proj_INTs": 1.3,
+      "Proj_INTs": 1.1,
       "Proj_Fumbles": 0.0,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 3.8,
+      "Proj_Fantasy_Pts": 3.5,
       "Predicted_Floor": 1.4,
       "Runway_W10_W12": [
         {
@@ -1794,7 +1794,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 18.9,
       "Gametime_Weather": "Clear / Breezy (53\u00b0F, 10mph, g21)",
       "Streamer_Tier": "Avoid",
-      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.8 proj pts). Facing C.J. Stroud, who converts an elevated 34.4% of pressures to sacks (S/P%). WAS features a 19.7% pressure rate and 0.075 Def Pass EPA (72.7 DQI). They force turnovers on 80.0% of opponent drives. The Texans are implied for 23.8 points (0.0 bracket points). Projects for 1.8 sacks, 1.3 INTs, and 0.0 fumbles. Weather factor: Clear / Breezy (53\u00b0F, 10mph, g21). Note defensive injuries: Daron Payne (DL - IR), F. Luvu (LB - Illness, DNP), A. Robertson (CB - Ankle, DNP)."
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.5 proj pts). Facing C.J. Stroud, who converts an elevated 34.4% of pressures to sacks (S/P%). WAS features a 19.7% pressure rate and 0.075 Def Pass EPA (72.7 DQI). They force turnovers on 80.0% of opponent drives. The Texans are implied for 23.8 points (0.0 bracket points). Projects for 1.8 sacks, 1.1 INTs, and 0.0 fumbles. Weather factor: Clear / Breezy (53\u00b0F, 10mph, g21). Note defensive injuries: Daron Payne (DL - IR), F. Luvu (LB - Illness, DNP), A. Robertson (CB - Ankle, DNP)."
     },
     {
       "Offense": "Colts (IND)",
@@ -1973,11 +1973,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 22.5,
       "Def_Spread": -6.5,
       "Proj_Sacks": 1.4,
-      "Proj_INTs": 1.4,
+      "Proj_INTs": 1.1,
       "Proj_Fumbles": 0.2,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 3.8,
-      "Predicted_Floor": 1.3,
+      "Proj_Fantasy_Pts": 3.4,
+      "Predicted_Floor": 1.2,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -2100,7 +2100,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 17.3,
       "Gametime_Weather": "Windy (11 mph, g26)",
       "Streamer_Tier": "Avoid",
-      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.8 proj pts). Facing Trevor Lawrence, who converts 22.6% of pressures into sacks. PIT features a 20.8% pressure rate and -0.020 Def Pass EPA (80.4 DQI). They force turnovers on 63.0% of opponent drives. The Jaguars are implied for 22.5 points (0.0 bracket points). Projects for 1.4 sacks, 1.4 INTs, and 0.2 fumbles. Weather factor: Windy (11 mph, g26). Defense enters healthy with no key starters ruled out."
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.4 proj pts). Facing Trevor Lawrence, who converts 22.6% of pressures into sacks. PIT features a 20.8% pressure rate and -0.020 Def Pass EPA (80.4 DQI). They force turnovers on 63.0% of opponent drives. The Jaguars are implied for 22.5 points (0.0 bracket points). Projects for 1.4 sacks, 1.1 INTs, and 0.2 fumbles. Weather factor: Windy (11 mph, g26). Defense enters healthy with no key starters ruled out."
     },
     {
       "Offense": "Chiefs (KC)",
@@ -2126,11 +2126,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 25.0,
       "Def_Spread": -2.5,
       "Proj_Sacks": 0.8,
-      "Proj_INTs": 0.2,
+      "Proj_INTs": 0.4,
       "Proj_Fumbles": 0.0,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 1.1,
-      "Predicted_Floor": 0.5,
+      "Proj_Fantasy_Pts": 1.4,
+      "Predicted_Floor": 0.6,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -2253,7 +2253,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 10.5,
       "Gametime_Weather": "Clear / Breezy (51\u00b0F, 5mph, g22)",
       "Streamer_Tier": "Avoid",
-      "Current_Week_Rationale": "Low-ceiling matchup firmly in the Avoid tier (1.1 proj pts). Facing Patrick Mahomes, who avoids sacks effectively with an NFL-low 13.6% sack-per-pressure rate (S/P%). The Chiefs enter in strong offensive form (+0.274 Pass EPA over their last 4 games). CIN features a 21.2% pressure rate and 0.033 Def Pass EPA (75.9 DQI). They force turnovers on 58.3% of opponent drives. The Chiefs are implied for 25.0 points (0.0 bracket points). Projects for 0.8 sacks, 0.2 INTs, and 0.0 fumbles. Weather factor: Clear / Breezy (51\u00b0F, 5mph, g22). Defense enters healthy with no key starters ruled out."
+      "Current_Week_Rationale": "Low-ceiling matchup firmly in the Avoid tier (1.4 proj pts). Facing Patrick Mahomes, who avoids sacks effectively with an NFL-low 13.6% sack-per-pressure rate (S/P%). The Chiefs enter in strong offensive form (+0.274 Pass EPA over their last 4 games). CIN features a 21.2% pressure rate and 0.033 Def Pass EPA (75.9 DQI). They force turnovers on 58.3% of opponent drives. The Chiefs are implied for 25.0 points (0.0 bracket points). Projects for 0.8 sacks, 0.4 INTs, and 0.0 fumbles. Weather factor: Clear / Breezy (51\u00b0F, 5mph, g22). Defense enters healthy with no key starters ruled out."
     },
     {
       "Offense": "Rams (LA)",
@@ -2279,11 +2279,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 20.5,
       "Def_Spread": 5.5,
       "Proj_Sacks": 1.9,
-      "Proj_INTs": 1.3,
+      "Proj_INTs": 0.9,
       "Proj_Fumbles": 0.1,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 4.0,
-      "Predicted_Floor": 1.5,
+      "Proj_Fantasy_Pts": 3.4,
+      "Predicted_Floor": 1.4,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -2406,7 +2406,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 13.4,
       "Gametime_Weather": "Clear / Mild (58\u00b0F, 3mph)",
       "Streamer_Tier": "Avoid",
-      "Current_Week_Rationale": "Unfavorable matchup to Avoid (4.0 proj pts). Facing Matthew Stafford, who converts 25.9% of pressures into sacks. SF features a 21.8% pressure rate and 0.006 Def Pass EPA (78.1 DQI). They force turnovers on 75.0% of opponent drives. The Rams are implied for 20.5 points (0.0 bracket points). Projects for 1.9 sacks, 1.3 INTs, and 0.1 fumbles. Defense enters healthy with no key starters ruled out."
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.4 proj pts). Facing Matthew Stafford, who converts 25.9% of pressures into sacks. SF features a 21.8% pressure rate and 0.006 Def Pass EPA (78.1 DQI). They force turnovers on 75.0% of opponent drives. The Rams are implied for 20.5 points (0.0 bracket points). Projects for 1.9 sacks, 0.9 INTs, and 0.1 fumbles. Defense enters healthy with no key starters ruled out."
     },
     {
       "Offense": "Chargers (LAC)",
@@ -2585,11 +2585,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 23.2,
       "Def_Spread": -3.0,
       "Proj_Sacks": 2.5,
-      "Proj_INTs": 1.1,
+      "Proj_INTs": 0.9,
       "Proj_Fumbles": 0.4,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 4.8,
-      "Predicted_Floor": 1.8,
+      "Proj_Fantasy_Pts": 4.5,
+      "Predicted_Floor": 1.7,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -2712,7 +2712,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": "-",
       "Gametime_Weather": "Dome (Indoors)",
       "Streamer_Tier": "Neutral",
-      "Current_Week_Rationale": "Balanced Neutral matchup (4.8 proj pts). Facing backup Fernando Mendoza (Rookie starter), who converts 32.7% of pressures into sacks. The Raiders have surrendered an elevated 44 fantasy points to opposing defenses over their last 4 games. LAC features a 19.8% pressure rate and 0.112 Def Pass EPA (71.8 DQI). They force turnovers on 59.3% of opponent drives. The Raiders are implied for 23.2 points (0.0 bracket points). Projects for 2.5 sacks, 1.1 INTs, and 0.4 fumbles. Indoors in dome conditions. Note defensive injuries: Derwin James (DB - IR)."
+      "Current_Week_Rationale": "Balanced Neutral matchup (4.5 proj pts). Facing backup Fernando Mendoza (Rookie starter), who converts 32.7% of pressures into sacks. The Raiders have surrendered an elevated 44 fantasy points to opposing defenses over their last 4 games. LAC features a 19.8% pressure rate and 0.112 Def Pass EPA (71.8 DQI). They force turnovers on 59.3% of opponent drives. The Raiders are implied for 23.2 points (0.0 bracket points). Projects for 2.5 sacks, 0.9 INTs, and 0.4 fumbles. Indoors in dome conditions. Note defensive injuries: Derwin James (DB - IR)."
     },
     {
       "Offense": "Dolphins (MIA)",
@@ -2738,11 +2738,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 12.5,
       "Def_Spread": 15.5,
       "Proj_Sacks": 4.1,
-      "Proj_INTs": 1.6,
+      "Proj_INTs": 1.2,
       "Proj_Fumbles": 0.3,
       "Exp_Bracket": 3.6,
-      "Proj_Fantasy_Pts": 10.6,
-      "Predicted_Floor": 4.3,
+      "Proj_Fantasy_Pts": 10.0,
+      "Predicted_Floor": 4.1,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -2865,7 +2865,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 22.3,
       "Gametime_Weather": "Windy (20 mph, g26)",
       "Streamer_Tier": "Priority",
-      "Current_Week_Rationale": "Uncontested #1 Priority smash play (10.6 proj pts, 4.3 floor). Facing backup Kyle McCord (Willis on IR), who converts 32.6% of pressures into sacks (22.3% Agg% into tight windows). The Dolphins passing attack is struggling at -0.262 Pass EPA over their last 4 games. CHI features a 24.1% pressure rate and -0.070 Def Pass EPA (84.7 DQI). Their 3rd-down defense is stout, halting 76.0% of attempts. The Dolphins are implied for only 12.5 points, providing 3.6 projected bracket points. Projects for 4.1 sacks, 1.6 INTs, and 0.3 fumbles. Weather factor: Windy (20 mph, g26). Note defensive injuries: J. Blackwell (CB - Ankle, DNP)."
+      "Current_Week_Rationale": "Uncontested #1 Priority smash play (10.0 proj pts, 4.1 floor). Facing backup Kyle McCord (Willis on IR), who converts 32.6% of pressures into sacks (22.3% Agg% into tight windows). The Dolphins passing attack is struggling at -0.262 Pass EPA over their last 4 games. CHI features a 24.1% pressure rate and -0.070 Def Pass EPA (84.7 DQI). Their 3rd-down defense is stout, halting 76.0% of attempts. The Dolphins are implied for only 12.5 points, providing 3.6 projected bracket points. Projects for 4.1 sacks, 1.2 INTs, and 0.3 fumbles. Weather factor: Windy (20 mph, g26). Note defensive injuries: J. Blackwell (CB - Ankle, DNP)."
     },
     {
       "Offense": "Vikings (MIN)",
@@ -2891,11 +2891,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 22.0,
       "Def_Spread": -4.5,
       "Proj_Sacks": 1.3,
-      "Proj_INTs": 1.4,
+      "Proj_INTs": 1.1,
       "Proj_Fumbles": 0.2,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 3.7,
-      "Predicted_Floor": 1.2,
+      "Proj_Fantasy_Pts": 3.3,
+      "Predicted_Floor": 1.1,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -3018,7 +3018,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 19.3,
       "Gametime_Weather": "Clear / Mild (35\u00b0F, 6mph)",
       "Streamer_Tier": "Avoid",
-      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.7 proj pts). Facing Kirk Cousins, who converts 23.3% of pressures into sacks. NE features a 21.3% pressure rate and 0.086 Def Pass EPA (76.1 DQI). They force turnovers on 53.8% of opponent drives. The Vikings are implied for 22.0 points (0.0 bracket points). Projects for 1.3 sacks, 1.4 INTs, and 0.2 fumbles. Note defensive injuries: Harold Landry III (LB - IR)."
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.3 proj pts). Facing Kirk Cousins, who converts 23.3% of pressures into sacks. NE features a 21.3% pressure rate and 0.086 Def Pass EPA (76.1 DQI). They force turnovers on 53.8% of opponent drives. The Vikings are implied for 22.0 points (0.0 bracket points). Projects for 1.3 sacks, 1.1 INTs, and 0.2 fumbles. Note defensive injuries: Harold Landry III (LB - IR)."
     },
     {
       "Offense": "Patriots (NE)",
@@ -3044,11 +3044,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 17.5,
       "Def_Spread": 4.5,
       "Proj_Sacks": 7.3,
-      "Proj_INTs": 1.8,
+      "Proj_INTs": 1.2,
       "Proj_Fumbles": 0.8,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 11.2,
-      "Predicted_Floor": 4.6,
+      "Proj_Fantasy_Pts": 10.3,
+      "Predicted_Floor": 4.4,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -3171,7 +3171,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": "-",
       "Gametime_Weather": "Clear / Mild (35\u00b0F, 6mph)",
       "Streamer_Tier": "Priority",
-      "Current_Week_Rationale": "Uncontested #1 Priority smash play (11.2 proj pts, 4.6 floor). Facing backup Tommy DeVito (Maye on IR), who converts an elevated 42.5% of pressures to sacks (S/P%). MIN features a 34.1% pressure rate and -0.087 Def Pass EPA (93.9 DQI). Their 3rd-down defense is stout, halting 71.1% of attempts. The Patriots are implied for 17.5 points (0.0 bracket points). Projects for 7.3 sacks, 1.8 INTs, and 0.8 fumbles. Note defensive injuries: A. Van Ginkel (LB - Shoulder, Out), B. Cashman (LB - Back, Questionable), I. Rodgers (CB - Thigh, Out)."
+      "Current_Week_Rationale": "Uncontested #1 Priority smash play (10.3 proj pts, 4.4 floor). Facing backup Tommy DeVito (Maye on IR), who converts an elevated 42.5% of pressures to sacks (S/P%). MIN features a 34.1% pressure rate and -0.087 Def Pass EPA (93.9 DQI). Their 3rd-down defense is stout, halting 71.1% of attempts. The Patriots are implied for 17.5 points (0.0 bracket points). Projects for 7.3 sacks, 1.2 INTs, and 0.8 fumbles. Note defensive injuries: A. Van Ginkel (LB - Shoulder, Out), B. Cashman (LB - Back, Questionable), I. Rodgers (CB - Thigh, Out)."
     },
     {
       "Offense": "Saints (NO)",
@@ -3197,11 +3197,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 20.0,
       "Def_Spread": 5.5,
       "Proj_Sacks": 4.1,
-      "Proj_INTs": 1.3,
+      "Proj_INTs": 1.1,
       "Proj_Fumbles": 0.7,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 7.1,
-      "Predicted_Floor": 2.7,
+      "Proj_Fantasy_Pts": 6.8,
+      "Predicted_Floor": 2.6,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -3323,8 +3323,8 @@ window.DEFENSE_DATA = {
       "NGS_TTT": "-",
       "NGS_Agg%": "-",
       "Gametime_Weather": "Clear / Mild (55\u00b0F, 5mph)",
-      "Streamer_Tier": "Priority",
-      "Current_Week_Rationale": "Elite high-floor Priority streamer (7.1 proj pts, 2.7 floor). Facing backup Spencer Rattler (Shough shoulder), who converts an elevated 35.7% of pressures to sacks (S/P%). CAR features a 16.8% pressure rate and 0.048 Def Pass EPA (68.2 DQI). They force turnovers on 69.2% of opponent drives. The Saints are implied for 20.0 points (0.0 bracket points). Projects for 4.1 sacks, 1.3 INTs, and 0.7 fumbles. Note defensive injuries: P. Jones II (LB - Ankle, DNP)."
+      "Streamer_Tier": "Speculative",
+      "Current_Week_Rationale": "High-upside Speculative matchup attacking a backup QB (6.8 proj pts). Facing backup Spencer Rattler (Shough shoulder), who converts an elevated 35.7% of pressures to sacks (S/P%). CAR features a 16.8% pressure rate and 0.048 Def Pass EPA (68.2 DQI). They force turnovers on 69.2% of opponent drives. The Saints are implied for 20.0 points (0.0 bracket points). Projects for 4.1 sacks, 1.1 INTs, and 0.7 fumbles. Note defensive injuries: P. Jones II (LB - Ankle, DNP)."
     },
     {
       "Offense": "Giants (NYG)",
@@ -3350,10 +3350,10 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 16.5,
       "Def_Spread": 7.5,
       "Proj_Sacks": 2.3,
-      "Proj_INTs": 1.1,
+      "Proj_INTs": 0.9,
       "Proj_Fumbles": 0.2,
       "Exp_Bracket": 0.7,
-      "Proj_Fantasy_Pts": 5.0,
+      "Proj_Fantasy_Pts": 4.7,
       "Predicted_Floor": 1.9,
       "Runway_W10_W12": [
         {
@@ -3476,8 +3476,8 @@ window.DEFENSE_DATA = {
       "NGS_TTT": 2.81,
       "NGS_Agg%": 18.7,
       "Gametime_Weather": "Windy (10 mph, g27)",
-      "Streamer_Tier": "Speculative",
-      "Current_Week_Rationale": "High-upside Speculative matchup attacking a backup QB (5.0 proj pts). Facing backup J.J. McCarthy (Dart out for season), who converts 21.9% of pressures into sacks. SEA features a 25.0% pressure rate and -0.072 Def Pass EPA (82.9 DQI). They force turnovers on 55.6% of opponent drives. The Giants are implied for only 16.5 points, providing 0.7 projected bracket points. Projects for 2.3 sacks, 1.1 INTs, and 0.2 fumbles. Weather factor: Windy (10 mph, g27). Defense enters healthy with no key starters ruled out."
+      "Streamer_Tier": "Neutral",
+      "Current_Week_Rationale": "Balanced Neutral matchup (4.7 proj pts). Facing backup J.J. McCarthy (Dart out for season), who converts 21.9% of pressures into sacks. SEA features a 25.0% pressure rate and -0.072 Def Pass EPA (82.9 DQI). They force turnovers on 55.6% of opponent drives. The Giants are implied for only 16.5 points, providing 0.7 projected bracket points. Projects for 2.3 sacks, 0.9 INTs, and 0.2 fumbles. Weather factor: Windy (10 mph, g27). Defense enters healthy with no key starters ruled out."
     },
     {
       "Offense": "Jets (NYJ)",
@@ -3503,11 +3503,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 19.8,
       "Def_Spread": 3.0,
       "Proj_Sacks": 4.5,
-      "Proj_INTs": 0.2,
+      "Proj_INTs": 0.4,
       "Proj_Fumbles": 0.6,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 5.7,
-      "Predicted_Floor": 2.5,
+      "Proj_Fantasy_Pts": 6.0,
+      "Predicted_Floor": 2.6,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -3630,7 +3630,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 12.5,
       "Gametime_Weather": "Clear / Mild (52\u00b0F, 8mph)",
       "Streamer_Tier": "Speculative",
-      "Current_Week_Rationale": "Volume turnover Speculative target (5.7 proj pts). Facing Geno Smith, who converts 32.4% of pressures into sacks. DEN features a 28.2% pressure rate and 0.004 Def Pass EPA (76.3 DQI). They force turnovers on 53.8% of opponent drives. The Jets are implied for 19.8 points (0.0 bracket points). Projects for 4.5 sacks, 0.2 INTs, and 0.6 fumbles. Defense enters healthy with no key starters ruled out."
+      "Current_Week_Rationale": "Volume turnover Speculative target (6.0 proj pts). Facing Geno Smith, who converts 32.4% of pressures into sacks. DEN features a 28.2% pressure rate and 0.004 Def Pass EPA (76.3 DQI). They force turnovers on 53.8% of opponent drives. The Jets are implied for 19.8 points (0.0 bracket points). Projects for 4.5 sacks, 0.4 INTs, and 0.6 fumbles. Defense enters healthy with no key starters ruled out."
     },
     {
       "Offense": "Eagles (PHI)",
@@ -3656,11 +3656,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 22.8,
       "Def_Spread": -3.0,
       "Proj_Sacks": 5.0,
-      "Proj_INTs": 0.5,
+      "Proj_INTs": 0.6,
       "Proj_Fumbles": 0.5,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 6.5,
-      "Predicted_Floor": 2.9,
+      "Proj_Fantasy_Pts": 6.7,
+      "Predicted_Floor": 3.0,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -3783,7 +3783,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 15.8,
       "Gametime_Weather": "Clear / Breezy (54\u00b0F, 9mph, g20)",
       "Streamer_Tier": "Speculative",
-      "Current_Week_Rationale": "High-upside Speculative matchup attacking a backup QB (6.5 proj pts). Facing backup Joe Milton III (Hurts on IR), who converts an elevated 44.4% of pressures to sacks (S/P%) while holding the ball for 3.18s (TTT). IND features a 21.4% pressure rate and 0.075 Def Pass EPA (72.2 DQI). Their 3rd-down defense is stout, halting 70.6% of attempts. The Eagles are implied for 22.8 points (0.0 bracket points). Projects for 5.0 sacks, 0.5 INTs, and 0.5 fumbles. Weather factor: Clear / Breezy (54\u00b0F, 9mph, g20). Note defensive injuries: A. Key (DE - Ankle, DNP)."
+      "Current_Week_Rationale": "High-upside Speculative matchup attacking a backup QB (6.7 proj pts). Facing backup Joe Milton III (Hurts on IR), who converts an elevated 44.4% of pressures to sacks (S/P%) while holding the ball for 3.18s (TTT). IND features a 21.4% pressure rate and 0.075 Def Pass EPA (72.2 DQI). Their 3rd-down defense is stout, halting 70.6% of attempts. The Eagles are implied for 22.8 points (0.0 bracket points). Projects for 5.0 sacks, 0.6 INTs, and 0.5 fumbles. Weather factor: Clear / Breezy (54\u00b0F, 9mph, g20). Note defensive injuries: A. Key (DE - Ankle, DNP)."
     },
     {
       "Offense": "Steelers (PIT)",
@@ -3809,11 +3809,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 16.0,
       "Def_Spread": 6.5,
       "Proj_Sacks": 1.3,
-      "Proj_INTs": 0.2,
+      "Proj_INTs": 0.5,
       "Proj_Fumbles": 0.2,
       "Exp_Bracket": 1.1,
-      "Proj_Fantasy_Pts": 3.0,
-      "Predicted_Floor": 1.2,
+      "Proj_Fantasy_Pts": 3.5,
+      "Predicted_Floor": 1.3,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -3936,7 +3936,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 12.5,
       "Gametime_Weather": "Windy (11 mph, g26)",
       "Streamer_Tier": "Avoid",
-      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.0 proj pts). Facing backup Mason Rudolph (Rodgers released), who converts an elevated 33.3% of pressures to sacks (S/P%). JAX features a 18.4% pressure rate and -0.046 Def Pass EPA (80.8 DQI). Their 3rd-down defense is stout, halting 70.8% of attempts. The Steelers are implied for only 16.0 points, providing 1.1 projected bracket points. Projects for 1.3 sacks, 0.2 INTs, and 0.2 fumbles. Weather factor: Windy (11 mph, g26). Defense enters healthy with no key starters ruled out."
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.5 proj pts). Facing backup Mason Rudolph (Rodgers released), who converts an elevated 33.3% of pressures to sacks (S/P%). JAX features a 18.4% pressure rate and -0.046 Def Pass EPA (80.8 DQI). Their 3rd-down defense is stout, halting 70.8% of attempts. The Steelers are implied for only 16.0 points, providing 1.1 projected bracket points. Projects for 1.3 sacks, 0.5 INTs, and 0.2 fumbles. Weather factor: Windy (11 mph, g26). Defense enters healthy with no key starters ruled out."
     },
     {
       "Offense": "Seahawks (SEA)",
@@ -3962,10 +3962,10 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 24.0,
       "Def_Spread": -7.5,
       "Proj_Sacks": 2.2,
-      "Proj_INTs": 0.8,
+      "Proj_INTs": 0.7,
       "Proj_Fumbles": 0.0,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 3.4,
+      "Proj_Fantasy_Pts": 3.3,
       "Predicted_Floor": 1.5,
       "Runway_W10_W12": [
         {
@@ -4089,7 +4089,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 17.1,
       "Gametime_Weather": "Windy (10 mph, g27)",
       "Streamer_Tier": "Avoid",
-      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.4 proj pts). Facing Sam Darnold, who converts an elevated 41.9% of pressures to sacks (S/P%). NYG features a 18.0% pressure rate and 0.049 Def Pass EPA (69.9 DQI). They force turnovers on 51.7% of opponent drives. The Seahawks are implied for 24.0 points (0.0 bracket points). Projects for 2.2 sacks, 0.8 INTs, and 0.0 fumbles. Weather factor: Windy (10 mph, g27). Note defensive injuries: Tremaine Edmunds (LB - IR), C. Hood (CB - Concussion, DNP)."
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.3 proj pts). Facing Sam Darnold, who converts an elevated 41.9% of pressures to sacks (S/P%). NYG features a 18.0% pressure rate and 0.049 Def Pass EPA (69.9 DQI). They force turnovers on 51.7% of opponent drives. The Seahawks are implied for 24.0 points (0.0 bracket points). Projects for 2.2 sacks, 0.7 INTs, and 0.0 fumbles. Weather factor: Windy (10 mph, g27). Note defensive injuries: Tremaine Edmunds (LB - IR), C. Hood (CB - Concussion, DNP)."
     },
     {
       "Offense": "49ers (SF)",
@@ -4115,11 +4115,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 26.0,
       "Def_Spread": -5.5,
       "Proj_Sacks": 2.7,
-      "Proj_INTs": 0.5,
+      "Proj_INTs": 0.8,
       "Proj_Fumbles": 0.2,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 3.8,
-      "Predicted_Floor": 1.7,
+      "Proj_Fantasy_Pts": 4.2,
+      "Predicted_Floor": 1.8,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -4242,7 +4242,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 16.7,
       "Gametime_Weather": "Clear / Mild (58\u00b0F, 3mph)",
       "Streamer_Tier": "Avoid",
-      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.8 proj pts). Facing Brock Purdy, who converts an elevated 33.3% of pressures to sacks (S/P%) while holding the ball for 3.03s (TTT). The 49ers enter in strong offensive form (+0.411 Pass EPA over their last 4 games). LA features a 15.8% pressure rate and -0.062 Def Pass EPA (78.7 DQI). Their 3rd-down defense is stout, halting 71.2% of attempts. The 49ers are implied for 26.0 points (0.0 bracket points). Projects for 2.7 sacks, 0.5 INTs, and 0.2 fumbles. Note defensive injuries: M. Garrett (LB - Hamstring, DNP), O. Speights (LB - Knee, DNP)."
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (4.2 proj pts). Facing Brock Purdy, who converts an elevated 33.3% of pressures to sacks (S/P%) while holding the ball for 3.03s (TTT). The 49ers enter in strong offensive form (+0.411 Pass EPA over their last 4 games). LA features a 15.8% pressure rate and -0.062 Def Pass EPA (78.7 DQI). Their 3rd-down defense is stout, halting 71.2% of attempts. The 49ers are implied for 26.0 points (0.0 bracket points). Projects for 2.7 sacks, 0.8 INTs, and 0.2 fumbles. Note defensive injuries: M. Garrett (LB - Hamstring, DNP), O. Speights (LB - Knee, DNP)."
     },
     {
       "Offense": "Buccaneers (TB)",
@@ -4268,11 +4268,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 20.5,
       "Def_Spread": 2.5,
       "Proj_Sacks": 5.1,
-      "Proj_INTs": 0.5,
+      "Proj_INTs": 0.7,
       "Proj_Fumbles": 0.1,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 6.0,
-      "Predicted_Floor": 3.0,
+      "Proj_Fantasy_Pts": 6.3,
+      "Predicted_Floor": 3.1,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -4395,7 +4395,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 14.1,
       "Gametime_Weather": "Clear / Breezy (54\u00b0F, 10mph, g18)",
       "Streamer_Tier": "Speculative",
-      "Current_Week_Rationale": "Intriguing Speculative streamer (6.0 proj pts). Facing Baker Mayfield, who converts an elevated 40.0% of pressures to sacks (S/P%). BAL features a 25.0% pressure rate and 0.064 Def Pass EPA (75.9 DQI). They force turnovers on 38.5% of opponent drives. The Buccaneers are implied for 20.5 points (0.0 bracket points). Projects for 5.1 sacks, 0.5 INTs, and 0.1 fumbles. Weather factor: Clear / Breezy (54\u00b0F, 10mph, g18). Note defensive injuries: T. Hendrickson (LB - Elbow, DNP)."
+      "Current_Week_Rationale": "Intriguing Speculative streamer (6.3 proj pts). Facing Baker Mayfield, who converts an elevated 40.0% of pressures to sacks (S/P%). BAL features a 25.0% pressure rate and 0.064 Def Pass EPA (75.9 DQI). They force turnovers on 38.5% of opponent drives. The Buccaneers are implied for 20.5 points (0.0 bracket points). Projects for 5.1 sacks, 0.7 INTs, and 0.1 fumbles. Weather factor: Clear / Breezy (54\u00b0F, 10mph, g18). Note defensive injuries: T. Hendrickson (LB - Elbow, DNP)."
     },
     {
       "Offense": "Titans (TEN)",
@@ -4782,11 +4782,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 16.2,
       "Def_Spread": 3.0,
       "Proj_Sacks": 2.8,
-      "Proj_INTs": 1.1,
+      "Proj_INTs": 1.0,
       "Proj_Fumbles": 0.3,
       "Exp_Bracket": 0.9,
-      "Proj_Fantasy_Pts": 5.8,
-      "Predicted_Floor": 2.3,
+      "Proj_Fantasy_Pts": 5.7,
+      "Predicted_Floor": 2.2,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -4909,7 +4909,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": "-",
       "Gametime_Weather": "Windy (15 mph, g34)",
       "Streamer_Tier": "Speculative",
-      "Current_Week_Rationale": "High-upside Speculative matchup attacking a backup QB (5.8 proj pts). Facing backup Andy Dalton (Penix shoulder IR), who converts an elevated 38.9% of pressures to sacks (S/P%). The Falcons passing attack is struggling at -0.219 Pass EPA over their last 4 games. CLE features a 26.4% pressure rate and -0.018 Def Pass EPA (81.2 DQI). They force turnovers on 56.0% of opponent drives. The Falcons are implied for only 16.2 points, providing 0.9 projected bracket points. Projects for 2.8 sacks, 1.1 INTs, and 0.3 fumbles. Weather factor: Windy (15 mph, g34). Note defensive injuries: M. Graham (DT - Shoulder, DNP), T. Pride Jr. (CB - Concussion, DNP)."
+      "Current_Week_Rationale": "High-upside Speculative matchup attacking a backup QB (5.7 proj pts). Facing backup Andy Dalton (Penix shoulder IR), who converts an elevated 38.9% of pressures to sacks (S/P%). The Falcons passing attack is struggling at -0.219 Pass EPA over their last 4 games. CLE features a 26.4% pressure rate and -0.018 Def Pass EPA (81.2 DQI). They force turnovers on 56.0% of opponent drives. The Falcons are implied for only 16.2 points, providing 0.9 projected bracket points. Projects for 2.8 sacks, 1.0 INTs, and 0.3 fumbles. Weather factor: Windy (15 mph, g34). Note defensive injuries: M. Graham (DT - Shoulder, DNP), T. Pride Jr. (CB - Concussion, DNP)."
     },
     {
       "Offense": "Ravens (BAL)",
@@ -4935,11 +4935,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 23.0,
       "Def_Spread": -2.5,
       "Proj_Sacks": 0.8,
-      "Proj_INTs": 2.2,
+      "Proj_INTs": 1.4,
       "Proj_Fumbles": 0.5,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 4.9,
-      "Predicted_Floor": 1.2,
+      "Proj_Fantasy_Pts": 3.7,
+      "Predicted_Floor": 0.9,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -5061,8 +5061,8 @@ window.DEFENSE_DATA = {
       "NGS_TTT": 2.84,
       "NGS_Agg%": 20.1,
       "Gametime_Weather": "Clear / Breezy (54\u00b0F, 10mph, g18)",
-      "Streamer_Tier": "Neutral",
-      "Current_Week_Rationale": "Balanced Neutral matchup (4.9 proj pts). Facing backup Jacoby Brissett (Lamar out), who avoids sacks effectively with an NFL-low 17.9% sack-per-pressure rate (S/P%) (20.1% Agg% into tight windows). TB features a 18.9% pressure rate and -0.057 Def Pass EPA (79.5 DQI). They force turnovers on 88.0% of opponent drives. The Ravens are implied for 23.0 points (0.0 bracket points). Projects for 0.8 sacks, 2.2 INTs, and 0.5 fumbles. Weather factor: Clear / Breezy (54\u00b0F, 10mph, g18). Note defensive injuries: A. Winfield Jr. (S - Ankle, DNP)."
+      "Streamer_Tier": "Avoid",
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.7 proj pts). Facing backup Jacoby Brissett (Lamar out), who avoids sacks effectively with an NFL-low 17.9% sack-per-pressure rate (S/P%) (20.1% Agg% into tight windows). TB features a 18.9% pressure rate and -0.057 Def Pass EPA (79.5 DQI). They force turnovers on 88.0% of opponent drives. The Ravens are implied for 23.0 points (0.0 bracket points). Projects for 0.8 sacks, 1.4 INTs, and 0.5 fumbles. Weather factor: Clear / Breezy (54\u00b0F, 10mph, g18). Note defensive injuries: A. Winfield Jr. (S - Ankle, DNP)."
     },
     {
       "Offense": "Bills (BUF)",
@@ -5088,11 +5088,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 26.0,
       "Def_Spread": -2.5,
       "Proj_Sacks": 2.0,
-      "Proj_INTs": 3.2,
+      "Proj_INTs": 1.7,
       "Proj_Fumbles": 0.3,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 7.3,
-      "Predicted_Floor": 2.2,
+      "Proj_Fantasy_Pts": 5.0,
+      "Predicted_Floor": 1.7,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -5214,8 +5214,8 @@ window.DEFENSE_DATA = {
       "NGS_TTT": 2.89,
       "NGS_Agg%": 13.6,
       "Gametime_Weather": "Freezing (28\u00b0F)",
-      "Streamer_Tier": "Priority",
-      "Current_Week_Rationale": "Elite high-floor Priority streamer (7.3 proj pts, 2.2 floor). Facing Josh Allen, who converts an elevated 33.3% of pressures to sacks (S/P%). GB features a 21.9% pressure rate and -0.034 Def Pass EPA (77.9 DQI). They force turnovers on 88.9% of opponent drives. The Bills are implied for 26.0 points (0.0 bracket points). Projects for 2.0 sacks, 3.2 INTs, and 0.3 fumbles. Note defensive injuries: Javon Hargrave (DL - IR), L. Van Ness (LB - Toe, DNP)."
+      "Streamer_Tier": "Neutral",
+      "Current_Week_Rationale": "Balanced Neutral matchup (5.0 proj pts). Facing Josh Allen, who converts an elevated 33.3% of pressures to sacks (S/P%). GB features a 21.9% pressure rate and -0.034 Def Pass EPA (77.9 DQI). They force turnovers on 88.9% of opponent drives. The Bills are implied for 26.0 points (0.0 bracket points). Projects for 2.0 sacks, 1.7 INTs, and 0.3 fumbles. Note defensive injuries: Javon Hargrave (DL - IR), L. Van Ness (LB - Toe, DNP)."
     },
     {
       "Offense": "Panthers (CAR)",
@@ -5241,11 +5241,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 25.5,
       "Def_Spread": -5.5,
       "Proj_Sacks": 3.2,
-      "Proj_INTs": 0.2,
+      "Proj_INTs": 0.5,
       "Proj_Fumbles": 0.1,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 3.7,
-      "Predicted_Floor": 1.8,
+      "Proj_Fantasy_Pts": 4.1,
+      "Predicted_Floor": 1.9,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -5368,7 +5368,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 13.1,
       "Gametime_Weather": "Clear / Mild (55\u00b0F, 5mph)",
       "Streamer_Tier": "Avoid",
-      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.7 proj pts). Facing Bryce Young, who converts 28.2% of pressures into sacks. NO features a 22.9% pressure rate and 0.078 Def Pass EPA (71.6 DQI). They force turnovers on 40.0% of opponent drives. The Panthers are implied for 25.5 points (0.0 bracket points). Projects for 3.2 sacks, 0.2 INTs, and 0.1 fumbles. Note defensive injuries: M. Emerson (CB - Shin, DNP)."
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (4.1 proj pts). Facing Bryce Young, who converts 28.2% of pressures into sacks. NO features a 22.9% pressure rate and 0.078 Def Pass EPA (71.6 DQI). They force turnovers on 40.0% of opponent drives. The Panthers are implied for 25.5 points (0.0 bracket points). Projects for 3.2 sacks, 0.5 INTs, and 0.1 fumbles. Note defensive injuries: M. Emerson (CB - Shin, DNP)."
     },
     {
       "Offense": "Bears (CHI)",
@@ -5394,11 +5394,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 28.0,
       "Def_Spread": -15.5,
       "Proj_Sacks": 1.7,
-      "Proj_INTs": 1.9,
+      "Proj_INTs": 1.3,
       "Proj_Fumbles": 0.3,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 5.0,
-      "Predicted_Floor": 1.6,
+      "Proj_Fantasy_Pts": 4.1,
+      "Predicted_Floor": 1.4,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -5520,8 +5520,8 @@ window.DEFENSE_DATA = {
       "NGS_TTT": 3.23,
       "NGS_Agg%": 12.5,
       "Gametime_Weather": "Windy (20 mph, g26)",
-      "Streamer_Tier": "Speculative",
-      "Current_Week_Rationale": "Volume turnover Speculative target (5.0 proj pts). Facing Caleb Williams, who converts an elevated 33.3% of pressures to sacks (S/P%) while holding the ball for 3.23s (TTT). MIA features a 19.5% pressure rate and 0.169 Def Pass EPA (65.6 DQI). They force turnovers on 46.2% of opponent drives. The Bears are implied for 28.0 points (0.0 bracket points). Projects for 1.7 sacks, 1.9 INTs, and 0.3 fumbles. Weather factor: Windy (20 mph, g26). Defense enters healthy with no key starters ruled out."
+      "Streamer_Tier": "Avoid",
+      "Current_Week_Rationale": "Severe high-scoring risk matchup to Avoid (4.1 proj pts). Facing Caleb Williams, who converts an elevated 33.3% of pressures to sacks (S/P%) while holding the ball for 3.23s (TTT). MIA features a 19.5% pressure rate and 0.169 Def Pass EPA (65.6 DQI). They force turnovers on 46.2% of opponent drives. The Bears are implied for 28.0 points (0.0 bracket points). Projects for 1.7 sacks, 1.3 INTs, and 0.3 fumbles. Weather factor: Windy (20 mph, g26). Defense enters healthy with no key starters ruled out."
     },
     {
       "Offense": "Bengals (CIN)",
@@ -5547,11 +5547,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 22.5,
       "Def_Spread": 2.5,
       "Proj_Sacks": 3.4,
-      "Proj_INTs": 0.3,
+      "Proj_INTs": 0.6,
       "Proj_Fumbles": 0.1,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 4.0,
-      "Predicted_Floor": 2.0,
+      "Proj_Fantasy_Pts": 4.5,
+      "Predicted_Floor": 2.1,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -5674,7 +5674,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 15.1,
       "Gametime_Weather": "Clear / Breezy (51\u00b0F, 5mph, g22)",
       "Streamer_Tier": "Avoid",
-      "Current_Week_Rationale": "Unfavorable matchup to Avoid (4.0 proj pts). Facing Joe Burrow, who converts 25.0% of pressures into sacks. KC features a 18.8% pressure rate and -0.094 Def Pass EPA (78.2 DQI). They force turnovers on 57.7% of opponent drives. The Bengals are implied for 22.5 points (0.0 bracket points). Projects for 3.4 sacks, 0.3 INTs, and 0.1 fumbles. Weather factor: Clear / Breezy (51\u00b0F, 5mph, g22). Defense enters healthy with no key starters ruled out."
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (4.5 proj pts). Facing Joe Burrow, who converts 25.0% of pressures into sacks. KC features a 18.8% pressure rate and -0.094 Def Pass EPA (78.2 DQI). They force turnovers on 57.7% of opponent drives. The Bengals are implied for 22.5 points (0.0 bracket points). Projects for 3.4 sacks, 0.6 INTs, and 0.1 fumbles. Weather factor: Clear / Breezy (51\u00b0F, 5mph, g22). Defense enters healthy with no key starters ruled out."
     },
     {
       "Offense": "Browns (CLE)",
@@ -5700,11 +5700,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 19.2,
       "Def_Spread": -3.0,
       "Proj_Sacks": 2.4,
-      "Proj_INTs": 0.3,
+      "Proj_INTs": 0.5,
       "Proj_Fumbles": 0.0,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 2.9,
-      "Predicted_Floor": 1.4,
+      "Proj_Fantasy_Pts": 3.2,
+      "Predicted_Floor": 1.5,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -5827,7 +5827,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": "-",
       "Gametime_Weather": "Windy (15 mph, g34)",
       "Streamer_Tier": "Avoid",
-      "Current_Week_Rationale": "Unfavorable matchup to Avoid (2.9 proj pts). Facing backup Shedeur Sanders (Watson out for season), who converts an elevated 36.8% of pressures to sacks (S/P%). ATL features a 23.4% pressure rate and 0.077 Def Pass EPA (73.6 DQI). They force turnovers on 37.0% of opponent drives. The Browns are implied for 19.2 points (0.0 bracket points). Projects for 2.4 sacks, 0.3 INTs, and 0.0 fumbles. Weather factor: Windy (15 mph, g34). Note defensive injuries: Samson Ebukam (DL - IR), L. London (DT - Hip, DNP), B. Bowman Jr. (CB - Hamstring, DNP)."
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.2 proj pts). Facing backup Shedeur Sanders (Watson out for season), who converts an elevated 36.8% of pressures to sacks (S/P%). ATL features a 23.4% pressure rate and 0.077 Def Pass EPA (73.6 DQI). They force turnovers on 37.0% of opponent drives. The Browns are implied for 19.2 points (0.0 bracket points). Projects for 2.4 sacks, 0.5 INTs, and 0.0 fumbles. Weather factor: Windy (15 mph, g34). Note defensive injuries: Samson Ebukam (DL - IR), L. London (DT - Hip, DNP), B. Bowman Jr. (CB - Hamstring, DNP)."
     },
     {
       "Offense": "Cowboys (DAL)",
@@ -5906,11 +5906,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 22.8,
       "Def_Spread": -3.0,
       "Proj_Sacks": 2.4,
-      "Proj_INTs": 1.1,
+      "Proj_INTs": 0.9,
       "Proj_Fumbles": 0.2,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 4.4,
-      "Predicted_Floor": 1.7,
+      "Proj_Fantasy_Pts": 4.1,
+      "Predicted_Floor": 1.6,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -6033,7 +6033,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 10.5,
       "Gametime_Weather": "Clear / Mild (52\u00b0F, 8mph)",
       "Streamer_Tier": "Avoid",
-      "Current_Week_Rationale": "Unfavorable matchup to Avoid (4.4 proj pts). Facing Bo Nix, who converts 31.6% of pressures into sacks. NYJ features a 23.2% pressure rate and 0.093 Def Pass EPA (75.2 DQI). They force turnovers on 50.0% of opponent drives. The Broncos are implied for 22.8 points (0.0 bracket points). Projects for 2.4 sacks, 1.1 INTs, and 0.2 fumbles. Defense enters healthy with no key starters ruled out."
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (4.1 proj pts). Facing Bo Nix, who converts 31.6% of pressures into sacks. NYJ features a 23.2% pressure rate and 0.093 Def Pass EPA (75.2 DQI). They force turnovers on 50.0% of opponent drives. The Broncos are implied for 22.8 points (0.0 bracket points). Projects for 2.4 sacks, 0.9 INTs, and 0.2 fumbles. Defense enters healthy with no key starters ruled out."
     },
     {
       "Offense": "Lions (DET)",
@@ -6059,11 +6059,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 31.5,
       "Def_Spread": -9.5,
       "Proj_Sacks": 0.8,
-      "Proj_INTs": 0.3,
+      "Proj_INTs": 0.5,
       "Proj_Fumbles": 0.0,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 1.3,
-      "Predicted_Floor": 0.5,
+      "Proj_Fantasy_Pts": 1.6,
+      "Predicted_Floor": 0.6,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -6186,7 +6186,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 14.6,
       "Gametime_Weather": "Dome (Indoors)",
       "Streamer_Tier": "Avoid",
-      "Current_Week_Rationale": "Severe high-scoring risk matchup to Avoid (1.3 proj pts). Facing Jared Goff, who converts 21.4% of pressures into sacks. TEN features a 17.6% pressure rate and 0.214 Def Pass EPA (65.7 DQI). They force turnovers on 48.1% of opponent drives. The Lions are implied for 31.5 points (0.0 bracket points). Projects for 0.8 sacks, 0.3 INTs, and 0.0 fumbles. Indoors in dome conditions. Note defensive injuries: J. Franklin-Myers (DE - Back, DNP), T. Jones (DE - Hamstring, DNP)."
+      "Current_Week_Rationale": "Severe high-scoring risk matchup to Avoid (1.6 proj pts). Facing Jared Goff, who converts 21.4% of pressures into sacks. TEN features a 17.6% pressure rate and 0.214 Def Pass EPA (65.7 DQI). They force turnovers on 48.1% of opponent drives. The Lions are implied for 31.5 points (0.0 bracket points). Projects for 0.8 sacks, 0.5 INTs, and 0.0 fumbles. Indoors in dome conditions. Note defensive injuries: J. Franklin-Myers (DE - Back, DNP), T. Jones (DE - Hamstring, DNP)."
     },
     {
       "Offense": "Packers (GB)",
@@ -6365,10 +6365,10 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 23.8,
       "Def_Spread": -3.0,
       "Proj_Sacks": 1.8,
-      "Proj_INTs": 1.3,
+      "Proj_INTs": 1.1,
       "Proj_Fumbles": 0.0,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 3.8,
+      "Proj_Fantasy_Pts": 3.5,
       "Predicted_Floor": 1.4,
       "Runway_W10_W12": [
         {
@@ -6492,7 +6492,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 18.9,
       "Gametime_Weather": "Clear / Breezy (53\u00b0F, 10mph, g21)",
       "Streamer_Tier": "Avoid",
-      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.8 proj pts). Facing C.J. Stroud, who converts an elevated 34.4% of pressures to sacks (S/P%). WAS features a 19.7% pressure rate and 0.075 Def Pass EPA (72.7 DQI). They force turnovers on 80.0% of opponent drives. The Texans are implied for 23.8 points (0.0 bracket points). Projects for 1.8 sacks, 1.3 INTs, and 0.0 fumbles. Weather factor: Clear / Breezy (53\u00b0F, 10mph, g21). Note defensive injuries: Daron Payne (DL - IR), F. Luvu (LB - Illness, DNP), A. Robertson (CB - Ankle, DNP)."
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.5 proj pts). Facing C.J. Stroud, who converts an elevated 34.4% of pressures to sacks (S/P%). WAS features a 19.7% pressure rate and 0.075 Def Pass EPA (72.7 DQI). They force turnovers on 80.0% of opponent drives. The Texans are implied for 23.8 points (0.0 bracket points). Projects for 1.8 sacks, 1.1 INTs, and 0.0 fumbles. Weather factor: Clear / Breezy (53\u00b0F, 10mph, g21). Note defensive injuries: Daron Payne (DL - IR), F. Luvu (LB - Illness, DNP), A. Robertson (CB - Ankle, DNP)."
     },
     {
       "Offense": "Colts (IND)",
@@ -6671,11 +6671,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 22.5,
       "Def_Spread": -6.5,
       "Proj_Sacks": 1.4,
-      "Proj_INTs": 1.4,
+      "Proj_INTs": 1.1,
       "Proj_Fumbles": 0.2,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 3.8,
-      "Predicted_Floor": 1.3,
+      "Proj_Fantasy_Pts": 3.4,
+      "Predicted_Floor": 1.2,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -6798,7 +6798,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 17.3,
       "Gametime_Weather": "Windy (11 mph, g26)",
       "Streamer_Tier": "Avoid",
-      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.8 proj pts). Facing Trevor Lawrence, who converts 22.6% of pressures into sacks. PIT features a 20.8% pressure rate and -0.020 Def Pass EPA (80.4 DQI). They force turnovers on 63.0% of opponent drives. The Jaguars are implied for 22.5 points (0.0 bracket points). Projects for 1.4 sacks, 1.4 INTs, and 0.2 fumbles. Weather factor: Windy (11 mph, g26). Defense enters healthy with no key starters ruled out."
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.4 proj pts). Facing Trevor Lawrence, who converts 22.6% of pressures into sacks. PIT features a 20.8% pressure rate and -0.020 Def Pass EPA (80.4 DQI). They force turnovers on 63.0% of opponent drives. The Jaguars are implied for 22.5 points (0.0 bracket points). Projects for 1.4 sacks, 1.1 INTs, and 0.2 fumbles. Weather factor: Windy (11 mph, g26). Defense enters healthy with no key starters ruled out."
     },
     {
       "Offense": "Chiefs (KC)",
@@ -6824,11 +6824,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 25.0,
       "Def_Spread": -2.5,
       "Proj_Sacks": 0.8,
-      "Proj_INTs": 0.2,
+      "Proj_INTs": 0.4,
       "Proj_Fumbles": 0.0,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 1.1,
-      "Predicted_Floor": 0.5,
+      "Proj_Fantasy_Pts": 1.4,
+      "Predicted_Floor": 0.6,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -6951,7 +6951,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 10.5,
       "Gametime_Weather": "Clear / Breezy (51\u00b0F, 5mph, g22)",
       "Streamer_Tier": "Avoid",
-      "Current_Week_Rationale": "Low-ceiling matchup firmly in the Avoid tier (1.1 proj pts). Facing Patrick Mahomes, who avoids sacks effectively with an NFL-low 13.6% sack-per-pressure rate (S/P%). The Chiefs enter in strong offensive form (+0.274 Pass EPA over their last 4 games). CIN features a 21.2% pressure rate and 0.033 Def Pass EPA (75.9 DQI). They force turnovers on 58.3% of opponent drives. The Chiefs are implied for 25.0 points (0.0 bracket points). Projects for 0.8 sacks, 0.2 INTs, and 0.0 fumbles. Weather factor: Clear / Breezy (51\u00b0F, 5mph, g22). Defense enters healthy with no key starters ruled out."
+      "Current_Week_Rationale": "Low-ceiling matchup firmly in the Avoid tier (1.4 proj pts). Facing Patrick Mahomes, who avoids sacks effectively with an NFL-low 13.6% sack-per-pressure rate (S/P%). The Chiefs enter in strong offensive form (+0.274 Pass EPA over their last 4 games). CIN features a 21.2% pressure rate and 0.033 Def Pass EPA (75.9 DQI). They force turnovers on 58.3% of opponent drives. The Chiefs are implied for 25.0 points (0.0 bracket points). Projects for 0.8 sacks, 0.4 INTs, and 0.0 fumbles. Weather factor: Clear / Breezy (51\u00b0F, 5mph, g22). Defense enters healthy with no key starters ruled out."
     },
     {
       "Offense": "Rams (LA)",
@@ -6977,11 +6977,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 20.5,
       "Def_Spread": 5.5,
       "Proj_Sacks": 1.9,
-      "Proj_INTs": 1.3,
+      "Proj_INTs": 0.9,
       "Proj_Fumbles": 0.1,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 4.0,
-      "Predicted_Floor": 1.5,
+      "Proj_Fantasy_Pts": 3.4,
+      "Predicted_Floor": 1.4,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -7104,7 +7104,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 13.4,
       "Gametime_Weather": "Clear / Mild (58\u00b0F, 3mph)",
       "Streamer_Tier": "Avoid",
-      "Current_Week_Rationale": "Unfavorable matchup to Avoid (4.0 proj pts). Facing Matthew Stafford, who converts 25.9% of pressures into sacks. SF features a 21.8% pressure rate and 0.006 Def Pass EPA (78.1 DQI). They force turnovers on 75.0% of opponent drives. The Rams are implied for 20.5 points (0.0 bracket points). Projects for 1.9 sacks, 1.3 INTs, and 0.1 fumbles. Defense enters healthy with no key starters ruled out."
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.4 proj pts). Facing Matthew Stafford, who converts 25.9% of pressures into sacks. SF features a 21.8% pressure rate and 0.006 Def Pass EPA (78.1 DQI). They force turnovers on 75.0% of opponent drives. The Rams are implied for 20.5 points (0.0 bracket points). Projects for 1.9 sacks, 0.9 INTs, and 0.1 fumbles. Defense enters healthy with no key starters ruled out."
     },
     {
       "Offense": "Chargers (LAC)",
@@ -7283,11 +7283,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 23.2,
       "Def_Spread": -3.0,
       "Proj_Sacks": 2.5,
-      "Proj_INTs": 1.1,
+      "Proj_INTs": 0.9,
       "Proj_Fumbles": 0.4,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 4.8,
-      "Predicted_Floor": 1.8,
+      "Proj_Fantasy_Pts": 4.5,
+      "Predicted_Floor": 1.7,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -7410,7 +7410,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": "-",
       "Gametime_Weather": "Dome (Indoors)",
       "Streamer_Tier": "Neutral",
-      "Current_Week_Rationale": "Balanced Neutral matchup (4.8 proj pts). Facing backup Fernando Mendoza (Rookie starter), who converts 32.7% of pressures into sacks. The Raiders have surrendered an elevated 44 fantasy points to opposing defenses over their last 4 games. LAC features a 19.8% pressure rate and 0.112 Def Pass EPA (71.8 DQI). They force turnovers on 59.3% of opponent drives. The Raiders are implied for 23.2 points (0.0 bracket points). Projects for 2.5 sacks, 1.1 INTs, and 0.4 fumbles. Indoors in dome conditions. Note defensive injuries: Derwin James (DB - IR)."
+      "Current_Week_Rationale": "Balanced Neutral matchup (4.5 proj pts). Facing backup Fernando Mendoza (Rookie starter), who converts 32.7% of pressures into sacks. The Raiders have surrendered an elevated 44 fantasy points to opposing defenses over their last 4 games. LAC features a 19.8% pressure rate and 0.112 Def Pass EPA (71.8 DQI). They force turnovers on 59.3% of opponent drives. The Raiders are implied for 23.2 points (0.0 bracket points). Projects for 2.5 sacks, 0.9 INTs, and 0.4 fumbles. Indoors in dome conditions. Note defensive injuries: Derwin James (DB - IR)."
     },
     {
       "Offense": "Dolphins (MIA)",
@@ -7436,11 +7436,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 12.5,
       "Def_Spread": 15.5,
       "Proj_Sacks": 4.1,
-      "Proj_INTs": 1.6,
+      "Proj_INTs": 1.2,
       "Proj_Fumbles": 0.3,
       "Exp_Bracket": 3.6,
-      "Proj_Fantasy_Pts": 10.6,
-      "Predicted_Floor": 4.3,
+      "Proj_Fantasy_Pts": 10.0,
+      "Predicted_Floor": 4.1,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -7563,7 +7563,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 22.3,
       "Gametime_Weather": "Windy (20 mph, g26)",
       "Streamer_Tier": "Priority",
-      "Current_Week_Rationale": "Uncontested #1 Priority smash play (10.6 proj pts, 4.3 floor). Facing backup Kyle McCord (Willis on IR), who converts 32.6% of pressures into sacks (22.3% Agg% into tight windows). The Dolphins passing attack is struggling at -0.262 Pass EPA over their last 4 games. CHI features a 24.1% pressure rate and -0.070 Def Pass EPA (84.7 DQI). Their 3rd-down defense is stout, halting 76.0% of attempts. The Dolphins are implied for only 12.5 points, providing 3.6 projected bracket points. Projects for 4.1 sacks, 1.6 INTs, and 0.3 fumbles. Weather factor: Windy (20 mph, g26). Note defensive injuries: J. Blackwell (CB - Ankle, DNP)."
+      "Current_Week_Rationale": "Uncontested #1 Priority smash play (10.0 proj pts, 4.1 floor). Facing backup Kyle McCord (Willis on IR), who converts 32.6% of pressures into sacks (22.3% Agg% into tight windows). The Dolphins passing attack is struggling at -0.262 Pass EPA over their last 4 games. CHI features a 24.1% pressure rate and -0.070 Def Pass EPA (84.7 DQI). Their 3rd-down defense is stout, halting 76.0% of attempts. The Dolphins are implied for only 12.5 points, providing 3.6 projected bracket points. Projects for 4.1 sacks, 1.2 INTs, and 0.3 fumbles. Weather factor: Windy (20 mph, g26). Note defensive injuries: J. Blackwell (CB - Ankle, DNP)."
     },
     {
       "Offense": "Vikings (MIN)",
@@ -7589,11 +7589,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 22.0,
       "Def_Spread": -4.5,
       "Proj_Sacks": 1.3,
-      "Proj_INTs": 1.4,
+      "Proj_INTs": 1.1,
       "Proj_Fumbles": 0.2,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 3.7,
-      "Predicted_Floor": 1.2,
+      "Proj_Fantasy_Pts": 3.3,
+      "Predicted_Floor": 1.1,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -7716,7 +7716,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 19.3,
       "Gametime_Weather": "Clear / Mild (35\u00b0F, 6mph)",
       "Streamer_Tier": "Avoid",
-      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.7 proj pts). Facing Kirk Cousins, who converts 23.3% of pressures into sacks. NE features a 21.3% pressure rate and 0.086 Def Pass EPA (76.1 DQI). They force turnovers on 53.8% of opponent drives. The Vikings are implied for 22.0 points (0.0 bracket points). Projects for 1.3 sacks, 1.4 INTs, and 0.2 fumbles. Note defensive injuries: Harold Landry III (LB - IR)."
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.3 proj pts). Facing Kirk Cousins, who converts 23.3% of pressures into sacks. NE features a 21.3% pressure rate and 0.086 Def Pass EPA (76.1 DQI). They force turnovers on 53.8% of opponent drives. The Vikings are implied for 22.0 points (0.0 bracket points). Projects for 1.3 sacks, 1.1 INTs, and 0.2 fumbles. Note defensive injuries: Harold Landry III (LB - IR)."
     },
     {
       "Offense": "Patriots (NE)",
@@ -7742,11 +7742,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 17.5,
       "Def_Spread": 4.5,
       "Proj_Sacks": 7.3,
-      "Proj_INTs": 1.8,
+      "Proj_INTs": 1.2,
       "Proj_Fumbles": 0.8,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 11.2,
-      "Predicted_Floor": 4.6,
+      "Proj_Fantasy_Pts": 10.3,
+      "Predicted_Floor": 4.4,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -7869,7 +7869,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": "-",
       "Gametime_Weather": "Clear / Mild (35\u00b0F, 6mph)",
       "Streamer_Tier": "Priority",
-      "Current_Week_Rationale": "Uncontested #1 Priority smash play (11.2 proj pts, 4.6 floor). Facing backup Tommy DeVito (Maye on IR), who converts an elevated 42.5% of pressures to sacks (S/P%). MIN features a 34.1% pressure rate and -0.087 Def Pass EPA (93.9 DQI). Their 3rd-down defense is stout, halting 71.1% of attempts. The Patriots are implied for 17.5 points (0.0 bracket points). Projects for 7.3 sacks, 1.8 INTs, and 0.8 fumbles. Note defensive injuries: A. Van Ginkel (LB - Shoulder, Out), B. Cashman (LB - Back, Questionable), I. Rodgers (CB - Thigh, Out)."
+      "Current_Week_Rationale": "Uncontested #1 Priority smash play (10.3 proj pts, 4.4 floor). Facing backup Tommy DeVito (Maye on IR), who converts an elevated 42.5% of pressures to sacks (S/P%). MIN features a 34.1% pressure rate and -0.087 Def Pass EPA (93.9 DQI). Their 3rd-down defense is stout, halting 71.1% of attempts. The Patriots are implied for 17.5 points (0.0 bracket points). Projects for 7.3 sacks, 1.2 INTs, and 0.8 fumbles. Note defensive injuries: A. Van Ginkel (LB - Shoulder, Out), B. Cashman (LB - Back, Questionable), I. Rodgers (CB - Thigh, Out)."
     },
     {
       "Offense": "Saints (NO)",
@@ -7895,11 +7895,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 20.0,
       "Def_Spread": 5.5,
       "Proj_Sacks": 4.1,
-      "Proj_INTs": 1.3,
+      "Proj_INTs": 1.1,
       "Proj_Fumbles": 0.7,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 7.1,
-      "Predicted_Floor": 2.7,
+      "Proj_Fantasy_Pts": 6.8,
+      "Predicted_Floor": 2.6,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -8021,8 +8021,8 @@ window.DEFENSE_DATA = {
       "NGS_TTT": "-",
       "NGS_Agg%": "-",
       "Gametime_Weather": "Clear / Mild (55\u00b0F, 5mph)",
-      "Streamer_Tier": "Priority",
-      "Current_Week_Rationale": "Elite high-floor Priority streamer (7.1 proj pts, 2.7 floor). Facing backup Spencer Rattler (Shough shoulder), who converts an elevated 35.7% of pressures to sacks (S/P%). CAR features a 16.8% pressure rate and 0.048 Def Pass EPA (68.2 DQI). They force turnovers on 69.2% of opponent drives. The Saints are implied for 20.0 points (0.0 bracket points). Projects for 4.1 sacks, 1.3 INTs, and 0.7 fumbles. Note defensive injuries: P. Jones II (LB - Ankle, DNP)."
+      "Streamer_Tier": "Speculative",
+      "Current_Week_Rationale": "High-upside Speculative matchup attacking a backup QB (6.8 proj pts). Facing backup Spencer Rattler (Shough shoulder), who converts an elevated 35.7% of pressures to sacks (S/P%). CAR features a 16.8% pressure rate and 0.048 Def Pass EPA (68.2 DQI). They force turnovers on 69.2% of opponent drives. The Saints are implied for 20.0 points (0.0 bracket points). Projects for 4.1 sacks, 1.1 INTs, and 0.7 fumbles. Note defensive injuries: P. Jones II (LB - Ankle, DNP)."
     },
     {
       "Offense": "Giants (NYG)",
@@ -8048,10 +8048,10 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 16.5,
       "Def_Spread": 7.5,
       "Proj_Sacks": 2.3,
-      "Proj_INTs": 1.1,
+      "Proj_INTs": 0.9,
       "Proj_Fumbles": 0.2,
       "Exp_Bracket": 0.7,
-      "Proj_Fantasy_Pts": 5.0,
+      "Proj_Fantasy_Pts": 4.7,
       "Predicted_Floor": 1.9,
       "Runway_W10_W12": [
         {
@@ -8174,8 +8174,8 @@ window.DEFENSE_DATA = {
       "NGS_TTT": 2.81,
       "NGS_Agg%": 18.7,
       "Gametime_Weather": "Windy (10 mph, g27)",
-      "Streamer_Tier": "Speculative",
-      "Current_Week_Rationale": "High-upside Speculative matchup attacking a backup QB (5.0 proj pts). Facing backup J.J. McCarthy (Dart out for season), who converts 21.9% of pressures into sacks. SEA features a 25.0% pressure rate and -0.072 Def Pass EPA (82.9 DQI). They force turnovers on 55.6% of opponent drives. The Giants are implied for only 16.5 points, providing 0.7 projected bracket points. Projects for 2.3 sacks, 1.1 INTs, and 0.2 fumbles. Weather factor: Windy (10 mph, g27). Defense enters healthy with no key starters ruled out."
+      "Streamer_Tier": "Neutral",
+      "Current_Week_Rationale": "Balanced Neutral matchup (4.7 proj pts). Facing backup J.J. McCarthy (Dart out for season), who converts 21.9% of pressures into sacks. SEA features a 25.0% pressure rate and -0.072 Def Pass EPA (82.9 DQI). They force turnovers on 55.6% of opponent drives. The Giants are implied for only 16.5 points, providing 0.7 projected bracket points. Projects for 2.3 sacks, 0.9 INTs, and 0.2 fumbles. Weather factor: Windy (10 mph, g27). Defense enters healthy with no key starters ruled out."
     },
     {
       "Offense": "Jets (NYJ)",
@@ -8201,11 +8201,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 19.8,
       "Def_Spread": 3.0,
       "Proj_Sacks": 4.5,
-      "Proj_INTs": 0.2,
+      "Proj_INTs": 0.4,
       "Proj_Fumbles": 0.6,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 5.7,
-      "Predicted_Floor": 2.5,
+      "Proj_Fantasy_Pts": 6.0,
+      "Predicted_Floor": 2.6,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -8328,7 +8328,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 12.5,
       "Gametime_Weather": "Clear / Mild (52\u00b0F, 8mph)",
       "Streamer_Tier": "Speculative",
-      "Current_Week_Rationale": "Volume turnover Speculative target (5.7 proj pts). Facing Geno Smith, who converts 32.4% of pressures into sacks. DEN features a 28.2% pressure rate and 0.004 Def Pass EPA (76.3 DQI). They force turnovers on 53.8% of opponent drives. The Jets are implied for 19.8 points (0.0 bracket points). Projects for 4.5 sacks, 0.2 INTs, and 0.6 fumbles. Defense enters healthy with no key starters ruled out."
+      "Current_Week_Rationale": "Volume turnover Speculative target (6.0 proj pts). Facing Geno Smith, who converts 32.4% of pressures into sacks. DEN features a 28.2% pressure rate and 0.004 Def Pass EPA (76.3 DQI). They force turnovers on 53.8% of opponent drives. The Jets are implied for 19.8 points (0.0 bracket points). Projects for 4.5 sacks, 0.4 INTs, and 0.6 fumbles. Defense enters healthy with no key starters ruled out."
     },
     {
       "Offense": "Eagles (PHI)",
@@ -8354,11 +8354,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 22.8,
       "Def_Spread": -3.0,
       "Proj_Sacks": 5.0,
-      "Proj_INTs": 0.5,
+      "Proj_INTs": 0.6,
       "Proj_Fumbles": 0.5,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 6.5,
-      "Predicted_Floor": 2.9,
+      "Proj_Fantasy_Pts": 6.7,
+      "Predicted_Floor": 3.0,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -8481,7 +8481,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 15.8,
       "Gametime_Weather": "Clear / Breezy (54\u00b0F, 9mph, g20)",
       "Streamer_Tier": "Speculative",
-      "Current_Week_Rationale": "High-upside Speculative matchup attacking a backup QB (6.5 proj pts). Facing backup Joe Milton III (Hurts on IR), who converts an elevated 44.4% of pressures to sacks (S/P%) while holding the ball for 3.18s (TTT). IND features a 21.4% pressure rate and 0.075 Def Pass EPA (72.2 DQI). Their 3rd-down defense is stout, halting 70.6% of attempts. The Eagles are implied for 22.8 points (0.0 bracket points). Projects for 5.0 sacks, 0.5 INTs, and 0.5 fumbles. Weather factor: Clear / Breezy (54\u00b0F, 9mph, g20). Note defensive injuries: A. Key (DE - Ankle, DNP)."
+      "Current_Week_Rationale": "High-upside Speculative matchup attacking a backup QB (6.7 proj pts). Facing backup Joe Milton III (Hurts on IR), who converts an elevated 44.4% of pressures to sacks (S/P%) while holding the ball for 3.18s (TTT). IND features a 21.4% pressure rate and 0.075 Def Pass EPA (72.2 DQI). Their 3rd-down defense is stout, halting 70.6% of attempts. The Eagles are implied for 22.8 points (0.0 bracket points). Projects for 5.0 sacks, 0.6 INTs, and 0.5 fumbles. Weather factor: Clear / Breezy (54\u00b0F, 9mph, g20). Note defensive injuries: A. Key (DE - Ankle, DNP)."
     },
     {
       "Offense": "Steelers (PIT)",
@@ -8507,11 +8507,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 16.0,
       "Def_Spread": 6.5,
       "Proj_Sacks": 1.3,
-      "Proj_INTs": 0.2,
+      "Proj_INTs": 0.5,
       "Proj_Fumbles": 0.2,
       "Exp_Bracket": 1.1,
-      "Proj_Fantasy_Pts": 3.0,
-      "Predicted_Floor": 1.2,
+      "Proj_Fantasy_Pts": 3.5,
+      "Predicted_Floor": 1.3,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -8634,7 +8634,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 12.5,
       "Gametime_Weather": "Windy (11 mph, g26)",
       "Streamer_Tier": "Avoid",
-      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.0 proj pts). Facing backup Mason Rudolph (Rodgers released), who converts an elevated 33.3% of pressures to sacks (S/P%). JAX features a 18.4% pressure rate and -0.046 Def Pass EPA (80.8 DQI). Their 3rd-down defense is stout, halting 70.8% of attempts. The Steelers are implied for only 16.0 points, providing 1.1 projected bracket points. Projects for 1.3 sacks, 0.2 INTs, and 0.2 fumbles. Weather factor: Windy (11 mph, g26). Defense enters healthy with no key starters ruled out."
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.5 proj pts). Facing backup Mason Rudolph (Rodgers released), who converts an elevated 33.3% of pressures to sacks (S/P%). JAX features a 18.4% pressure rate and -0.046 Def Pass EPA (80.8 DQI). Their 3rd-down defense is stout, halting 70.8% of attempts. The Steelers are implied for only 16.0 points, providing 1.1 projected bracket points. Projects for 1.3 sacks, 0.5 INTs, and 0.2 fumbles. Weather factor: Windy (11 mph, g26). Defense enters healthy with no key starters ruled out."
     },
     {
       "Offense": "Seahawks (SEA)",
@@ -8660,10 +8660,10 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 24.0,
       "Def_Spread": -7.5,
       "Proj_Sacks": 2.2,
-      "Proj_INTs": 0.8,
+      "Proj_INTs": 0.7,
       "Proj_Fumbles": 0.0,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 3.4,
+      "Proj_Fantasy_Pts": 3.3,
       "Predicted_Floor": 1.5,
       "Runway_W10_W12": [
         {
@@ -8787,7 +8787,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 17.1,
       "Gametime_Weather": "Windy (10 mph, g27)",
       "Streamer_Tier": "Avoid",
-      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.4 proj pts). Facing Sam Darnold, who converts an elevated 41.9% of pressures to sacks (S/P%). NYG features a 18.0% pressure rate and 0.049 Def Pass EPA (69.9 DQI). They force turnovers on 51.7% of opponent drives. The Seahawks are implied for 24.0 points (0.0 bracket points). Projects for 2.2 sacks, 0.8 INTs, and 0.0 fumbles. Weather factor: Windy (10 mph, g27). Note defensive injuries: Tremaine Edmunds (LB - IR), C. Hood (CB - Concussion, DNP)."
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.3 proj pts). Facing Sam Darnold, who converts an elevated 41.9% of pressures to sacks (S/P%). NYG features a 18.0% pressure rate and 0.049 Def Pass EPA (69.9 DQI). They force turnovers on 51.7% of opponent drives. The Seahawks are implied for 24.0 points (0.0 bracket points). Projects for 2.2 sacks, 0.7 INTs, and 0.0 fumbles. Weather factor: Windy (10 mph, g27). Note defensive injuries: Tremaine Edmunds (LB - IR), C. Hood (CB - Concussion, DNP)."
     },
     {
       "Offense": "49ers (SF)",
@@ -8813,11 +8813,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 26.0,
       "Def_Spread": -5.5,
       "Proj_Sacks": 2.7,
-      "Proj_INTs": 0.5,
+      "Proj_INTs": 0.8,
       "Proj_Fumbles": 0.2,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 3.8,
-      "Predicted_Floor": 1.7,
+      "Proj_Fantasy_Pts": 4.2,
+      "Predicted_Floor": 1.8,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -8940,7 +8940,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 16.7,
       "Gametime_Weather": "Clear / Mild (58\u00b0F, 3mph)",
       "Streamer_Tier": "Avoid",
-      "Current_Week_Rationale": "Unfavorable matchup to Avoid (3.8 proj pts). Facing Brock Purdy, who converts an elevated 33.3% of pressures to sacks (S/P%) while holding the ball for 3.03s (TTT). The 49ers enter in strong offensive form (+0.411 Pass EPA over their last 4 games). LA features a 15.8% pressure rate and -0.062 Def Pass EPA (78.7 DQI). Their 3rd-down defense is stout, halting 71.2% of attempts. The 49ers are implied for 26.0 points (0.0 bracket points). Projects for 2.7 sacks, 0.5 INTs, and 0.2 fumbles. Note defensive injuries: M. Garrett (LB - Hamstring, DNP), O. Speights (LB - Knee, DNP)."
+      "Current_Week_Rationale": "Unfavorable matchup to Avoid (4.2 proj pts). Facing Brock Purdy, who converts an elevated 33.3% of pressures to sacks (S/P%) while holding the ball for 3.03s (TTT). The 49ers enter in strong offensive form (+0.411 Pass EPA over their last 4 games). LA features a 15.8% pressure rate and -0.062 Def Pass EPA (78.7 DQI). Their 3rd-down defense is stout, halting 71.2% of attempts. The 49ers are implied for 26.0 points (0.0 bracket points). Projects for 2.7 sacks, 0.8 INTs, and 0.2 fumbles. Note defensive injuries: M. Garrett (LB - Hamstring, DNP), O. Speights (LB - Knee, DNP)."
     },
     {
       "Offense": "Buccaneers (TB)",
@@ -8966,11 +8966,11 @@ window.DEFENSE_DATA = {
       "Opp_Implied_Pts": 20.5,
       "Def_Spread": 2.5,
       "Proj_Sacks": 5.1,
-      "Proj_INTs": 0.5,
+      "Proj_INTs": 0.7,
       "Proj_Fumbles": 0.1,
       "Exp_Bracket": 0.0,
-      "Proj_Fantasy_Pts": 6.0,
-      "Predicted_Floor": 3.0,
+      "Proj_Fantasy_Pts": 6.3,
+      "Predicted_Floor": 3.1,
       "Runway_W10_W12": [
         {
           "week": 14,
@@ -9093,7 +9093,7 @@ window.DEFENSE_DATA = {
       "NGS_Agg%": 14.1,
       "Gametime_Weather": "Clear / Breezy (54\u00b0F, 10mph, g18)",
       "Streamer_Tier": "Speculative",
-      "Current_Week_Rationale": "Intriguing Speculative streamer (6.0 proj pts). Facing Baker Mayfield, who converts an elevated 40.0% of pressures to sacks (S/P%). BAL features a 25.0% pressure rate and 0.064 Def Pass EPA (75.9 DQI). They force turnovers on 38.5% of opponent drives. The Buccaneers are implied for 20.5 points (0.0 bracket points). Projects for 5.1 sacks, 0.5 INTs, and 0.1 fumbles. Weather factor: Clear / Breezy (54\u00b0F, 10mph, g18). Note defensive injuries: T. Hendrickson (LB - Elbow, DNP)."
+      "Current_Week_Rationale": "Intriguing Speculative streamer (6.3 proj pts). Facing Baker Mayfield, who converts an elevated 40.0% of pressures to sacks (S/P%). BAL features a 25.0% pressure rate and 0.064 Def Pass EPA (75.9 DQI). They force turnovers on 38.5% of opponent drives. The Buccaneers are implied for 20.5 points (0.0 bracket points). Projects for 5.1 sacks, 0.7 INTs, and 0.1 fumbles. Weather factor: Clear / Breezy (54\u00b0F, 10mph, g18). Note defensive injuries: T. Hendrickson (LB - Elbow, DNP)."
     },
     {
       "Offense": "Titans (TEN)",
@@ -9555,13 +9555,13 @@ window.DEFENSE_DATA = {
       "Def_Pass_EPA": -0.072,
       "Def_3rd_Stop%": 67.8,
       "Week14_Opponent": "vs Giants (NYG)",
-      "Week14_Verdict": "Speculative",
+      "Week14_Verdict": "Neutral",
       "Week13_Opponent": "vs Giants (NYG)",
-      "Week13_Verdict": "Speculative",
+      "Week13_Verdict": "Neutral",
       "Week12_Opponent": "vs Giants (NYG)",
-      "Week12_Verdict": "Speculative",
+      "Week12_Verdict": "Neutral",
       "Week10_Opponent": "vs Giants (NYG)",
-      "Week10_Verdict": "Speculative"
+      "Week10_Verdict": "Neutral"
     },
     {
       "Defense": "Bears (CHI)",
@@ -9635,13 +9635,13 @@ window.DEFENSE_DATA = {
       "Def_Pass_EPA": -0.057,
       "Def_3rd_Stop%": 65.8,
       "Week14_Opponent": "@ Ravens (BAL)",
-      "Week14_Verdict": "Neutral",
+      "Week14_Verdict": "Avoid",
       "Week13_Opponent": "@ Ravens (BAL)",
-      "Week13_Verdict": "Neutral",
+      "Week13_Verdict": "Avoid",
       "Week12_Opponent": "@ Ravens (BAL)",
-      "Week12_Verdict": "Neutral",
+      "Week12_Verdict": "Avoid",
       "Week10_Opponent": "@ Ravens (BAL)",
-      "Week10_Verdict": "Neutral"
+      "Week10_Verdict": "Avoid"
     },
     {
       "Defense": "Broncos (DEN)",
@@ -9955,13 +9955,13 @@ window.DEFENSE_DATA = {
       "Def_Pass_EPA": -0.034,
       "Def_3rd_Stop%": 62.2,
       "Week14_Opponent": "vs Bills (BUF)",
-      "Week14_Verdict": "Priority",
+      "Week14_Verdict": "Neutral",
       "Week13_Opponent": "vs Bills (BUF)",
-      "Week13_Verdict": "Priority",
+      "Week13_Verdict": "Neutral",
       "Week12_Opponent": "vs Bills (BUF)",
-      "Week12_Verdict": "Priority",
+      "Week12_Verdict": "Neutral",
       "Week10_Opponent": "vs Bills (BUF)",
-      "Week10_Verdict": "Priority"
+      "Week10_Verdict": "Neutral"
     },
     {
       "Defense": "Giants (NYG)",
@@ -10235,13 +10235,13 @@ window.DEFENSE_DATA = {
       "Def_Pass_EPA": 0.048,
       "Def_3rd_Stop%": 58.3,
       "Week14_Opponent": "vs Saints (NO)",
-      "Week14_Verdict": "Priority",
+      "Week14_Verdict": "Speculative",
       "Week13_Opponent": "vs Saints (NO)",
-      "Week13_Verdict": "Priority",
+      "Week13_Verdict": "Speculative",
       "Week12_Opponent": "vs Saints (NO)",
-      "Week12_Verdict": "Priority",
+      "Week12_Verdict": "Speculative",
       "Week10_Opponent": "vs Saints (NO)",
-      "Week10_Verdict": "Priority"
+      "Week10_Verdict": "Speculative"
     },
     {
       "Defense": "Jets (NYJ)",
@@ -10635,13 +10635,13 @@ window.DEFENSE_DATA = {
       "Def_Pass_EPA": 0.169,
       "Def_3rd_Stop%": 57.3,
       "Week14_Opponent": "vs Bears (CHI)",
-      "Week14_Verdict": "Speculative",
+      "Week14_Verdict": "Avoid",
       "Week13_Opponent": "vs Bears (CHI)",
-      "Week13_Verdict": "Speculative",
+      "Week13_Verdict": "Avoid",
       "Week12_Opponent": "vs Bears (CHI)",
-      "Week12_Verdict": "Speculative",
+      "Week12_Verdict": "Avoid",
       "Week10_Opponent": "vs Bears (CHI)",
-      "Week10_Verdict": "Speculative"
+      "Week10_Verdict": "Avoid"
     },
     {
       "Defense": "Chargers (LAC)",
@@ -58126,23 +58126,23 @@ window.DEFENSE_DATA = {
         "snapshot_id": "2026_week_14",
         "season": 2026,
         "week": 14,
-        "timestamp_utc": "2026-12-10T22:31:11.848250+00:00",
-        "timestamp_local": "December 10, 2026 at 04:31 PM",
-        "git_commit_hash": "d142030c8b794136a6081416dad8f0b550dfb800",
+        "timestamp_utc": "2026-12-10T22:52:29.548464+00:00",
+        "timestamp_local": "December 10, 2026 at 04:52 PM",
+        "git_commit_hash": "53be51b2bf2db2b9b51e41af7632efbe8a2f3c57",
         "file_json": "snapshots/week_14_2026_snapshot.json",
         "file_csv": "snapshots/week_14_2026_snapshot.csv",
         "records_count": 32,
-        "sha256": "b900829d67d21950eedc4fe5784e1566ec7b25371a84669d9dfafb943823be85"
+        "sha256": "01efd5ae79ada35bebedb6a553039287347148ce310e5faecd9213ac027067bb"
       }
     ],
     "activeSnapshot": {
       "snapshot_id": "2026_week_14",
       "season": 2026,
       "week": 14,
-      "timestamp_utc": "2026-12-10T22:31:11.848250+00:00",
-      "timestamp_local": "December 10, 2026 at 04:31 PM",
-      "git_commit_hash": "d142030c8b794136a6081416dad8f0b550dfb800",
-      "sha256": "b900829d67d21950eedc4fe5784e1566ec7b25371a84669d9dfafb943823be85",
+      "timestamp_utc": "2026-12-10T22:52:29.548464+00:00",
+      "timestamp_local": "December 10, 2026 at 04:52 PM",
+      "git_commit_hash": "53be51b2bf2db2b9b51e41af7632efbe8a2f3c57",
+      "sha256": "01efd5ae79ada35bebedb6a553039287347148ce310e5faecd9213ac027067bb",
       "records_count": 30
     },
     "completedAudits": [
