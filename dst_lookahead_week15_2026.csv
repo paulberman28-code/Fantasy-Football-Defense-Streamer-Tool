@@ -1,0 +1,33 @@
+Stash_DST,W11_Opponent,W15_Opponent,Opp_Last_4,Opp_Total_Pts,Opp_QB,Stash_Tier,Stash_DQI,Def_Pressure_Rate%,Def_Pass_EPA,Def_3rd_Stop%,Def_Takeaway_Drive%,Def_RZ_TD_Allowed%,Look_Ahead_Rationale
+GB,Dolphins (Home),Dolphins (Home),33,82,Kyle McCord,Priority,77.9,21.9,-0.034,62.2,88.9,40.0,Top-ranked Week 15 Playoff Quarterfinal smash stash. Massive 14.5-point home favorite at Lambeau attacking backup QB Kyle McCord and Dolphins (implied ~14.0 pts).
+TB,Saints (Home),Saints (Home),31,72,Spencer Rattler,Priority,79.5,18.9,-0.057,65.8,88.0,30.0,Strong home Playoff Quarterfinal stash. 6.0-point favorite (42.5 O/U) hosting backup QB Spencer Rattler and Saints.
+WAS,Falcons (Home),Falcons (Home),28,92,Andy Dalton,Priority,72.7,19.7,0.075,62.1,80.0,38.1,Favorable home Playoff stash. 5.5-point favorite (42.5 O/U) attacking backup QB Andy Dalton and Falcons (Michael Penix Jr. on IR).
+KC,Patriots (Home),Patriots (Home),26,67,Tommy DeVito,Priority,78.2,18.8,-0.094,65.8,57.7,25.0,Premier Monday Night Playoff stash. 9.5-point home favorite at Arrowhead (42.5 O/U) attacking backup QB Tommy DeVito and Patriots (implied ~16.5 pts).
+SEA,Eagles (@ PHI),Eagles (@ PHI),24,61,Joe Milton III,Priority,82.9,25.0,-0.072,67.8,55.6,22.2,Saturday Playoff smash spot. 7.5-point road favorite in a low 40.5 O/U game attacking backup QB Joe Milton III and Eagles (implied ~16.5 pts).
+SF,Chargers (@ LAC),Chargers (@ LAC),23,85,Justin Herbert,Priority,78.1,21.8,0.006,60.8,75.0,15.8,Elite TNF Playoff stash. Huge 13.5-point road favorite against banged-up Chargers in a prime takeaway spot.
+NYJ,Cardinals (@ ARI),Cardinals (@ ARI),52,105,Kedon Slovis,Speculative,75.2,23.2,0.093,65.1,50.0,22.7,Road favorite (-3.0) in Arizona attacking backup QB Kedon Slovis and turnover-prone Cardinals.
+DEN,Raiders (@ LV),Raiders (@ LV),44,63,Fernando Mendoza,Speculative,76.3,28.2,0.004,62.1,53.8,50.0,"Road divisional favorite (-4.5, 43.5 O/U) in Las Vegas attacking rookie QB Fernando Mendoza and Raiders."
+NYG,Browns (Home),Browns (Home),20,80,Shedeur Sanders,Speculative,69.9,18.0,0.049,64.1,51.7,42.1,Low-scoring 40.5 O/U home favorite (-3.0) at MetLife attacking rookie backup Shedeur Sanders and Browns.
+PIT,Ravens (Home),Ravens (Home),17,62,Jacoby Brissett,Speculative,80.4,20.8,-0.02,69.3,63.0,18.8,Classic low-scoring AFC North clash (40.5 O/U) as a home favorite (-2.5) vs backup QB Jacoby Brissett and Ravens.
+BAL,Steelers (@ PIT),Steelers (@ PIT),16,60,Mason Rudolph,Speculative,75.9,25.0,0.064,64.1,38.5,21.1,Low-scoring 40.5 O/U AFC North road grinder attacking backup QB Mason Rudolph and Steelers.
+CLE,Giants (@ NYG),Giants (@ NYG),13,62,J.J. McCarthy,Speculative,81.2,26.4,-0.018,66.1,56.0,25.0,Defensive 40.5 O/U road matchup at MetLife attacking backup QB J.J. McCarthy and Giants.
+TEN,Colts (Home),Colts (Home),32,94,Anthony Richardson,Neutral,65.7,17.6,0.214,60.8,48.1,23.8,"Home favorite (-2.5, 46.5 O/U) hosting Anthony Richardson and Colts."
+ARI,Jets (Home),Jets (Home),22,60,Geno Smith,Neutral,63.1,19.1,0.216,59.3,42.3,40.0,"Home underdog (+3.0, 45.5 O/U) hosting Geno Smith and Jets."
+DET,Vikings (@ MIN),Vikings (@ MIN),21,68,Kirk Cousins,Neutral,71.0,23.6,0.075,62.0,46.2,45.8,Divisional dome clash (45.5 O/U) in Minnesota against Kirk Cousins and Vikings.
+PHI,Seahawks (Home),Seahawks (Home),17,65,Sam Darnold,Neutral,68.4,19.1,0.108,64.6,30.8,33.3,"Low 40.5 O/U Saturday home spot, though 7.5-point underdogs against Seahawks."
+JAX,Texans (@ HOU),Texans (@ HOU),17,44,C.J. Stroud,Neutral,80.8,18.4,-0.046,70.8,60.7,13.3,Slight road favorite (-1.5) in Houston against C.J. Stroud and Texans (47.5 O/U).
+HOU,Jaguars (Home),Jaguars (Home),17,39,Trevor Lawrence,Neutral,75.7,23.9,0.027,66.5,40.7,33.3,Home AFC South matchup against Trevor Lawrence and Jaguars (47.5 O/U).
+IND,Titans (@ TEN),Titans (@ TEN),12,52,Cam Ward,Neutral,72.2,21.4,0.075,70.6,33.3,44.4,Divisional road game in Nashville against rookie Cam Ward and Titans (46.5 O/U).
+MIN,Lions (Home),Lions (Home),11,35,Jared Goff,Neutral,93.9,34.1,-0.087,71.1,77.8,15.8,"Home divisional favorite (-2.5, 45.5 O/U) hosting Jared Goff and Lions."
+LV,Broncos (Home),Broncos (Home),30,49,Bo Nix,Avoid,69.4,20.6,0.161,59.1,69.2,31.6,AVOID / DO NOT STASH: Home divisional underdog (+4.5) against Bo Nix and Broncos.
+MIA,Packers (@ GB),Packers (@ GB),28,53,Jordan Love,Avoid,65.6,19.5,0.169,57.3,46.2,30.0,AVOID / DO NOT STASH: 14.5-point road underdog at Lambeau Field against Jordan Love and Packers.
+LA,Cowboys (Home),Cowboys (Home),27,53,Dak Prescott,Avoid,78.7,15.8,-0.062,71.2,64.0,22.2,AVOID / DO NOT STASH: High-total 51.5 O/U dome shootout against Dak Prescott and Cowboys.
+NO,Buccaneers (@ TB),Buccaneers (@ TB),26,73,Baker Mayfield,Avoid,71.6,22.9,0.078,60.9,40.0,29.2,AVOID / DO NOT STASH: 6.0-point road underdog in Tampa Bay against Baker Mayfield.
+CIN,Panthers (@ CAR),Panthers (@ CAR),21,68,Bryce Young,Avoid,75.9,21.2,0.033,61.5,58.3,14.3,AVOID / DO NOT STASH: High-total 50.5 O/U road game in Carolina.
+ATL,Commanders (@ WAS),Commanders (@ WAS),18,61,Jayden Daniels,Avoid,73.6,23.4,0.077,64.2,37.0,26.3,AVOID / DO NOT STASH: 5.5-point road underdog in Washington.
+BUF,Bears (Home),Bears (Home),18,59,Caleb Williams,Avoid,80.5,26.2,-0.008,70.2,71.4,50.0,AVOID / DO NOT STASH: High-total 52.5 O/U Saturday shootout against Caleb Williams and Bears.
+CAR,Bengals (Home),Bengals (Home),16,47,Joe Burrow,Avoid,68.2,16.8,0.048,58.3,69.2,42.1,AVOID / DO NOT STASH: High-total 50.5 O/U home underdog against Joe Burrow and Bengals.
+CHI,Bills (@ BUF),Bills (@ BUF),16,45,Josh Allen,Avoid,84.7,24.1,-0.07,76.0,64.3,36.4,AVOID / DO NOT STASH: High-total 52.5 O/U road shootout in Buffalo against Josh Allen.
+DAL,Rams (@ LA),Rams (@ LA),14,47,Matthew Stafford,Avoid,65.1,21.4,0.179,59.4,37.0,40.9,AVOID / DO NOT STASH: 6.5-point road underdog in a 51.5 O/U dome shootout vs Matthew Stafford.
+LAC,49ers (Home),49ers (Home),12,31,Brock Purdy,Avoid,71.8,19.8,0.112,61.6,59.3,21.7,AVOID / DO NOT STASH: 13.5-point home underdog on TNF against Brock Purdy and 49ers.
+NE,Chiefs (@ KC),Chiefs (@ KC),8,33,Patrick Mahomes,Avoid,76.1,21.3,0.086,67.6,53.8,19.0,AVOID / DO NOT STASH: 9.5-point road underdog at Arrowhead against Patrick Mahomes and Chiefs.
